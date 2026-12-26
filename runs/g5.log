@@ -1,0 +1,19 @@
+  60s tasks 2093/32095
+  120s tasks 4079/32095
+  181s tasks 5962/32095
+  242s tasks 8088/32095
+  302s tasks 10045/32095
+  363s tasks 11995/32095
+  424s tasks 13847/32095
+  484s tasks 15736/32095
+  544s tasks 17627/32095
+  605s tasks 19807/32095
+  665s tasks 21696/32095
+  725s tasks 23459/32095
+  785s tasks 25300/32095
+  846s tasks 26809/32095
+  909s tasks 28419/32095
+  971s tasks 30239/32095
+K=5 TM=1200 KT=8 tasks done 32095 of 32095 | enumerated 1.259e+10 nuclei 195339 (q3 721 q4 0) boards 1.697e+10 steps 9.872e+12 (582/bd) 1029.8s 9.59e+09 st/s SURV 695
+  consecutive corners at KT-1: 1:9919617 2:23878 3:6 4:2 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+  consecutive corners at KT  : 1:29838821 2:608609 3:226 4:29 5:0 6:0 7:0 8:0 9:0 10:0 11:0

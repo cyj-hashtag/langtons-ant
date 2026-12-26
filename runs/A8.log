@@ -1,0 +1,17 @@
+seeds k=1: 0
+seeds k=2: 0
+seeds k=3: 0
+seeds k=4: 9621
+seeds k=5: 0
+seeds k=6: 0
+seeds k=7: 0
+4+1->5 parents 9621/9621 boards 1.57e+06 (502 st/bd) 0.2s 3.36e+09 st/s kept 10419 SURV 0 | new regular corners: 0:1557358 1:10127 2:292
+4+2->6 parents 9621/9621 boards 6.13e+07 (504 st/bd) 5.8s 5.28e+09 st/s kept 311740 SURV 0 | new regular corners: 0:61030808 1:303078 2:8565 3:89 4:6 5:2
+4+3->7 parents 9621/9621 boards 5.22e+08 (503 st/bd) 49.2s 5.34e+09 st/s kept 2538897 SURV 0 | new regular corners: 0:519840013 1:2468297 2:69803 3:742 4:44 5:10 6:1
+4+4->8 parents 2479/9621 boards 1.57e+09 (294 st/bd) 100.5s 4.6e+09 st/s kept 0 SURV 0 | new regular corners: 0:1569334856 1:2946000 2:72317 3:1734 4:36 5:3
+5+1->6 parents 10419/10419 boards 1.6e+06 (523 st/bd) 0.3s 3.16e+09 st/s kept 20695 SURV 0 | new regular corners: 0:1583717 1:20482 2:191 3:13 4:9
+5+2->7 parents 10419/10419 boards 5.74e+07 (520 st/bd) 5.6s 5.31e+09 st/s kept 690884 SURV 0 | new regular corners: 0:56731751 1:680388 2:9756 3:587 4:145 5:7 6:1
+5+3->8 parents 10419/10419 boards 5.07e+08 (299 st/bd) 33.3s 4.55e+09 st/s kept 0 SURV 1 | new regular corners: 0:503699192 1:2776953 2:47334 3:3811 4:980 5:15 6:3
+6+1->7 parents 332429/332429 boards 5.07e+07 (523 st/bd) 5.7s 4.68e+09 st/s kept 717068 SURV 0 | new regular corners: 0:49978574 1:701498 2:14756 3:616 4:184 5:13 6:1
+6+2->8 parents 277439/332429 boards 1.51e+09 (304 st/bd) 100.0s 4.59e+09 st/s kept 0 SURV 5 | new regular corners: 0:1500573529 1:10725666 2:266381 3:11582 4:2994 5:282 6:31 7:1
+7+1->8 parents 3946846/3946846 boards 5.92e+08 (306 st/bd) 45.8s 3.95e+09 st/s kept 0 SURV 53 | new regular corners: 0:587649233 1:4249473 2:105574 3:5058 4:809 5:24 6:5

@@ -1,0 +1,3 @@
+a: alive on the GPU 7925, after 300000 steps: 0 without a highway, 7925 highway
+b: alive on the GPU 688, after 300000 steps: 0 without a highway, 687 highway
+c: alive on the GPU 4, after 300000 steps: 0 without a highway, 4 highway

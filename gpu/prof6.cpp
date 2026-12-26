@@ -1,0 +1,7 @@
+// prof6 root : where does the base stage spend its time? host packing, upload, kernel
+#include "gant6.h"
+#include <algorithm>
+typedef std::chrono::steady_clock CK; static double ms(CK::time_point a){ return std::chrono::duration<double,std::milli>(CK::now()-a).count(); }
+int main(int ac,char**av){ GAnt G; if(!G.init(av[1],0,64,9216,3000000)) return 1; int np=45056; std::vector<int> z((size_t)np*16,0); std::vector<GPar> P(np); for(auto&p:P){ memset(&p,0,sizeof p); p.k=5; for(int j=0;j<5;j++){ p.xy[j][0]=(int8_t)j; p.xy[j][1]=0; } p.lo=900; p.hi=1000; }
+  double a=0,b=0,c=0,d=0; int R=10; for(int r=0;r<=R;r++){ auto t=CK::now(); G.pb.assign((size_t)np*16,0); for(int i=0;i<np;i++){ int*q=&G.pb[(size_t)i*16]; q[0]=5; for(int j=0;j<5;j++) q[1+j]=((2080+P[i].xy[j][1]*64+P[i].xy[j][0])&4095); q[15]=P[i].lo; } double x=ms(t); t=CK::now(); G.cl.EnqueueWriteBuffer(G.cl.q,G.bPar,1,0,(size_t)np*64,G.pb.data(),0,0,0); double y=ms(t); t=CK::now(); int s[3]={0,0,0}; for(int i=0;i<10;i++) G.cl.EnqueueReadBuffer(G.cl.q,G.bCnt,1,0,12,s,0,0,0); double w=ms(t)/10; std::vector<GOut> o; int n=0; G.tBase=0; G.run(P.data(),np,o,n); if(r){ a+=x;b+=y;c+=w;d+=G.tBase*1e3; } }
+  printf("per batch of %d parents: packing %.2f ms, upload of %.1f MB %.2f ms (%.1f GB/s), one small read %.3f ms, whole base stage %.2f ms\n",np,np*64/1e6,b/R*1,b/R,np*64/1e6/(b/R),c/R,d/R); printf("  corrected: packing %.2f ms, upload %.2f ms = %.1f GB/s\n",a/R,b/R,np*64/1e6/(b/R)); }

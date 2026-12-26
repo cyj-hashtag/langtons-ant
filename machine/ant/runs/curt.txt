@@ -1,0 +1,37 @@
+curtain, line 11 to 18: 5.23e+09 right ends (5.81e+07/s); cycles: 0:4085209248 1:947114702 2:174677251 3:23139978 4:2923974 5:320520 6:53700 7:3443 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 17 to 24: 3.27e+09 right ends (3.62e+07/s); cycles: 0:2327890385 1:716497076 2:185908707 3:34232644 4:5292359 5:573200 6:101465 7:12112 8:391 9:205 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 11 to 18: 4.39e+09 right ends (4.87e+07/s); cycles: 0:3430364306 1:794944590 2:146918793 3:19530926 4:2504026 5:265238 6:52274 7:1659 8:204 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 17 to 24: 3.9e+09 right ends (4.32e+07/s); cycles: 0:2776259182 1:854094699 2:221642171 3:40518606 4:6345056 5:668740 6:109976 7:14352 8:1362 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 11 to 18: 4.35e+09 right ends (4.83e+07/s); cycles: 0:3398658247 1:786344492 2:145531025 3:19322600 4:2450775 5:270949 6:55931 7:4957 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 17 to 24: 3.77e+09 right ends (4.19e+07/s); cycles: 0:2686430603 1:826309501 2:214818766 3:39439129 4:6045080 5:647175 6:115201 7:17997 8:1348 9:224 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 11 to 18: 4.02e+09 right ends (4.46e+07/s); cycles: 0:3135781580 1:726514083 2:134465479 3:17766122 4:2263092 5:252962 6:48561 7:2777 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 17 to 24: 3.77e+09 right ends (4.18e+07/s); cycles: 0:2680343924 1:825184469 2:213911036 3:39145381 4:6067689 5:653137 6:112999 7:15087 8:2694 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 11 to 18: 3.97e+09 right ends (4.4e+07/s); cycles: 0:3097328154 1:717006161 2:132270016 3:17628551 4:2255924 5:230952 6:41490 7:1460 8:300 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 17 to 24: 3.77e+09 right ends (4.18e+07/s); cycles: 0:2686288426 1:826595940 2:214666217 3:39403511 4:6080259 5:663919 6:109661 7:16449 8:642 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 11 to 18: 4.38e+09 right ends (4.85e+07/s); cycles: 0:3418031971 1:791537744 2:146125684 3:19297694 4:2490818 5:268481 6:50056 7:2352 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+curtain, line 17 to 24: 3.78e+09 right ends (4.2e+07/s); cycles: 0:2692785998 1:828494430 2:214657627 3:39388884 4:6100861 5:643007 6:126798 7:14903 8:1124 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
+done

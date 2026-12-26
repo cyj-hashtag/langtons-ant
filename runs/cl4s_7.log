@@ -1,0 +1,14 @@
+cores 3746, starting at 0, KT 7 W 1100 S 600 limits 500 400 1200 9000
+LONG 10 3 3684 8228 9024 7 2,0 -2,1 2,-3 3,5 10,11 5,-11 13,3 L10
+LONG 10 3 3696 8096 9024 7 2,0 -2,1 2,-3 3,5 10,11 3,-10 13,3 L10
+LONG 10 2 3684 7836 9024 7 2,0 -2,1 2,-3 3,5 10,11 4,-12 13,3 L10
+LONG 10 3 4512 8100 9024 7 2,0 -2,1 2,-3 3,5 10,11 3,-10 15,3 L8
+LONG 10 2 4492 7840 9024 7 2,0 -2,1 2,-3 3,5 10,11 4,-12 15,3 L8
+LONG 10 3 4500 8232 9024 7 2,0 -2,1 2,-3 3,5 10,11 5,-11 15,3 L8
+61s cores 500/3746 boards 1.244e+09 (2.03e+07/s) parents 1.25e+07 | corners 5:749 6:606 7:35 10:6 | loose 8:7 10:3 | redo 10.4% bad 6440803 | alive 1097 long 6 | gpu base 12s leaf 48s
+122s cores 1000/3746 boards 2.373e+09 (1.95e+07/s) parents 2.42e+07 | corners 5:1660 6:730 7:36 10:6 | loose 8:8 10:3 | redo 10.8% bad 12813195 | alive 1448 long 6 | gpu base 25s leaf 95s
+192s cores 1500/3746 boards 3.588e+09 (1.87e+07/s) parents 3.68e+07 | corners 5:1917 6:763 7:36 10:6 | loose 8:8 10:3 | redo 10.8% bad 20440458 | alive 1643 long 6 | gpu base 39s leaf 148s
+255s cores 2100/3746 boards 4.849e+09 (1.9e+07/s) parents 5e+07 | corners 5:2689 6:765 7:36 10:6 | loose 8:8 10:3 | redo 10.7% bad 27183319 | alive 1687 long 6 | gpu base 53s leaf 197s
+316s cores 2700/3746 boards 6.066e+09 (1.92e+07/s) parents 6.27e+07 | corners 5:2718 6:767 7:36 10:6 | loose 8:8 10:3 | redo 10.6% bad 34283430 | alive 1707 long 6 | gpu base 66s leaf 244s
+380s cores 3400/3746 boards 7.343e+09 (1.93e+07/s) parents 7.6e+07 | corners 5:2732 6:768 7:36 10:6 | loose 8:8 10:3 | redo 10.5% bad 42086981 | alive 1724 long 6 | gpu base 80s leaf 293s
+DONE 415s cores 3746/3746 boards 8e+09 (1.93e+07/s) parents 8.29e+07 | corners 5:2845 6:768 7:36 10:6 | loose 8:8 10:3 | redo 10.4% bad 46365630 | alive 1736 long 6 | gpu base 88s leaf 319s

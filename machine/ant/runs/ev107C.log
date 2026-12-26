@@ -1,0 +1,4 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+prefixes 10, starting at 0
+DONE 43s prefixes 10/10 boards 7.917e+09 (1.86e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:876 6:105 7:4 8:1 | strict | tidy 3:1395 4:1499 5:358 6:28 | long 0 | gpu base 10s leaf 32s

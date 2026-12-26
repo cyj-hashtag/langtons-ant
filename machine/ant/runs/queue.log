@@ -1,0 +1,92 @@
+18:50:27 start 1: ./gpu/gclose runs/k6a.out.nuclei 8 1100 600 runs/cl6a.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6a.log 2>&1
+18:58:55 end 1 (0)
+18:58:55 start 2: ./gpu/gclose runs/k6a.out.nuclei 7 1100 600 runs/cl6a_7.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6a_7.log 2>&1
+18:59:03 end 2 (0)
+18:59:03 start 3: NOGROW=1 GF0=1000 ./gpu/gfull3 5 8 1500 0 64 0 64 runs/k5.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5.log 2>&1
+19:02:31 end 3 (0)
+19:02:31 start 4: SL=3 SCORE=runs/k5_h1.score L5=15360 ./gpu/gclose6 runs/k5.out.nuclei 6 1100 600 runs/cl5_6.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_6.log 2>&1
+19:02:41 end 4 (0)
+19:02:41 start 5: SL=3 SCORE=runs/k5_h2.score L5=15360 ./gpu/gclose6 runs/k5.out.nuclei 7 1100 600 runs/cl5_7.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_7.log 2>&1
+19:06:27 end 5 (0)
+19:06:27 start 6: python3 rank.py runs/k5_rank.cores runs/k5_h1.score:50 runs/k5_h2.score:1 > runs/k5_rank.txt; SL=3 SCORE=runs/k5_h3.score L5=15360 ./gpu/gclose6 runs/k5_rank.cores 8 1100 600 runs/cl5_8.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_8.log 2>&1
+19:08:06 end 6 (0)
+19:08:06 start 7: SL=3 SCORE=runs/k4_h3.score L5=15360 ./gpu/gclose6 runs/k4.cores 7 1100 600 runs/cl4_7.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl4_7.log 2>&1
+19:11:29 end 7 (0)
+19:11:29 start 8: GF=500 GA=400 SL=3 SCORE=runs/k5_h3.score L5=15360 ./gpu/gclose6 runs/k5_rank2.cores 8 1100 600 runs/cl5_8b.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_8b.log 2>&1
+19:11:46 start 9: GF=500 GA=400 SL=3 SCORE=runs/k5_h1.score L5=15360 ./gpu/gclose6 runs/k5.out.nuclei 6 1100 600 runs/cl5_6n.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_6n.log 2>&1
+19:11:49 end 9 (0)
+19:11:49 start 10: GF=500 GA=400 SL=3 SCORE=runs/k5_h2.score L5=15360 ./gpu/gclose6 runs/k5.out.nuclei 7 1100 600 runs/cl5_7n.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_7n.log 2>&1
+19:14:36 end 10 (0)
+19:14:36 start 11: python3 rank2.py runs/k5_rank3.cores -x runs/k5_rank.cores:1880 runs/k5_h1.score runs/k5_h2.score > runs/k5_rank3.txt; GF=500 GA=400 SL=3 SCORE=runs/k5_h3.score L5=15360 ./gpu/gclose6 runs/k5_rank3.cores 8 1100 600 runs/cl5_8c.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_8c.log 2>&1
+19:18:18 start 12: ./funnel.sh 5 1500 0 1000 k5L 6000 runs/k5_rank3.cores:5000 > runs/k5L_f.txt 2>&1
+19:26:23 end 12 (0)
+19:26:23 start 13: SFAST=1 SL=3 SCORE=runs/k5L_f2.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/k5L.out.kept 7 1100 600 runs/k5L_f2.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5L_f2.log 2>&1
+19:26:35 end 13 (0)
+19:26:35 start 14: SFAST=1 SL=3 SCORE=runs/k6a_f1.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/k6a.out.nuclei 7 1100 600 runs/k6a_f1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6a_f1.log 2>&1
+19:26:43 end 14 (0)
+19:26:43 start 15: cut -d' ' -f3- runs/c6.nuc > runs/c6.cores; SFAST=1 SL=3 SCORE=runs/c6_f1.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/c6.cores 7 1100 600 runs/c6_f1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/c6_f1.log 2>&1
+19:26:46 end 15 (0)
+19:26:46 start 16: SFAST=1 SL=3 SCORE=runs/k5_f2.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/k5.out.nuclei 7 1100 600 runs/k5_f2.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5_f2.log 2>&1
+19:29:21 end 16 (0)
+19:29:21 start 17: python3 rankf.py runs/k6_fast.cores 60000 runs/k6a_f1.score runs/c6_f1.score > runs/k6_fast.txt; SFAST=1 SL=3 SCORE=runs/k6w.score GF=700 GA=500 GTE=12000 HMAX=9500 CHUNK=500 L5=15360 ./gpu/gclose6 runs/k6_fast.cores 8 3000 2500 runs/k6w.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6w.log 2>&1
+19:29:55 start 18: SFAST=1 SL=3 SCORE=runs/k5L_t2.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/k5L.out.kept 7 1100 600 runs/k5L_t2.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5L_t2.log 2>&1
+19:30:07 end 18 (0)
+19:30:07 start 19: SFAST=1 SL=3 SCORE=runs/k5_t2.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/k5.out.nuclei 7 1100 600 runs/k5_t2.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5_t2.log 2>&1
+19:32:43 end 19 (0)
+19:32:43 start 20: SFAST=1 SL=3 SCORE=runs/k4w.score GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=1 L5=15360 ./gpu/gclose6 runs/k4t.cores 8 1500 500 runs/k4w.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k4w.log 2>&1
+19:33:18 end 20 (0)
+19:33:18 start 21: python3 rankf.py runs/k5_tidy.cores 3000 runs/k5_t2.score runs/k5L_t2.score > runs/k5_tidy.txt; SFAST=1 SL=3 SCORE=runs/k5w.score GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=8 L5=15360 ./gpu/gclose6 runs/k5_tidy.cores 8 2000 1000 runs/k5w.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5w.log 2>&1
+19:34:57 end 21 (0)
+19:34:57 start 22: REG=1 KEEP=4 SFAST=1 GF0=640 L5=15360 ./gpu/gfull6n 6 8 1000 0 64 0 64 runs/k6R.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6R.log 2>&1
+19:40:44 start 23: SFAST=1 SL=3 SCORE=runs/k4s_t3.score GF=500 GA=400 CHUNK=120 L5=15360 ./gpu/gclose6 runs/k4s.cores 7 1100 600 runs/k4s_t3.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k4s_t3.log 2>&1
+19:50:02 end 23 (0)
+19:50:02 start 24: python3 rankf.py runs/k4_top.cores 250 -x runs/k4t.cores:10 runs/k4s_t3.score > runs/k4_top.txt; SFAST=1 SL=3 SCORE=runs/k4x.score GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=1 L5=15360 ./gpu/gclose6 runs/k4_top.cores 8 1500 500 runs/k4x.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k4x.log 2>&1
+19:55:07 end 24 (0)
+19:55:07 start 25: REG=1 NOGROW=1 MC0=2 GF0=3500 L5=15360 ./gpu/gfull6n 4 8 2200 0 64 0 64 runs/ce4.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/ce4.log 2>&1; awk '{f=substr($NF,2)+0; if(f>=2){printf "%d 1 %d %d 0 %d",f,$3,$4,$6; for(i=7;i<7+$6;i++) printf " %s",$i; printf "\n"}}' runs/ce4.out.nuclei | sort -k1,1nr > runs/ce4.cores; SFAST=1 SL=3 SCORE=runs/ce4x.score GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=1 L5=15360 ./gpu/gclose6 runs/ce4.cores 8 1500 400 runs/ce4x.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/ce4x.log 2>&1
+19:56:11 end 25 (0)
+19:56:11 start 26: rm -f runs/ce4x.*; bash f4.sh runs/ce4.cores ce4 60 -x runs/k4t.cores:10 -x runs/k4_top.cores:105
+19:57:28 end 26 (0)
+19:57:28 start 27: shuf -n 6000 --random-source=<(yes 7) runs/k5.out.nuclei > runs/k5rnd.cores; rm -f runs/k5r8.*; SFAST=1 SL=3 SCORE=runs/k5r8.score GF=500 GA=400 GTE=9000 L5=15360 ./gpu/gclose6 runs/k5rnd.cores 8 1100 600 runs/k5r8.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5r8.log 2>&1
+19:58:47 end 27 (0)
+19:58:47 start 28: REG=1 NOGROW=1 MC0=3 GF0=2500 L5=15360 ./gpu/gfull6n 5 8 1500 0 64 0 64 runs/ce5.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/ce5.log 2>&1; awk '{f=substr($NF,2)+0; if(f>=2||$1>=4){printf "%d 1 %d %d 0 %d",f,$3,$4,$6; for(i=7;i<7+$6;i++) printf " %s",$i; printf "\n"}}' runs/ce5.out.nuclei | sort -k1,1nr > runs/ce5.cores; SFAST=1 SL=3 SCORE=runs/ce5x.score GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=2 L5=15360 ./gpu/gclose6 runs/ce5.cores 8 2500 1500 runs/ce5x.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/ce5x.log 2>&1
+19:59:59 end 28 (0)
+19:59:59 start 29: python3 prod.py > runs/prod.txt; SFAST=1 SL=4 SCORE=runs/dp6.score GF=1000 GA=600 GTE=12000 HMAX=9500 CHUNK=8 L5=15360 ./gpu/gclose6 runs/super6.cores 8 4000 4000 runs/dp6.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/dp6.log 2>&1
+20:00:01 end 29 (0)
+20:00:01 start 30: SFAST=1 SL=4 SCORE=runs/dp5.score GF=800 GA=500 GTE=12000 HMAX=9500 CHUNK=1 L5=15360 ./gpu/gclose6 runs/super5.cores 8 3000 2500 runs/dp5.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/dp5.log 2>&1
+20:02:04 end 30 (0)
+20:02:04 start 31: cat runs/k6a.out.nuclei runs/c6.cores > runs/k6all.cores; SFAST=1 SL=3 SCORE=runs/k6all_t1.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/k6all.cores 7 1500 600 runs/k6all_t1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6all_t1.log 2>&1; python3 rankf.py runs/k6all_top.cores 100000 runs/k6all_t1.score runs/k6a_f1.score runs/c6_f1.score > runs/k6all_top.txt; SFAST=1 SL=3 SCORE=runs/k6v.score GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=400 L5=15360 ./gpu/gclose6 runs/k6all_top.cores 8 2500 2000 runs/k6v.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6v.log 2>&1
+20:03:15 end 31 (0)
+20:03:15 start 32: SFAST=1 SL=4 SCORE=runs/c6_t2.score GF=500 GA=400 L5=15360 ./gpu/gclose6 runs/c6.cores 8 1100 600 runs/cl6c.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6c.log 2>&1
+20:05:09 end 32 (0)
+20:05:09 start 33: rm -f runs/n9c.*; SFAST=1 SL=6 SCORE=runs/n9c.score MINOUT=40 GF=600 GA=450 GTE=12000 HMAX=9000 CHUNK=2 L5=15360 ./gpu/gclose6 runs/super6.cores 9 2000 800 runs/n9c.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/n9c.log 2>&1
+20:05:59 end 33 (0)
+20:05:59 start 34: cut -d' ' -f3- runs/c7.nuc > runs/c7.cores; bash f6.sh runs/c7.cores c7
+20:09:27 end 34 (0)
+20:09:27 start 35: bash pf.sh runs/pre4.txt 7 1800 p7a
+20:12:15 end 35 (0)
+20:12:15 start 36: bash pf.sh runs/pre3.txt 6 2000 p6a
+20:16:24 end 36 (0)
+20:16:24 start 37: python3 evolve.py 0.12 >> runs/evolve.log 2>&1
+20:19:33 end 37 (0)
+20:19:33 start 38: rm -f evolve.stop; for x in "7 3500 3000 40" "6 3500 3000 8" "5 3500 2500 1" "4 2500 700 1"; do set -- $x; SFAST=1 SL=4 SCORE=runs/kn$1.score GF=1000 GA=600 GTE=12000 HMAX=9500 CHUNK=$4 L5=15360 timeout 420 ./gpu/gclose6 runs/kn$1.cores 8 $2 $3 runs/kx$1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/kx$1.log 2>&1; done
+20:21:11 end 38 (0)
+20:21:11 start 39: head -1000 runs/pre4.txt > runs/pre4k.txt; bash pf.sh runs/pre4k.txt 8 1400 p8a
+20:25:54 end 39 (0)
+20:25:54 start 40: python3 evolve.py 10 >> runs/evolve.log 2>&1
+20:25:54 end 40 (0)
+20:27:18 start 41: python3 evolve.py 10 >> runs/evolve.log 2>&1
+20:54:35 end 41 (0)
+20:54:35 start 42: rm -f evolve.stop; python3 evolve.py 9 >> runs/evolve.log 2>&1
+21:21:48 end 42 (0)
+21:22:36 start 43: bash exo1.sh > runs/exo1.txt 2>&1
+21:25:57 end 43 (0)
+21:36:32 start 44: rm -f evolve.stop; python3 evolve.py 8 >> runs/evolve.log 2>&1
+21:54:16 end 44 (0)
+21:55:55 start 45: bash uscan.sh 5 1500 u5 > runs/u5.txt 2>&1
+22:00:03 end 45 (0)
+22:00:03 start 46: bash uscan.sh 6 1000 u6 10 > runs/u6.txt 2>&1
+22:48:51 end 46 (0)
+22:48:51 start 47: bash chainB.sh
+00:06:39 end 47 (0)
+00:06:39 start 48: rm -f evolve.stop; python3 evolve.py 5.89 >> runs/evolve.log 2>&1
+00:20:43 end 48 (0)

@@ -1,0 +1,7 @@
+2026-12-26 19:11:35  running 0.22 h
+RESULT: nothing proved yet
+CPU: D:\LangtonsAnt\engine\hunt15.exe 6 1000 8 1100 250 0 0 9000 16 3000 runs/s6_1 64 1 0 0
+GPU:  858s prefixes 515/9120 boards 6.65e+09 grown 0 kept k6:0 k7:0 | clean nuclei 96690 | strict
+CPU jobs finished: 1, GPU nuclei grown (bytes) 0
+8-square boards by consecutive corners: {6: 2, 8: 637}
+candidates run for 200000 steps: 0, still alive: 0

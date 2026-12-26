@@ -1,0 +1,65 @@
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -24 88 : 197426 0 0 0 0 0 0 0 0 0 0 38912 4096 0 4096 4096 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (176 -> 376 squares long), growth of the lap lengths -136 168 -104 200 : 328978 0 0 0 0 0 0 0 0 0 0 11264 11264 3072 2048 21504 26624
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths -24 56 40 56 : 658736 0 0 0 0 0 0 0 0 0 0 16384 0 0 0 4096 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -112 176 : 854563 0 0 0 0 0 0 128 64 0 2048 0 256 0 12288 9216 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 24 40 : 656944 0 0 0 0 0 0 0 0 0 4608 16384 0 33792 17920 22528 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -8 40 24 72 : 329522 0 0 0 0 0 0 0 0 0 4096 30208 58880 22016 4608 53248 51200
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 208 : 460323 0 0 0 0 0 0 0 0 0 0 2048 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 24 40 : 590384 0 0 0 0 0 0 0 0 0 0 16384 0 0 1024 4096 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 56 40 24 : 855088 0 0 0 0 0 0 0 896 0 6656 16384 256 36736 4096 4224 3200
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (171 -> 371 squares long), growth of the lap lengths -24 88 : 330000 0 0 0 0 0 0 0 0 0 0 0 8192 18432 18432 20480 51200
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 24 40 : 527408 0 0 0 0 0 0 0 0 0 0 16384 2048 0 0 4096 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -8 72 : 67122 0 0 0 0 0 0 0 0 0 0 58368 38912 0 17408 20480 52224
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 208 -112 176 : 3875 0 0 0 0 0 0 0 0 0 0 2048 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 56 : 458800 0 0 0 0 0 0 0 0 0 0 16384 0 0 17408 16384 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (167 -> 367 squares long), growth of the lap lengths -24 88 : 528 0 0 0 0 0 0 0 0 0 0 0 57344 18432 2048 32768 18432
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (176 -> 376 squares long), growth of the lap lengths -56 120 -24 88 : 397074 0 0 0 0 0 0 0 0 0 0 0 32768 36864 24576 38912 49152
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 56 : 458800 0 0 0 0 0 0 0 0 0 0 17408 0 0 16384 16384 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -112 176 : 65571 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (167 -> 367 squares long), growth of the lap lengths -24 88 : 330256 0 0 0 0 0 0 0 0 0 0 0 57344 18432 2048 32768 18432
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 56 40 24 : 787504 0 0 0 0 0 0 0 0 0 0 16384 1024 2048 20480 16384 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -112 176 : 854819 0 0 0 0 0 0 0 0 0 16384 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (184 -> 384 squares long), growth of the lap lengths -88 152 : 526384 0 0 0 0 0 0 0 0 0 0 0 6144 5120 20480 43008 2048
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (178 -> 378 squares long), growth of the lap lengths -8 72 : 658226 0 0 0 0 0 0 0 0 0 0 0 40960 8192 10240 4096 59392
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (172 -> 372 squares long), growth of the lap lengths -64 96 -32 128 : 656931 0 0 0 0 0 0 0 0 0 0 0 1024 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 208 -112 176 : 1315 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (178 -> 378 squares long), growth of the lap lengths -24 88 8 56 : 788274 0 0 0 0 0 0 0 0 0 0 0 10240 40960 2048 4096 43008
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (163 -> 363 squares long), growth of the lap lengths -72 136 : 459536 0 0 0 0 0 0 0 0 0 1024 16384 16384 8192 13312 17408 2048
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (174 -> 374 squares long), growth of the lap lengths 16 16 16 80 : 331523 0 0 0 0 0 0 0 0 4864 16384 0 20992 8192 1280 11264 1536
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (176 -> 376 squares long), growth of the lap lengths -24 88 : 264210 0 0 0 0 0 0 0 0 0 0 2048 0 16384 2048 40960 26624
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 24 8 88 : 656688 0 0 0 0 0 0 0 0 0 0 16384 0 0 0 4096 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -8 40 24 72 : 331570 0 0 0 0 0 0 0 0 0 0 16384 28672 0 25600 16384 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 208 : 722979 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -112 144 -112 208 : 331043 0 0 0 0 0 0 0 0 0 0 0 1024 10240 3072 8192 1024
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 56 40 24 : 790064 0 0 0 0 0 0 0 0 0 0 0 2048 4096 6144 4096 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (176 -> 376 squares long), growth of the lap lengths -56 120 -24 88 : 460562 0 0 0 0 0 0 0 0 0 0 0 0 36864 20480 20480 2048
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 176 -144 240 : 721955 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (178 -> 378 squares long), growth of the lap lengths -24 88 8 56 : 721970 0 0 0 0 0 0 0 0 0 0 0 18432 40960 2048 4096 43008
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (180 -> 380 squares long), growth of the lap lengths -136 200 -104 168 : 460050 0 0 0 0 0 0 0 0 0 0 0 32768 45056 2048 53248 51200
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (180 -> 380 squares long), growth of the lap lengths -136 200 -104 168 : 330770 0 0 0 0 0 0 0 0 0 0 0 0 0 4096 53248 51200
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 208 : 329251 0 0 0 0 0 0 0 0 0 0 1024 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -8 72 : 721458 0 0 0 0 0 0 0 0 0 8192 0 12800 0 16896 16384 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (180 -> 380 squares long), growth of the lap lengths -136 200 : 197138 0 0 0 0 0 0 0 0 0 0 0 49152 53248 2048 53248 51200
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 24 40 56 : 330800 0 0 0 0 0 0 0 0 0 0 18432 2048 0 0 4096 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 56 : 854832 0 0 0 0 0 0 0 0 0 0 16384 0 1024 1024 4096 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (180 -> 380 squares long), growth of the lap lengths -136 200 -104 168 : 328722 0 0 0 0 0 0 0 0 0 0 0 32768 32768 14336 53248 51200
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (171 -> 371 squares long), growth of the lap lengths -72 136 : 786448 0 0 0 0 0 0 0 0 0 0 16384 9216 0 0 5120 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 24 40 56 : 263728 0 0 0 0 0 0 0 0 0 0 16384 0 0 4096 4096 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (171 -> 371 squares long), growth of the lap lengths -104 136 -72 168 : 265488 0 0 0 0 0 0 0 0 0 1024 512 8192 6144 6144 5120 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths 24 40 : 721202 0 0 0 0 0 0 0 0 0 0 51200 36864 6144 18432 23552 52224
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -112 144 -112 208 : 396579 0 0 0 0 0 0 0 0 0 0 1024 0 0 12288 11264 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -24 88 : 328498 0 0 0 0 0 0 0 0 0 0 7168 11264 60416 30720 20480 3072
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (173 -> 373 squares long), growth of the lap lengths 8 24 40 56 : 199984 0 0 0 0 0 0 0 0 0 1024 16384 0 32768 0 4096 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (180 -> 380 squares long), growth of the lap lengths -24 88 : 789266 0 0 0 0 0 0 0 0 0 1536 16384 17408 512 7168 6144 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths -8 72 : 65842 0 0 0 0 0 0 0 0 0 0 3072 33792 0 20480 22528 52224
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (174 -> 374 squares long), growth of the lap lengths -32 96 0 64 : 525315 0 0 0 0 0 0 0 0 0 19968 57344 36864 19456 4096 60928 26112
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 208 -112 176 : 1059 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 2 -> 2 (180 -> 380 squares long), growth of the lap lengths -24 88 : 68114 0 0 0 0 0 0 0 0 0 8704 4096 10752 4608 0 0 0
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (174 -> 374 squares long), growth of the lap lengths 0 64 : 393475 0 0 0 0 0 0 0 0 1792 20480 40960 4608 13056 62720 8192 26112
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (176 -> 376 squares long), growth of the lap lengths -64 96 -32 128 : 657187 0 0 0 0 0 0 0 0 1536 256 20736 512 0 0 256 0
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 2 -> 2 (182 -> 382 squares long), growth of the lap lengths 8 24 8 88 : 658994 0 0 0 0 0 0 0 0 0 0 1024 0 6144 12288 4096 3072
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (171 -> 371 squares long), growth of the lap lengths -104 168 : 264720 0 0 0 0 0 0 0 0 0 0 0 10240 2048 6144 53248 51200
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 176 -112 208 : 658467 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 2 laps, marks 1 -> 1 (171 -> 371 squares long), growth of the lap lengths -72 136 : 788752 0 0 0 0 0 0 0 0 0 0 0 8192 20480 0 53248 51200
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -144 176 -112 208 : 528163 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024
+*** NUMBER OF MARKS GROWS: period 4 laps, marks 1 -> 1 (168 -> 368 squares long), growth of the lap lengths -112 144 -112 208 : 266019 0 0 0 0 0 0 0 0 0 0 0 0 0 12288 8192 1024

@@ -1,0 +1,8 @@
+173820 strips known, 2 different drifting sweeps up to length 2 (5 s)
+#0 drift +4 : E4(1) ########## W20(3) ########## | weight R 0.000 L 0.000 | right ends: ; left ends:
+#1 drift -4 : E20(-3) ########## W4(-1) ########## | weight R 0.000 L 0.000 | right ends: ; left ends:
+sweeps with both ends found: 0 (5 s)
+
+real	0m5.371s
+user	3m21.871s
+sys	0m0.238s

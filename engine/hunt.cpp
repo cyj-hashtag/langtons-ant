@@ -1,0 +1,52 @@
+// hunt: enumerate K-square nuclei (all squares met by TM), then grow by clusters to exactly KT squares.
+// hunt K TM KT W1 S2 S3 S4 TE threads seconds prefix [mod rem] [q3 q4]
+#include "flane.h"
+#include <array>
+struct Bd{ int8_t k,nr; int16_t tA,tB; int8_t xy[10][2]; };
+static int K=5,TM=1200,KT=8,W1=1000,SP[5]={0,0,200,100,100},TE=9000,GFN=640,GF=460,GFL=256; static double Q3=2,Q4=30;
+static std::mutex mu; static FILE*fs,*f7,*fn; static std::atomic<bool> gStop{false};
+struct Stats{ u64 en=0,nuc=0,bd=0,st=0,surv=0,c7[12]={0},c8[12]={0},m3=0,m4=0; };
+static void prB(FILE*f,const Bd&b,int t){ fprintf(f,"%d %d %d %d %d",b.nr,b.tA,b.tB,t,b.k); for(int a=0;a<b.k;a++) fprintf(f," %d,%d",b.xy[a][0],b.xy[a][1]); fputc('\n',f); }
+struct Gen{ FNode*st; int depth,base,K,lo,hi,span; int8_t xy[12][2]; int ts[12]; int GFx; bool flat=false;
+    FI bool adv(int i){ FNode&n=st[i]; int lim=(i==base||flat)?hi:std::min(hi+span,ts[base]+span); for(;;){ if(n.t>lim) return false; if(n.t>=lo&&fnNew(n)) return true; fnStep(n); } }
+    bool next(FL&q,int ln,Bd*rr){ while(depth>=base){ if(adv(depth)){ FNode&n=st[depth]; xy[depth][0]=(int8_t)n.x; xy[depth][1]=(int8_t)n.y;
+                if(depth==K-1){ flLoad(q,ln,n,GFx); rr[ln].k=(int8_t)K; memcpy(rr[ln].xy,xy,20); fnStep(n); return true; }
+                ts[depth]=n.t; fnCopy(st[depth+1],n); fnBlack(st[depth+1]); fnStep(n); fnStep(st[depth+1]); depth++; } else depth--; } return false; }
+};
+struct Worker{ Stats S; FNode*pool; FL*lanes; 
+    Worker(){ pool=(FNode*)_mm_malloc(sizeof(FNode)*64,64); lanes=(FL*)_mm_malloc(sizeof(FL)*6,64); memset(lanes,0,sizeof(FL)*6); }
+    template<class F> void sweep(Gen&g,FL&q,F onDone){ Bd rr[NL]; int act=0; for(int i=0;i<NL;i++) if(g.next(q,i,rr)) act++; else flIdle(q,i);
+        while(act){ u32 d=flRun(q,TE); for(int i=0;i<NL;i++) if((d>>i)&1){ int tc=(int)((q.W[i]>>32)&0xFFFF); RV&v=q.v[i]; S.bd++; S.st+=tc-q.tl[i]; Bd&r=rr[i]; r.nr=(int8_t)std::min(v.cn,120); r.tA=(int16_t)v.cA; r.tB=(int16_t)v.cB; onDone(r,tc); if(!g.next(q,i,rr)){ flIdle(q,i); act--; } } } }
+    // grow board p (k squares) ; lvl = recursion level for buffers
+    void grow(const Bd&p,int lvl){ int k=p.k,left=KT-k; if(left<=0||gStop) return; FNode*st=pool+lvl*12; FNode&root=st[0]; // st[k..] used
+        FNode&n=st[k]; (void)root; fnInit(n); for(int a=0;a<k;a++) fnPut(n,p.xy[a][0],p.xy[a][1]); int lo=p.tA-3; while(n.t<lo) fnStep(n); static thread_local FNode*sv=nullptr; if(!sv) sv=(FNode*)_mm_malloc(sizeof(FNode)*8,64); fnCopy(sv[lvl],n);
+        std::vector<Bd> kids; double q2=0,qn=0; Gen g; g.st=st; memcpy(g.xy,p.xy,20);
+        for(int m=1;m<=4&&m<=left;m++){ if(m>=2&&SP[m]<=0) continue; bool fin=(k+m==KT);
+            if(m==3&&q2<Q3) break; if(m==4&&q2<Q4) break; if(m==3)S.m3++; if(m==4)S.m4++;
+            fnCopy(st[k],sv[lvl]); g.base=g.depth=k; g.K=k+m; g.lo=lo; g.hi=p.tB+W1; g.span=SP[m]; g.GFx=fin?GFL:GF;
+            sweep(g,lanes[lvl],[&](Bd&r,int tc){ if(tc>TE){ S.surv++; std::lock_guard<std::mutex> l(mu); prB(r.k==KT?fs:f7,r,tc); fflush(fs); }
+                if(fin) S.c8[std::min<int>(r.nr,11)]++; else if(r.nr>0){ if(r.k==KT-1) S.c7[std::min<int>(r.nr,11)]++; kids.push_back(r); if(r.k==KT-1&&r.nr>=4){ std::lock_guard<std::mutex> l(mu); prB(f7,r,tc);} }
+                if(r.nr>=2) q2+= r.nr>=4?8: r.nr==3?3:1; if(r.nr>=1) qn++; });
+        }
+        if(lvl==0&&q2>=Q3){ std::lock_guard<std::mutex> l(mu); fprintf(fn,"%.0f %.0f ",q2,qn); prB(fn,p,0); }
+        for(auto&c:kids) if(lvl<4) grow(c,lvl+1); }
+};
+int main(int ac,char**av){ K=atoi(av[1]);TM=atoi(av[2]);KT=atoi(av[3]);W1=atoi(av[4]);SP[2]=atoi(av[5]);SP[3]=atoi(av[6]);SP[4]=atoi(av[7]);TE=atoi(av[8]); int nt=atoi(av[9]); double tl=atof(av[10]); std::string pre=av[11]; int md=ac>12?atoi(av[12]):1,rm=ac>13?atoi(av[13]):0; if(ac>14)Q3=atof(av[14]); if(ac>15)Q4=atof(av[15]);
+    fs=fopen((pre+".surv").c_str(),"a"); f7=fopen((pre+".k7").c_str(),"a"); fn=fopen((pre+".nuc").c_str(),"a");
+    struct Task{int t1,t2;}; std::vector<Task> tasks; std::vector<Bd> seeds;
+    if(K<=0){ // seeds from file given as prefix.in
+        FILE*fi=fopen((pre+".in").c_str(),"r"); char b[1024]; while(fgets(b,1024,fi)){ Bd z; memset(&z,0,sizeof z); int kk=0; for(char*p=strtok(b," \n");p;p=strtok(0," \n")) if(strchr(p,',')&&kk<9){ int x,y; sscanf(p,"%d,%d",&x,&y); z.xy[kk][0]=(int8_t)x;z.xy[kk][1]=(int8_t)y;kk++; } if(!kk||kk>=KT) continue; z.k=(int8_t)kk; FNode*n=(FNode*)_mm_malloc(sizeof(FNode),64); fnInit(*n); for(int a=0;a<kk;a++) fnPut(*n,z.xy[a][0],z.xy[a][1]);
+            int left=kk,tlast=0; while(left&&n->t<20000){ bool nw=fnNew(*n)&&((n->g[PYR[n->py]+(n->px>>2)]>>(PYB[n->py]+(n->px&3)))&1); fnStep(*n); if(nw){left--;tlast=n->t;} } n->v.cn=0; while(n->t<20000){ fnStep(*n); int ref=n->v.e>tlast?n->v.e:tlast; int g=n->v.e>tlast?(n->v.lreg?gGR:gGA):1700; if(n->t-ref>g) break; } if(n->v.cn>0){ z.nr=(int8_t)n->v.cn; z.tA=(int16_t)n->v.cA; z.tB=(int16_t)n->v.cB; seeds.push_back(z);} _mm_free(n); } printf("seeds %zu\n",seeds.size()); }
+    else { FNode*v=(FNode*)_mm_malloc(sizeof(FNode)*2,64); fnInit(v[0]); while(v[0].t<=TM){ if(fnNew(v[0])){ int t1=v[0].t; fnCopy(v[1],v[0]); fnBlack(v[1]); fnStep(v[1]); while(v[1].t<=TM){ if(fnNew(v[1])) tasks.push_back({t1,v[1].t}); fnStep(v[1]); } } fnStep(v[0]); }
+        u64 s=88172645463325252ull; for(size_t i=tasks.size();i>1;i--){ s^=s<<13;s^=s>>7;s^=s<<17; std::swap(tasks[i-1],tasks[s%i]); } }
+    size_t NT=K<=0?seeds.size():tasks.size(); std::atomic<size_t> nx{(size_t)rm}; auto t0=std::chrono::steady_clock::now(); std::atomic<bool> stop{false}; std::vector<Worker*> W(nt); std::vector<std::thread> th; std::atomic<size_t> dn{0};
+    auto el=[&]{ return std::chrono::duration<double>(std::chrono::steady_clock::now()-t0).count(); };
+    for(int w=0;w<nt;w++) th.emplace_back([&,w]{ W[w]=new Worker; Worker&k=*W[w]; std::vector<Bd> nu; FNode*st=(FNode*)_mm_malloc(sizeof(FNode)*12,64); FL*q=(FL*)_mm_malloc(sizeof(FL),64); memset(q,0,sizeof(FL));
+        for(;;){ size_t id=nx.fetch_add(md); if(id>=NT||stop) break; if(el()>tl){stop=true;gStop=true;break;}
+            if(K<=0){ k.S.nuc++; k.grow(seeds[id],0); dn++; continue; }
+            Gen g; g.st=st; g.GFx=GFN; g.lo=0; g.hi=TM; g.span=0; g.flat=true; g.K=K; fnInit(st[0]); FNode&a=st[0]; while(a.t<tasks[id].t1) fnStep(a); g.xy[0][0]=(int8_t)a.x;g.xy[0][1]=(int8_t)a.y;g.ts[0]=a.t; fnCopy(st[1],a); fnBlack(st[1]); fnStep(st[1]); FNode&b=st[1]; while(b.t<tasks[id].t2) fnStep(b); g.xy[1][0]=(int8_t)b.x;g.xy[1][1]=(int8_t)b.y;g.ts[1]=b.t; fnCopy(st[2],b); fnBlack(st[2]); fnStep(st[2]); g.base=g.depth=2; 
+            // all squares limited by TM
+            nu.clear(); u64 b0=k.S.bd; k.sweep(g,*q,[&](Bd&r,int tc){ if(r.nr>0) nu.push_back(r); }); k.S.en+=k.S.bd-b0; k.S.nuc+=nu.size(); for(auto&z:nu) k.grow(z,0); dn++; } });
+    for(auto&x:th) x.join(); Stats T; for(auto*w:W){ auto&s=w->S; T.en+=s.en;T.nuc+=s.nuc;T.bd+=s.bd;T.st+=s.st;T.surv+=s.surv;T.m3+=s.m3;T.m4+=s.m4; for(int i=0;i<12;i++){T.c7[i]+=s.c7[i];T.c8[i]+=s.c8[i];} }
+    double e=el(); printf("K=%d TM=%d KT=%d tasks done %zu of %zu | enumerated %.4g nuclei %llu (q3 %llu q4 %llu) boards %.4g steps %.4g (%.0f/bd) %.1fs %.3g st/s SURV %llu\n",K,TM,KT,(size_t)dn,NT,(double)T.en,T.nuc,T.m3,T.m4,(double)T.bd,(double)T.st,(double)T.st/(T.bd?T.bd:1),e,T.st/e,T.surv);
+    printf("  corners at KT-1:"); for(int i=1;i<12;i++) printf(" %d:%llu",i,T.c7[i]); printf("\n  corners at KT  :"); for(int i=1;i<12;i++) printf(" %d:%llu",i,T.c8[i]); printf("\n"); }

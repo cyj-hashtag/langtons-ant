@@ -1,0 +1,2 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+20one -> 20one (rows per lap 3,3; 2 ways to run): 1.21e+09 corners (4.98e+07/s); laps: 0:949379566 1:218772333 2:33871735 3:3542533 4:285921 5:9880 6:432 | 40 laps: 1 in 0 | real grid:

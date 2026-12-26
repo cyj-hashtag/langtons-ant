@@ -1,0 +1,19 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+cores 35639, starting at 0, KT 7 W 1100 S 600 limits 500 400 1200 9000
+61s cores 4440/35639 boards 7.331e+09 (1.21e+08/s) parents 8.09e+07 | corners 5:67 6:3 | loose | tidy | redo 5.9% bad 60631282 | alive 250 long 0 | gpu base 11s leaf 36s
+LONG 10 3 3696 8096 9024 7 2,0 -2,1 2,-3 3,5 10,11 3,-10 13,3 F4 L10
+LONG 10 2 3684 7836 9024 7 2,0 -2,1 2,-3 3,5 10,11 4,-12 13,3 F4 L10
+LONG 10 3 3684 8228 9024 7 2,0 -2,1 2,-3 3,5 10,11 5,-11 13,3 F4 L10
+LONG 10 3 4500 8232 9024 7 2,0 -2,1 2,-3 3,5 10,11 5,-11 15,3 F4 L8
+LONG 10 2 4492 7840 9024 7 2,0 -2,1 2,-3 3,5 10,11 4,-12 15,3 F4 L8
+LONG 10 3 4512 8100 9024 7 2,0 -2,1 2,-3 3,5 10,11 3,-10 15,3 F4 L8
+122s cores 8640/35639 boards 1.49e+10 (1.22e+08/s) parents 1.62e+08 | corners 5:356 6:606 7:35 10:6 | loose 8:7 10:3 | tidy 4:17 5:9 | redo 6.4% bad 115244264 | alive 1165 long 6 | gpu base 22s leaf 72s
+183s cores 12960/35639 boards 2.232e+10 (1.22e+08/s) parents 2.43e+08 | corners 5:571 6:610 7:35 10:6 | loose 8:8 10:3 | tidy 4:17 5:9 | redo 6.4% bad 174645580 | alive 1506 long 6 | gpu base 32s leaf 109s
+244s cores 17400/35639 boards 2.981e+10 (1.22e+08/s) parents 3.26e+08 | corners 5:1002 6:617 7:35 10:6 | loose 8:8 10:3 | tidy 4:21 5:11 | redo 6.3% bad 234723011 | alive 1638 long 6 | gpu base 43s leaf 145s
+305s cores 21360/35639 boards 3.658e+10 (1.2e+08/s) parents 4e+08 | corners 5:1306 6:647 7:36 10:6 | loose 8:8 10:3 | tidy 4:26 5:13 | redo 6.3% bad 289457416 | alive 1658 long 6 | gpu base 56s leaf 180s
+367s cores 24120/35639 boards 4.129e+10 (1.13e+08/s) parents 4.51e+08 | corners 5:1937 6:676 7:36 10:6 | loose 8:8 10:3 | tidy 4:26 5:13 | redo 6.3% bad 327040956 | alive 1672 long 6 | gpu base 66s leaf 223s
+430s cores 26880/35639 boards 4.619e+10 (1.07e+08/s) parents 5.04e+08 | corners 5:2576 6:677 7:36 10:6 | loose 8:8 10:3 | tidy 4:26 5:13 | redo 6.3% bad 365389968 | alive 1737 long 6 | gpu base 75s leaf 269s
+492s cores 31080/35639 boards 5.357e+10 (1.09e+08/s) parents 5.85e+08 | corners 5:2619 6:678 7:36 10:6 | loose 8:8 10:3 | tidy 4:27 5:13 | redo 6.2% bad 426186364 | alive 1825 long 6 | gpu base 86s leaf 306s
+552s cores 35280/35639 boards 6.087e+10 (1.1e+08/s) parents 6.64e+08 | corners 5:3514 6:769 7:36 10:6 | loose 8:8 10:3 | tidy 4:27 5:13 | redo 6.2% bad 485027024 | alive 1877 long 6 | gpu base 97s leaf 341s
+DONE 557s cores 35639/35639 boards 6.151e+10 (1.1e+08/s) parents 6.71e+08 | corners 5:3555 6:772 7:36 10:6 | loose 8:8 10:3 | tidy 4:27 5:13 | redo 6.2% bad 490500183 | alive 1880 long 6 | gpu base 98s leaf 344s

@@ -1,0 +1,88 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+32 -> 32 (rows per lap 2,2; 14 ways to run): 1.28e+10 corners (5.32e+07/s); laps: 0:1360454435 1:4109539367 2:1658114311 3:699329994 4:351022774 5:180742541 6:78252226 7:30734965 8:11637550 9:4455751 10:1696457 11:692963 12:256640 13:108826 14:43871 15:33032 16:8673 17:16371 18:12219 19:11558 20:414 21:244 22:343 23:86 24:552 25:37 26:82 27:23 28:17 29:11 30:19 31:14 32:4 33:4 34:2 39:1 60:7767 | 60 laps: 1 in 1.65e+06 | real grid: 0 laps x52344 1 laps x6097
+   seen 50665 times, breaks
+   seen 1634 times, long wall: lasts (160 laps, reason 0) lap 79 marks at 132; lap 159 marks at 292
+   seen 908 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 0 64
+   seen 826 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -32 96
+   seen 522 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -96 160
+   seen 478 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -64 128
+   seen 267 times, long wall: breaks (3 laps, reason 2)
+   seen 217 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 96 0 64
+   seen 201 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 64 0 96
+   seen 190 times, long wall: breaks (4 laps, reason 2)
+   seen 187 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -64 128
+   seen 177 times, long wall: breaks (6 laps, reason 2)
+   seen 169 times, long wall: breaks (5 laps, reason 2)
+   seen 154 times, long wall: breaks (7 laps, reason 2)
+   seen 119 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -64 96 0 96
+   seen 108 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -32 96
+   seen 105 times, long wall: breaks (1 laps, reason 2)
+   seen 105 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -64 128
+   seen 103 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 160 -64 128
+   seen 99 times, long wall: breaks (2 laps, reason 2)
+   seen 97 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 128 -64 160
+   seen 90 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 0 32 0 96
+   seen 84 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -32 96
+   seen 69 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -64 96 -64 160
+   seen 65 times, long wall: breaks (8 laps, reason 2)
+   seen 65 times, long wall: breaks (3 laps, reason 3)
+   seen 60 times, long wall: breaks (4 laps, reason 3)
+   seen 57 times, long wall: breaks (6 laps, reason 3)
+   seen 54 times, long wall: breaks (8 laps, reason 3)
+   seen 52 times, long wall: breaks (5 laps, reason 3)
+   seen 48 times, long wall: breaks (7 laps, reason 3)
+   seen 48 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -128 160 -64 160
+   seen 44 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 128 -32 96
+   seen 40 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 64 -32 128
+   seen 35 times, long wall: breaks (2 laps, reason 3)
+   seen 31 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 64 32 64
+   seen 30 times, long wall: breaks (1 laps, reason 3)
+   seen 26 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -32 64 -32 128
+   seen 21 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 96 -32 128
+   seen 19 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 128 -32 96
+   seen 19 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -32 64 -32 128
+   seen 15 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 128 -32 128
+   seen 12 times, long wall: breaks (9 laps, reason 2)
+   seen 10 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 128 -96 192
+   seen 9 times, long wall: breaks (1 laps, reason 4)
+   seen 9 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -96 128 -32 128
+   seen 8 times, long wall: breaks (9 laps, reason 3)
+   seen 8 times, long wall: breaks (4 laps, reason 4)
+   seen 7 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 96 -32 128
+   seen 6 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -24 88
+   seen 4 times, long wall: breaks (10 laps, reason 3) lap 4 marks at -18; lap 9 marks at -8
+   seen 4 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 96 0 96
+   seen 4 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -56 120 -24 88
+   seen 4 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -96 160
+   seen 4 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -56 120
+   seen 4 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -104 168
+   seen 3 times, long wall: breaks (6 laps, reason 4)
+   seen 3 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 96 0 96
+   seen 3 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -56 88 -24 120
+   seen 3 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -136 200
+   seen 2 times, long wall: breaks (11 laps, reason 3) lap 5 marks at -16; lap 10 marks at -6
+   seen 2 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths 0 64
+   seen 2 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -128 192
+   seen 2 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 8 56
+   seen 2 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 24 40
+   seen 2 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -72 136
+   seen 2 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -40 104
+   seen 2 times, a few marks stay: period 1 laps, marks 2 -> 2, growth of the lap lengths 32
+   seen 1 times, long wall: breaks (8 laps, reason 4)
+   seen 1 times, long wall: breaks (7 laps, reason 4)
+   seen 1 times, long wall: breaks (5 laps, reason 4)
+   seen 1 times, long wall: breaks (3 laps, reason 4)
+   seen 1 times, long wall: breaks (2 laps, reason 4)
+   seen 1 times, long wall: breaks (10 laps, reason 2) lap 4 marks at -18; lap 9 marks at -8
+   seen 1 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 96 -64 160
+   seen 1 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -104 136 -72 168
+   seen 1 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths 8 56
+   seen 1 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -104 168
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths 0 32 32 64
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 96 -64 160
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 8 56 40 24
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 8 24 40 56
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -88 120 -24 120
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -72 104 -40 136
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -24 56 -24 120
+   kinds: 85

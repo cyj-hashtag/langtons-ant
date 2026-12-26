@@ -1,0 +1,11 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+60s strips 6.542e+09 survivors 0 checked 0, no highway in 300000 steps: 0
+120s strips 1.309e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+180s strips 1.959e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+240s strips 2.61e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+301s strips 3.261e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+361s strips 3.882e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+421s strips 4.345e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+481s strips 4.691e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+542s strips 5.04e+10 survivors 0 checked 0, no highway in 300000 steps: 0
+DONE 5.328e+10 strips (8.86e+07/s); still regular after 512*k steps: 2048:6.12e+07 4096:2.38e+04 | survivors 0 checked 0, latest highway 0, NO HIGHWAY in 300000 steps: 0

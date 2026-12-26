@@ -1,0 +1,4 @@
+#include "flane.h"
+int main(int ac,char**av){ int TM=atoi(av[1]),md=atoi(av[2]),lo=atoi(av[3]),hi=atoi(av[4]); struct Task{int t1,t2;}; std::vector<Task> tasks; {FNode*v=(FNode*)_mm_malloc(sizeof(FNode)*2,64); fnInit(v[0]); while(v[0].t<=TM){ if(fnNew(v[0])){ int t1=v[0].t; fnCopy(v[1],v[0]); fnBlack(v[1]); fnStep(v[1]); while(v[1].t<=TM){ if(fnNew(v[1])) tasks.push_back({t1,v[1].t}); fnStep(v[1]); } } fnStep(v[0]); }
+        u64 s=88172645463325252ull; for(size_t i=tasks.size();i>1;i--){ s^=s<<13;s^=s>>7;s^=s<<17; std::swap(tasks[i-1],tasks[s%i]); } }
+  std::vector<FNode*> st; FNode*a=(FNode*)_mm_malloc(sizeof(FNode),64); for(size_t id=0;id<tasks.size();id++){ int r=(int)(id%md); if(r<lo||r>=hi) continue; fnInit(*a); while(a->t<tasks[id].t1) fnStep(*a); int x1=a->x,y1=a->y; fnBlack(*a); fnStep(*a); while(a->t<tasks[id].t2) fnStep(*a); printf("%d,%d %d,%d\n",x1,y1,a->x,a->y); } fprintf(stderr,"tasks %zu\n",tasks.size()); }

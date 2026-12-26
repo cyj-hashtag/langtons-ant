@@ -1,0 +1,21 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+ 33s prefixes 7/244 boards 1.17e+07 grown 9.78e+07 kept k7:499580 | final corners 5:1279 6:746 7:38 8:24 | strict
+ 66s prefixes 14/244 boards 2.74e+07 grown 1.9e+08 kept k7:1033889 | final corners 5:14948 6:2930 7:63 8:26 | strict
+ 99s prefixes 25/244 boards 5.2e+07 grown 2.78e+08 kept k7:1552672 | final corners 5:38169 6:3505 7:80 8:26 | strict
+ 132s prefixes 34/244 boards 7.16e+07 grown 3.75e+08 kept k7:2125153 | final corners 5:38558 6:4043 7:83 8:27 | strict
+ 164s prefixes 44/244 boards 9.32e+07 grown 4.56e+08 kept k7:2588584 | final corners 5:41504 6:4606 7:95 8:31 | strict 3:2
+ 195s prefixes 51/244 boards 1.02e+08 grown 5.67e+08 kept k7:3272835 | final corners 5:48399 6:4855 7:95 8:31 | strict 3:2
+ 233s prefixes 64/244 boards 1.2e+08 grown 6.83e+08 kept k7:3936343 | final corners 5:50413 6:5330 7:102 8:31 10:1 | strict 3:2
+ 269s prefixes 73/244 boards 1.3e+08 grown 7.98e+08 kept k7:4601370 | final corners 5:87917 6:5611 7:102 8:31 10:1 | strict 3:2
+ 302s prefixes 80/244 boards 1.44e+08 grown 8.99e+08 kept k7:5201037 | final corners 5:88370 6:5657 7:102 8:31 10:1 | strict 3:2
+ 333s prefixes 95/244 boards 1.76e+08 grown 9.73e+08 kept k7:5636039 | final corners 5:89539 6:6008 7:105 8:31 10:1 | strict 3:2
+ 364s prefixes 107/244 boards 1.92e+08 grown 1.06e+09 kept k7:6137400 | final corners 5:90870 6:6055 7:105 8:31 10:1 | strict 3:2
+ 395s prefixes 120/244 boards 2.2e+08 grown 1.14e+09 kept k7:6603165 | final corners 5:97719 6:6154 7:105 8:31 10:1 | strict 3:2
+ 426s prefixes 147/244 boards 2.69e+08 grown 1.26e+09 kept k7:7307669 | final corners 5:100842 6:7599 7:126 8:31 10:1 | strict 3:2
+ 456s prefixes 186/244 boards 3.18e+08 grown 1.46e+09 kept k7:8522813 | final corners 5:102141 6:7718 7:127 8:31 10:1 | strict 3:2
+ 491s prefixes 207/244 boards 3.55e+08 grown 1.55e+09 kept k7:9045796 | final corners 5:102236 6:7755 7:127 8:31 10:1 | strict 3:3
+ 533s prefixes 214/244 boards 3.77e+08 grown 1.68e+09 kept k7:9822078 | final corners 5:103627 6:7989 7:127 8:31 10:1 | strict 3:3
+ 564s prefixes 221/244 boards 3.87e+08 grown 1.78e+09 kept k7:10445801 | final corners 5:106045 6:7994 7:127 8:31 10:1 | strict 3:3
+ 601s prefixes 240/244 boards 4.22e+08 grown 1.88e+09 kept k7:10981619 | final corners 5:106465 6:8011 7:127 8:31 10:1 | strict 3:3
+DONE 608s prefixes 244/244 boards 4.31e+08 grown 1.89e+09 kept k7:11049690 | final corners 5:106469 6:8016 7:127 8:31 10:1 | strict 3:3

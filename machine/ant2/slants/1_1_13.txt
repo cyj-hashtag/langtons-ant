@@ -1,0 +1,2 @@
+step (1,1): 4096 basic strips, 49790 known, with a clean run 37112, both ways 37112 (1 s)
+drifting sweeps one ant can repeat: 0 of length 2, 0 of length 4 (1 s)

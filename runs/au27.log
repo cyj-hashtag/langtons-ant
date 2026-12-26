@@ -1,0 +1,19 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+ 113s prefixes 1/40 boards 1.36e+06 grown 1.49e+09 kept k6:220702 k7:400583 | final corners 5:596 6:1 | strict
+ 265s prefixes 4/40 boards 4.84e+06 grown 3.26e+09 kept k6:654764 k7:854254 | final corners 5:4086 6:2 | strict
+ 313s prefixes 6/40 boards 7.32e+06 grown 3.75e+09 kept k6:774442 k7:956182 | final corners 5:4289 6:2 | strict
+ 425s prefixes 8/40 boards 9.96e+06 grown 4.94e+09 kept k6:930189 k7:1084930 | final corners 5:4308 6:2 | strict
+ 541s prefixes 10/40 boards 1.52e+07 grown 6.36e+09 kept k6:1117549 k7:1246616 | final corners 5:4350 6:2 | strict
+ 768s prefixes 12/40 boards 1.73e+07 grown 7.88e+09 kept k6:1379784 k7:1620926 | final corners 5:4383 6:2 | strict
+ 813s prefixes 19/40 boards 2.5e+07 grown 8.13e+09 kept k6:2049997 k7:1662962 | final corners 5:4383 6:2 | strict
+ 843s prefixes 21/40 boards 2.72e+07 grown 8.44e+09 kept k6:2295259 k7:1734298 | final corners 5:4383 6:2 | strict
+ 899s prefixes 24/40 boards 3.2e+07 grown 9.39e+09 kept k6:2557296 k7:1910669 | final corners 5:4602 6:23 | strict
+ 978s prefixes 26/40 boards 3.64e+07 grown 1.01e+10 kept k6:2702313 k7:2038605 | final corners 5:5627 6:81 | strict
+ 1051s prefixes 27/40 boards 3.74e+07 grown 1.06e+10 kept k6:2793679 k7:2314004 | final corners 5:5627 6:81 | strict
+ 1119s prefixes 29/40 boards 3.87e+07 grown 1.1e+10 kept k6:2886402 k7:2396382 | final corners 5:5640 6:81 | strict
+ 1170s prefixes 32/40 boards 4.3e+07 grown 1.18e+10 kept k6:3025559 k7:2573837 | final corners 5:6891 6:147 | strict
+ 1278s prefixes 35/40 boards 4.63e+07 grown 1.26e+10 kept k6:3225206 k7:2838431 | final corners 5:6891 6:147 | strict
+ 1360s prefixes 37/40 boards 4.88e+07 grown 1.32e+10 kept k6:3357330 k7:3058752 | final corners 5:7137 6:147 | strict
+ 1397s prefixes 40/40 boards 5.15e+07 grown 1.34e+10 kept k6:3465894 k7:3094513 | final corners 5:7151 6:147 | strict
+DONE 1397s prefixes 40/40 boards 5.15e+07 grown 1.34e+10 kept k6:3465894 k7:3094513 | final corners 5:7151 6:147 | strict

@@ -1,0 +1,8 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+1 error generated.
+1 error generated.
+build error -11
+<kernel>:2:2: error: "host program and kernel file have different versions: rebuild the host program"
+#error "host program and kernel file have different versions: rebuild the host program"
+ ^
+

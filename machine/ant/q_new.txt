@@ -1,0 +1,3 @@
+rm -f evolve.stop; for x in "7 3500 3000 40" "6 3500 3000 8" "5 3500 2500 1" "4 2500 700 1"; do set -- $x; SFAST=1 SL=4 SCORE=runs/kn$1.score GF=1000 GA=600 GTE=12000 HMAX=9500 CHUNK=$4 L5=15360 timeout 420 ./gpu/gclose6 runs/kn$1.cores 8 $2 $3 runs/kx$1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/kx$1.log 2>&1; done
+head -1000 runs/pre4.txt > runs/pre4k.txt; bash pf.sh runs/pre4k.txt 8 1400 p8a
+python3 evolve.py 10 >> runs/evolve.log 2>&1

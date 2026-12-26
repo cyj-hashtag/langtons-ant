@@ -1,0 +1,2 @@
+cores 1855, starting at 0, KT 8 W 1500 S 1000 limits 600 450 1200 12000
+DONE 4s cores 1855/1855 boards 8.423e+07 (1.96e+07/s) parents 5.25e+05 | corners 5:1810 6:656 7:296 8:4 9:7 10:2 | loose 8:26 | tidy 4:1251 5:28 6:1 | redo 11.0% bad 174807 | alive 16 long 0 | gpu base 1s leaf 3s

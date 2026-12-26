@@ -1,0 +1,20 @@
+11041756 strips known, 14 different drifting sweeps up to length 2 (156 s)
+#0 drift +4 : E4(1) #### W20(3) #### | weight R 0.000 L 0.000 | right ends: ; left ends:
+#1 drift -4 : E20(-3) #### W4(-1) #### | weight R 0.000 L 0.000 | right ends: ; left ends:
+#2 drift +1 : E4(0) ####/..../..##/..../##.. W24(1) ####/..##/..../##.. | weight R 0.062 L 0.000 | right ends: ; left ends:
+#3 drift +1 : E4(1) ..##/..../##../#### W24(0) ..##/..../##../..../#### | weight R 0.000 L 0.062 | right ends: ; left ends:
+#4 drift -1 : E24(-1) ####/..../..##/..../##.. W4(0) ####/..##/..../##.. | weight R 0.062 L 0.000 | right ends: ; left ends:
+#5 drift -1 : E24(0) ..##/..../##../#### W4(-1) ..##/..../##../..../#### | weight R 0.000 L 0.062 | right ends: ; left ends:
+#6 drift +1 : E4(0) ####/..../..../..##/..../##.. W24(1) ####/..../..##/..../##.. | weight R 0.000 L 0.000 | right ends: ; left ends:
+#7 drift +1 : E4(0) ####/..../#..#/##../#..#/##.. W16(1) ####/#..#/##../#..#/##.. | weight R 0.000 L 0.000 | right ends: ; left ends:
+#8 drift +1 : E4(1) #..#/##../#..#/##../#### W16(0) #..#/##../#..#/##../..../#### | weight R 0.000 L 0.000 | right ends: ; left ends:
+#9 drift +1 : E4(1) ..##/..../##../..../#### W24(0) ..##/..../##../..../..../#### | weight R 0.000 L 0.000 | right ends: ; left ends:
+#10 drift -1 : E24(-1) ####/..../..../..##/..../##.. W4(0) ####/..../..##/..../##.. | weight R 0.000 L 0.000 | right ends: ; left ends:
+#11 drift -1 : E16(-1) ####/..../#..#/##../#..#/##.. W4(0) ####/#..#/##../#..#/##.. | weight R 0.000 L 0.000 | right ends: ; left ends:
+#12 drift -1 : E16(0) #..#/##../#..#/##../#### W4(-1) #..#/##../#..#/##../..../#### | weight R 0.000 L 0.000 | right ends: ; left ends:
+#13 drift -1 : E24(0) ..##/..../##../..../#### W4(-1) ..##/..../##../..../..../#### | weight R 0.000 L 0.000 | right ends: ; left ends:
+sweeps with both ends found: 0 (156 s)
+
+real	2m42.286s
+user	85m45.427s
+sys	0m9.633s

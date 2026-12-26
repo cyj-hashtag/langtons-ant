@@ -1,0 +1,12 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+prefixes 46010, starting at 0
+ 30s prefixes 5802/46010 boards 3.628e+09 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:10099 10:2171 11:980 12:457 13:84 14:47 15:43 16:3 | strict | tidy | long 0 | gpu base 3s leaf 26s
+ 60s prefixes 11287/46010 boards 7.244e+09 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:20206 10:4250 11:1848 12:813 13:182 14:112 15:67 16:7 17:1 18:1 | strict | tidy | long 0 | gpu base 7s leaf 51s
+ 90s prefixes 16931/46010 boards 1.089e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:30216 10:6405 11:2726 12:1239 13:304 14:189 15:85 16:11 17:1 18:2 | strict | tidy | long 0 | gpu base 10s leaf 77s
+ 120s prefixes 22463/46010 boards 1.455e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:40018 10:8673 11:3756 12:1551 13:391 14:225 15:103 16:11 17:2 18:2 | strict | tidy | long 0 | gpu base 14s leaf 103s
+ 150s prefixes 28252/46010 boards 1.821e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:51736 10:11218 11:4887 12:1879 13:473 14:302 15:130 16:13 17:2 18:2 | strict | tidy | long 0 | gpu base 17s leaf 128s
+ 180s prefixes 33933/46010 boards 2.184e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:61906 10:13385 11:5790 12:2251 13:558 14:345 15:142 16:16 17:3 18:3 | strict | tidy | long 0 | gpu base 21s leaf 154s
+ 210s prefixes 39582/46010 boards 2.55e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:71346 10:15503 11:6828 12:2605 13:661 14:399 15:165 16:17 17:5 18:3 | strict | tidy | long 0 | gpu base 24s leaf 180s
+ 240s prefixes 45350/46010 boards 2.916e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:83794 10:18903 11:8205 12:2960 13:757 14:446 15:183 16:18 17:6 18:3 | strict | tidy | long 0 | gpu base 28s leaf 206s
+DONE 243s prefixes 46010/46010 boards 2.954e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:84705 10:19121 11:8265 12:3014 13:769 14:454 15:183 16:18 17:6 18:3 | strict | tidy | long 0 | gpu base 28s leaf 209s

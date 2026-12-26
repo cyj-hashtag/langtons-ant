@@ -1,0 +1,14 @@
+# compiled programs: rebuild from the .cpp files
+*.exe
+*.obj
+*.pyc
+__pycache__/
+# stays on this computer: address of the rented machine, list of private words, archives (attached to the release instead)
+/tools/machine.sh
+/tools/private.txt
+/backup/
+# raw candidate lists (3 GB): in the archives of the release. Small logs are added by tools/backup.sh
+/runs/
+/auto/rseen.txt
+# files of other people, see README.md
+/sources/

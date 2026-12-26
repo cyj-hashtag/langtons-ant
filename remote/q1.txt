@@ -1,0 +1,7 @@
+./gpu/gclose runs/k6a.out.nuclei 7 1100 600 runs/cl6a_7.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6a_7.log 2>&1
+NOGROW=1 GF0=1000 ./gpu/gfull3 5 8 1500 0 64 0 64 runs/k5.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k5.log 2>&1
+./gpu/gclose runs/k5.out.nuclei 6 1100 600 runs/cl5_6.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_6.log 2>&1
+./gpu/gclose runs/k5.out.nuclei 7 1100 600 runs/cl5_7.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_7.log 2>&1
+until grep -q "corners at KT  " runs/c6.log; do sleep 2; done; cut -d' ' -f3- runs/c6.nuc > runs/c6.cores; ./gpu/gclose runs/c6.cores 8 1100 600 runs/cl6c.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6c.log 2>&1
+NOGROW=1 GF0=800 ./gpu/gfull3 6 8 1200 1001 32095 0 19300 runs/k6b.out 0 64 9216 10000000 48 /hy-tmp/ant >> runs/k6b.log 2>&1
+./gpu/gclose runs/k6b.out.nuclei 8 1100 600 runs/cl6b.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6b.log 2>&1

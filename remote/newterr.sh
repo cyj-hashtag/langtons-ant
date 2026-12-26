@@ -1,0 +1,5 @@
+#!/bin/bash
+# switch the self-steering search back to the wide scans (later beginnings), then restart it through the queue; it still stops at 06:00 machine time (stopat.sh)
+cd /hy-tmp/ant; cp evolve.py evolve_before.py; sed -i "s/^ALL=\[t for t in SZ if t!='A'\]/ALL=[t for t in SZ if t!='A']+list(U)/; s/; ALL=\[t for t in SZ if t!='A'\]  /; ALL=[t for t in SZ if t!='A']+list(U)  /" evolve.py; grep -c "+list(U)" evolve.py; python3 -m py_compile evolve.py && echo "syntax ok"
+H=$(python3 -c "import datetime as d; n=d.datetime.now(); e=n.replace(hour=6,minute=0,second=0); e+=d.timedelta(days=1) if e<n else d.timedelta(0); print(round((e-n).total_seconds()/3600,2))"); echo "rm -f evolve.stop; python3 evolve.py $H >> runs/evolve.log 2>&1" >> queue.txt; tail -1 queue.txt; touch evolve.stop
+for i in $(seq 1 40); do sleep 3; tail -1 runs/queue.log | grep -q "evolve.py $H" && break; done; sleep 12; tail -2 runs/queue.log | cut -c1-110; ps -eo etime,args | grep -E "evolve.py|gfull6|gclose6|stopat" | grep -v grep | cut -c1-110; tail -3 runs/evolve.log | cut -c1-190; ls evolve.stop 2>/dev/null

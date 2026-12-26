@@ -1,0 +1,5 @@
+#!/bin/bash
+# uscan.sh K TM tag [minblocks] [lo hi parts] : universal search over all K-square boards met by step TM; candidates checked for 200,000 steps on the CPUs
+cd /hy-tmp/ant; T=$3; rm -f runs/$T.out runs/$T.out.* runs/$T.cand runs/$T.ver runs/$T.v_*; UNI=${4:-9} GF0=1536 GTE=9000 L5=15360 REP=30 ./gpu/gfull6p $1 $1 $2 0 ${7:-64} ${5:-0} ${6:-64} runs/$T.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/$T.log 2>&1; tail -1 runs/$T.log | cut -c1-330
+awk '{k=$6; s=""; for(i=7;i<7+k;i++) s=s" "$i; print "0 0 0 0 0 "k s}' runs/$T.out | sort -u > runs/$T.cand; rm -f runs/$T.v_*; split -n l/40 runs/$T.cand runs/$T.v_; for f in runs/$T.v_*; do ./engine/verify $f 200000 6 > $f.res 2>/dev/null & done; wait; cat runs/$T.v_*.res > runs/$T.ver; rm -f runs/$T.v_*
+echo "$T: candidates $(wc -l < runs/$T.cand), without a highway after 200000 steps: $(grep -c ^ALIVE runs/$T.ver)"; grep ^ALIVE runs/$T.ver | head -10; echo "highest wall counts:"; sort -k1,1nr runs/$T.out | head -4 | cut -c1-90; echo "latest highway onsets:"; grep ^HIGHWAY runs/$T.ver | sort -k3,3nr | head -3 | cut -c1-110

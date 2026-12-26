@@ -1,0 +1,5 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+cores 74261, starting at 0, KT 8 W 2500 S 2000 limits 600 450 1200 12000
+60s cores 73200/74261 boards 1.057e+10 (1.76e+08/s) parents 3.43e+07 | corners 5:3113 6:1444 7:426 8:15 9:1 10:10 11:7 | loose 8:652 9:168 10:73 11:15 12:7 | tidy 4:4562 5:143 6:71 7:30 10:1 | redo 0.2% bad 2673412 | alive 676 long 0 | gpu base 9s leaf 48s
+DONE 61s cores 74261/74261 boards 1.071e+10 (1.76e+08/s) parents 3.48e+07 | corners 5:3128 6:1448 7:426 8:15 9:1 10:10 11:7 | loose 8:662 9:168 10:73 11:15 12:7 | tidy 4:4565 5:144 6:71 7:30 10:1 | redo 0.2% bad 2712635 | alive 676 long 0 | gpu base 10s leaf 49s

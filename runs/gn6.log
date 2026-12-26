@@ -1,0 +1,30 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+ 32s prefixes 45/9120 boards 2.7e+08 grown 0 kept k6:0 k7:0 | clean nuclei 724 | strict
+ 62s prefixes 58/9120 boards 5.41e+08 grown 0 kept k6:0 k7:0 | clean nuclei 18119 | strict
+ 93s prefixes 73/9120 boards 8.18e+08 grown 0 kept k6:0 k7:0 | clean nuclei 25399 | strict
+ 124s prefixes 103/9120 boards 1.04e+09 grown 0 kept k6:0 k7:0 | clean nuclei 26092 | strict
+ 157s prefixes 109/9120 boards 1.17e+09 grown 0 kept k6:0 k7:0 | clean nuclei 26576 | strict
+ 188s prefixes 124/9120 boards 1.28e+09 grown 0 kept k6:0 k7:0 | clean nuclei 26995 | strict
+ 227s prefixes 140/9120 boards 1.42e+09 grown 0 kept k6:0 k7:0 | clean nuclei 29010 | strict
+ 262s prefixes 146/9120 boards 1.56e+09 grown 0 kept k6:0 k7:0 | clean nuclei 29656 | strict
+ 302s prefixes 161/9120 boards 1.71e+09 grown 0 kept k6:0 k7:0 | clean nuclei 32702 | strict
+ 336s prefixes 169/9120 boards 1.84e+09 grown 0 kept k6:0 k7:0 | clean nuclei 33421 | strict
+ 367s prefixes 188/9120 boards 2.04e+09 grown 0 kept k6:0 k7:0 | clean nuclei 34753 | strict
+ 398s prefixes 206/9120 boards 2.32e+09 grown 0 kept k6:0 k7:0 | clean nuclei 36050 | strict
+ 434s prefixes 244/9120 boards 2.64e+09 grown 0 kept k6:0 k7:0 | clean nuclei 40100 | strict
+ 464s prefixes 275/9120 boards 2.93e+09 grown 0 kept k6:0 k7:0 | clean nuclei 43731 | strict
+ 499s prefixes 285/9120 boards 3.22e+09 grown 0 kept k6:0 k7:0 | clean nuclei 45564 | strict
+ 529s prefixes 322/9120 boards 3.59e+09 grown 0 kept k6:0 k7:0 | clean nuclei 75368 | strict
+ 562s prefixes 332/9120 boards 3.87e+09 grown 0 kept k6:0 k7:0 | clean nuclei 76358 | strict
+ 598s prefixes 354/9120 boards 4.17e+09 grown 0 kept k6:0 k7:0 | clean nuclei 77891 | strict
+ 630s prefixes 378/9120 boards 4.43e+09 grown 0 kept k6:0 k7:0 | clean nuclei 79597 | strict
+ 662s prefixes 395/9120 boards 4.69e+09 grown 0 kept k6:0 k7:0 | clean nuclei 84149 | strict
+ 692s prefixes 417/9120 boards 5.02e+09 grown 0 kept k6:0 k7:0 | clean nuclei 87199 | strict
+ 725s prefixes 440/9120 boards 5.46e+09 grown 0 kept k6:0 k7:0 | clean nuclei 89198 | strict
+ 760s prefixes 465/9120 boards 5.78e+09 grown 0 kept k6:0 k7:0 | clean nuclei 91297 | strict
+ 792s prefixes 472/9120 boards 6.04e+09 grown 0 kept k6:0 k7:0 | clean nuclei 93028 | strict
+ 824s prefixes 500/9120 boards 6.33e+09 grown 0 kept k6:0 k7:0 | clean nuclei 93950 | strict
+ 858s prefixes 515/9120 boards 6.65e+09 grown 0 kept k6:0 k7:0 | clean nuclei 96690 | strict
+ 892s prefixes 535/9120 boards 6.95e+09 grown 0 kept k6:0 k7:0 | clean nuclei 100490 | strict
+ 922s prefixes 550/9120 boards 7.23e+09 grown 0 kept k6:0 k7:0 | clean nuclei 101744 | strict

@@ -1,0 +1,11 @@
+step limit per visit 420:
+AaBa     line moves -4, reach  6, up to 27 unknown squares: nodes 2.28e+08, complete cycles 4.83e+05, SELF-REBUILDING: 0  (0.8 s)
+AaBa     line moves -4, reach  9, up to 27 unknown squares: nodes 2.24e+08, complete cycles 8.57e+05, SELF-REBUILDING: 0  (0.8 s)
+step limit per visit 1500:
+AaBa     line moves -4, reach  6, up to 27 unknown squares: nodes 2.28e+08, complete cycles 4.83e+05, SELF-REBUILDING: 0  (0.8 s)
+AaBa     line moves -4, reach  9, up to 27 unknown squares: nodes 2.25e+08, complete cycles 8.57e+05, SELF-REBUILDING: 0  (0.8 s)
+AaBa     line moves -4, reach  3, up to 34 unknown squares: nodes 1.74e+10, complete cycles 0, SELF-REBUILDING: 0  (45.3 s)
+AaBa     line moves -4, reach  4, up to 34 unknown squares: nodes 2.51e+10, complete cycles 7.23e+06, SELF-REBUILDING: 0  (67.4 s)
+AaBa     line moves -4, reach  9, up to 34 unknown squares: nodes 2.72e+10, complete cycles 7.54e+07, SELF-REBUILDING: 0  (78.5 s)
+AaBa     line moves -4, reach 10, up to 34 unknown squares: nodes 2.74e+10, complete cycles 8.72e+07, SELF-REBUILDING: 0  (81.0 s)
+finished

@@ -1,0 +1,1 @@
+GF=500 GA=400 SL=3 SCORE=runs/k5_h3.score L5=15360 ./gpu/gclose6 runs/k5_rank2.cores 8 1100 600 runs/cl5_8b.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl5_8b.log 2>&1

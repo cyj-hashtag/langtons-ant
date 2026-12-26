@@ -1,0 +1,21 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+LONG 6 corners: 1,-1 2,1 3,3 -2,6 -5,8 9,10 4,12 -12,7
+31s prefixes 21/2012 boards 2.1e+07 nuclei 42789 grown 8.25e+06 | corners 3:21080 4:366 5+:995
+63s prefixes 65/2012 boards 4.97e+07 nuclei 64801 grown 1.18e+07 | corners 3:28392 4:524 5+:1107
+94s prefixes 109/2012 boards 7.83e+07 nuclei 79366 grown 1.18e+07 | corners 3:28392 4:524 5+:1107
+125s prefixes 141/2012 boards 1.04e+08 nuclei 88899 grown 1.58e+07 | corners 3:37847 4:1021 5+:1695
+156s prefixes 171/2012 boards 1.33e+08 nuclei 99771 grown 1.58e+07 | corners 3:37847 4:1021 5+:1695
+208s prefixes 202/2012 boards 1.63e+08 nuclei 112101 grown 1.94e+07 | corners 3:44304 4:1861 5+:1789
+238s prefixes 347/2012 boards 2.98e+08 nuclei 153456 grown 2.65e+07 | corners 3:60518 4:2250 5+:2248
+268s prefixes 441/2012 boards 3.73e+08 nuclei 176999 grown 3e+07 | corners 3:72001 4:2368 5+:2367
+LONG 11 corners: 2,1 -2,1 3,6 8,2 10,-1 2,10 13,3 14,12
+LONG 7 corners: 2,1 -2,1 3,6 8,2 10,-1 2,10 13,3 7,15
+LONG 7 corners: 2,1 -2,1 3,6 8,2 10,-1 2,10 13,3 9,18
+298s prefixes 554/2012 boards 4.57e+08 nuclei 209218 grown 3.71e+07 | corners 3:84849 4:3008 5+:2409
+328s prefixes 674/2012 boards 5.6e+08 nuclei 226534 grown 4.06e+07 | corners 3:91059 4:3238 5+:2424
+358s prefixes 795/2012 boards 6.59e+08 nuclei 237234 grown 4.06e+07 | corners 3:91059 4:3238 5+:2424
+388s prefixes 882/2012 boards 7.49e+08 nuclei 247584 grown 4.43e+07 | corners 3:100083 4:4151 5+:3051
+426s prefixes 977/2012 boards 8.37e+08 nuclei 255443 grown 4.43e+07 | corners 3:100083 4:4151 5+:3051
+456s prefixes 1095/2012 boards 9.39e+08 nuclei 266596 grown 4.77e+07 | corners 3:108618 4:5136 5+:3073
+486s prefixes 1131/2012 boards 9.82e+08 nuclei 267552 grown 4.77e+07 | corners 3:108618 4:5136 5+:3073

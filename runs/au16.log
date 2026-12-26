@@ -1,0 +1,6 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+ 38s prefixes 8/40 boards 1.38e+07 grown 4.72e+08 kept k6:104731 k7:93329 | final corners 5:3294 6:159 9:1 | strict
+ 69s prefixes 25/40 boards 4.82e+07 grown 7.11e+08 kept k6:171040 k7:137576 | final corners 5:3339 6:160 9:1 | strict
+ 105s prefixes 32/40 boards 5.82e+07 grown 1.18e+09 kept k6:287615 k7:219734 | final corners 5:4247 6:202 7:218 9:1 11:5 | strict
+DONE 123s prefixes 40/40 boards 7.25e+07 grown 1.47e+09 kept k6:350682 k7:296833 | final corners 5:4319 6:293 7:221 9:1 11:5 | strict 3:3

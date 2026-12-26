@@ -1,0 +1,40 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+prefixes 24351, starting at 0
+ 60s prefixes 349/24351 boards 5.242e+09 (9.73e+07/s) nuclei 59019 one-more 246415 grown 6.07e+08 | corners 5:265 6:119 | strict 3:1 | long 0
+ 120s prefixes 716/24351 boards 9.858e+09 (9.29e+07/s) nuclei 124503 one-more 445311 grown 1.29e+09 | corners 5:318 6:127 | strict 3:1 | long 0
+ 180s prefixes 1123/24351 boards 1.518e+10 (9.42e+07/s) nuclei 173101 one-more 648361 grown 1.81e+09 | corners 5:418 6:134 7:3 | strict 3:4 | long 0
+ 241s prefixes 1495/24351 boards 2.05e+10 (9.45e+07/s) nuclei 215207 one-more 872730 grown 2.27e+09 | corners 5:6057 6:351 7:98 9:1 | strict 3:13 | long 0
+ 301s prefixes 1880/24351 boards 2.566e+10 (9.48e+07/s) nuclei 279444 one-more 1070029 grown 2.9e+09 | corners 5:6107 6:353 7:98 9:1 | strict 3:13 | long 0
+ 361s prefixes 2333/24351 boards 3.116e+10 (9.54e+07/s) nuclei 318371 one-more 1270802 grown 3.32e+09 | corners 5:6267 6:368 7:102 9:1 | strict 3:13 | long 0
+ 422s prefixes 2707/24351 boards 3.66e+10 (9.58e+07/s) nuclei 365678 one-more 1478665 grown 3.8e+09 | corners 5:6830 6:373 7:113 9:1 | strict 3:13 | long 0
+ 481s prefixes 3112/24351 boards 4.195e+10 (9.6e+07/s) nuclei 411396 one-more 1690213 grown 4.29e+09 | corners 5:7178 6:410 7:116 9:1 | strict 3:13 | long 0
+ 541s prefixes 3467/24351 boards 4.688e+10 (9.6e+07/s) nuclei 482703 one-more 2304268 grown 5.1e+09 | corners 5:7781 6:452 7:120 9:1 | strict 3:54 | long 0
+ 602s prefixes 3803/24351 boards 5.207e+10 (9.62e+07/s) nuclei 548257 one-more 2670956 grown 5.8e+09 | corners 5:9326 6:528 7:140 9:7 | strict 3:54 | long 0
+ 662s prefixes 4199/24351 boards 5.75e+10 (9.65e+07/s) nuclei 601004 one-more 3015265 grown 6.38e+09 | corners 5:9418 6:530 7:140 9:7 | strict 3:68 | long 0
+ 722s prefixes 4743/24351 boards 6.311e+10 (9.68e+07/s) nuclei 639032 one-more 3213362 grown 6.78e+09 | corners 5:10178 6:538 7:140 9:7 | strict 3:68 | long 0
+ 783s prefixes 5135/24351 boards 6.879e+10 (9.7e+07/s) nuclei 674761 one-more 3435702 grown 7.17e+09 | corners 5:10558 6:574 7:140 9:7 | strict 3:68 | long 0
+ 843s prefixes 5533/24351 boards 7.411e+10 (9.72e+07/s) nuclei 738489 one-more 3681809 grown 7.84e+09 | corners 5:10732 6:756 7:140 9:7 10:2 | strict 3:270 4:2 6:1 | long 0
+ 903s prefixes 5971/24351 boards 7.952e+10 (9.74e+07/s) nuclei 794608 one-more 4027484 grown 8.45e+09 | corners 5:12445 6:846 7:140 9:7 10:2 | strict 3:271 4:2 6:1 | long 0
+ 963s prefixes 6263/24351 boards 8.465e+10 (9.72e+07/s) nuclei 839578 one-more 4276248 grown 8.94e+09 | corners 5:13154 6:986 7:141 9:7 10:2 | strict 3:272 4:2 6:1 | long 0
+ 1023s prefixes 6659/24351 boards 9.022e+10 (9.74e+07/s) nuclei 882920 one-more 4504519 grown 9.41e+09 | corners 5:13654 6:998 7:141 9:7 10:2 | strict 3:272 4:2 6:1 | long 0
+ 1083s prefixes 6977/24351 boards 9.482e+10 (9.75e+07/s) nuclei 1007224 one-more 4932561 grown 1.08e+10 | corners 5:13874 6:1007 7:141 9:7 10:2 | strict 3:272 4:2 6:1 | long 0
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+prefixes 24351, starting at 6897
+ 60s prefixes 7326/24351 boards 7.637e+09 (1.52e+08/s) nuclei 144360 one-more 502238 grown 1.56e+09 | corners 5:232 6:9 7:1 | strict | long 0 | gpu base 17s leaf 33s
+ 121s prefixes 7960/24351 boards 1.633e+10 (1.59e+08/s) nuclei 266485 one-more 1149430 grown 2.87e+09 | corners 5:9879 6:149 7:2 | strict 3:3 | long 0 | gpu base 36s leaf 70s
+ 181s prefixes 8586/24351 boards 2.566e+10 (1.62e+08/s) nuclei 343037 one-more 1550831 grown 3.67e+09 | corners 5:10538 6:181 7:2 10:1 | strict 3:19 4:2 | long 0 | gpu base 54s leaf 107s
+ 241s prefixes 9247/24351 boards 3.429e+10 (1.61e+08/s) nuclei 430714 one-more 1932407 grown 4.58e+09 | corners 5:11188 6:782 7:14 10:1 | strict 3:20 4:4 | long 0 | gpu base 73s leaf 142s
+ 301s prefixes 9903/24351 boards 4.354e+10 (1.63e+08/s) nuclei 504153 one-more 2406604 grown 5.38e+09 | corners 5:12013 6:1090 7:14 10:1 | strict 3:20 4:4 | long 0 | gpu base 91s leaf 178s
+ 361s prefixes 10527/24351 boards 5.047e+10 (1.63e+08/s) nuclei 779079 one-more 2898979 grown 8.21e+09 | corners 5:12596 6:1115 7:14 8:2 10:1 | strict 3:104 4:4 | long 0 | gpu base 109s leaf 212s
+ 421s prefixes 11056/24351 boards 5.959e+10 (1.63e+08/s) nuclei 870479 one-more 3278608 grown 9.16e+09 | corners 5:65831 6:4352 7:58 8:77 10:1 | strict 3:105 4:4 | long 0 | gpu base 128s leaf 249s
+ 481s prefixes 11729/24351 boards 6.855e+10 (1.64e+08/s) nuclei 979284 one-more 3678277 grown 1.02e+10 | corners 5:68051 6:4441 7:100 8:77 9:6 10:1 | strict 3:106 4:4 | long 0 | gpu base 146s leaf 285s
+ 541s prefixes 12431/24351 boards 7.797e+10 (1.64e+08/s) nuclei 1059470 one-more 4085060 grown 1.11e+10 | corners 5:68296 6:4499 7:101 8:77 9:6 10:1 | strict 3:106 4:4 | long 0 | gpu base 163s leaf 323s
+ 601s prefixes 13143/24351 boards 8.645e+10 (1.63e+08/s) nuclei 1130073 one-more 4428152 grown 1.18e+10 | corners 5:69015 6:4721 7:344 8:77 9:6 10:1 11:5 | strict 3:132 4:4 | long 0 | gpu base 180s leaf 357s
+ 661s prefixes 13803/24351 boards 9.507e+10 (1.63e+08/s) nuclei 1188154 one-more 4740924 grown 1.24e+10 | corners 5:69199 6:5387 7:465 8:77 9:6 10:2 11:5 | strict 3:149 4:4 | long 0 | gpu base 196s leaf 390s
+ 721s prefixes 14482/24351 boards 1.039e+11 (1.63e+08/s) nuclei 1290214 one-more 5188129 grown 1.35e+10 | corners 5:69633 6:5403 7:466 8:77 9:6 10:2 11:5 | strict 3:149 4:4 | long 0 | gpu base 215s leaf 426s
+ 781s prefixes 15078/24351 boards 1.129e+11 (1.63e+08/s) nuclei 1363134 one-more 5569204 grown 1.42e+10 | corners 5:69903 6:5421 7:466 8:77 9:6 10:2 11:5 | strict 3:150 4:4 | long 0 | gpu base 233s leaf 462s
+ 841s prefixes 15755/24351 boards 1.217e+11 (1.63e+08/s) nuclei 1468331 one-more 6040277 grown 1.53e+10 | corners 5:89362 6:15852 7:589 8:340 9:6 10:2 11:5 | strict 3:151 4:4 | long 0 | gpu base 251s leaf 497s
+ 901s prefixes 16415/24351 boards 1.306e+11 (1.63e+08/s) nuclei 1564283 one-more 6464749 grown 1.63e+10 | corners 5:89831 6:15919 7:613 8:344 9:8 10:2 11:5 | strict 3:156 4:4 | long 0 | gpu base 269s leaf 533s
+ 961s prefixes 17059/24351 boards 1.398e+11 (1.63e+08/s) nuclei 1653642 one-more 6964696 grown 1.72e+10 | corners 5:90023 6:15934 7:636 8:348 9:10 10:2 11:5 | strict 3:162 4:4 | long 0 | gpu base 287s leaf 570s

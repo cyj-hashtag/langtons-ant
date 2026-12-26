@@ -1,0 +1,12 @@
+// harvest: distinct corner words (leave phase, word, enter phase) with spiral-like phases from many boards. harvest files... ; output on stdout: fe turn fs count families word
+#include "tmpl.h"
+#include <unordered_map>
+#include <set>
+struct W{ std::string w; int fe,turn,fs; u32 n=0; std::set<u32> fam; };
+int main(int ac,char**av){ std::vector<std::string> L; for(int i=2;i<ac;i++){ FILE*f=fopen(av[i],"r"); if(!f) continue; char b[1024]; while(fgets(b,1024,f)) L.push_back(b); fclose(f); } int nt=atoi(av[1]); std::vector<std::unordered_map<u64,W>> H(nt); std::atomic<size_t> nx{0}; std::vector<std::thread> th;
+  for(int q=0;q<nt;q++) th.emplace_back([&,q]{ TS*n=(TS*)_mm_malloc(sizeof(TS),64); std::vector<u8> tr(16384); auto&M=H[q]; for(;;){ size_t id=nx++; if(id>=L.size()) break; char b[1024]; strncpy(b,L[id].c_str(),1023); b[1023]=0; int xy[12][2],k=0; for(char*p=strtok(b," \n");p;p=strtok(0," \n")) if(strchr(p,',')&&k<12){ sscanf(p,"%d,%d",&xy[k][0],&xy[k][1]); k++; } if(!k) continue; tsInit(*n); for(int a=0;a<k;a++) tsPut(*n,xy[a][0],xy[a][1]); u32 fam=0; for(int a=0;a<3&&a<k;a++) fam=fam*8191u+(u32)((xy[a][0]+64)*131+xy[a][1]+64);
+      int left=k; int e0=-1,fe0=0,d0=0,s1=-1,last=0; while(n->t<9000){ int r0=n->run; int c=n->c[tsP(*n)]; tr[n->t]=(u8)(c&1); if((c&3)==1) left--; tsStep(*n); if(n->run>=0){ last=n->t; if(s1<0){ s1=n->t-32; while(s1>0&&tr[s1-1]==tr[s1+31]) s1--; u32 w=(u32)n->hist; int sl=(w*HM)>>(32-HB); int d=(n->h+HO[sl])&3; int fs=((HP[sl]-(n->t-s1))%32+64)%32; if(e0>=0&&s1>=e0&&s1-e0<=440){ int turn=(d-d0)&3; if(turn==3&&(((PH_L>>fe0)&1)||fe0==22)&&((PH_E>>fs)&1)){ u64 h=1469598103934665603ull; for(int j=e0;j<s1;j++) h=(h^(tr[j]?2:1))*1099511628211ull; h=h*32+fe0; auto&I=M[h]; if(!I.n){ for(int j=e0;j<s1;j++) I.w+=tr[j]?'L':'R'; I.turn=turn;I.fs=fs;I.fe=fe0; } I.n++; if(I.fam.size()<50) I.fam.insert(fam); } } d0=d; } }
+            else if(s1>=0){ e0=n->t-1; fe0=r0; s1=-1; }
+            if(!left&&n->t-last>1200) break; } } });
+  for(auto&x:th)x.join(); auto&A=H[0]; for(int q=1;q<nt;q++) for(auto&k:H[q]){ auto&I=A[k.first]; if(!I.n) I=k.second; else { I.n+=k.second.n; for(u32 f:k.second.fam) if(I.fam.size()<50) I.fam.insert(f); } }
+  std::vector<W*> v; for(auto&k:A) v.push_back(&k.second); std::sort(v.begin(),v.end(),[](W*a,W*b){return a->fam.size()!=b->fam.size()?a->fam.size()>b->fam.size():a->n>b->n;}); for(auto*I:v) printf("%d %d %d %u %zu %s\n",I->fe,I->turn,I->fs,I->n,I->fam.size(),I->w.empty()?"-":I->w.c_str()); fprintf(stderr,"boards %zu distinct corner words %zu\n",L.size(),v.size()); }

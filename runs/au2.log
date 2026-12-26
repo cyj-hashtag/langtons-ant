@@ -1,0 +1,14 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+ 45s prefixes 4/40 boards 8.45e+06 grown 1.5e+08 kept k6:59655 k7:72812 | final corners 5:18532 6:3640 7:280 8:11 9:34 11:1 | strict
+ 137s prefixes 5/40 boards 9.06e+06 grown 4.87e+08 kept k6:114836 k7:294096 | final corners 5:179013 6:6826 7:281 8:11 9:38 11:1 | strict
+ 199s prefixes 11/40 boards 2.17e+07 grown 6.96e+08 kept k6:169867 k7:433273 | final corners 5:424115 6:87849 7:2332 8:2250 9:52 10:92 11:1 | strict
+ 237s prefixes 13/40 boards 2.51e+07 grown 8.38e+08 kept k6:196568 k7:458243 | final corners 5:424212 6:88007 7:2334 8:2250 9:52 10:94 11:1 | strict 3:51 6:1
+ 277s prefixes 17/40 boards 3.72e+07 grown 9.66e+08 kept k6:226052 k7:507376 | final corners 5:428256 6:88232 7:2375 8:2250 9:55 10:94 11:3 | strict 3:96 4:4 6:1
+ 320s prefixes 18/40 boards 3.81e+07 grown 1.13e+09 kept k6:246849 k7:606482 | final corners 5:436249 6:88288 7:2375 8:2250 9:55 10:94 11:3 | strict 3:96 4:4 6:1
+ 382s prefixes 20/40 boards 3.95e+07 grown 1.37e+09 kept k6:277980 k7:718767 | final corners 5:440153 6:88883 7:2380 8:2250 9:55 10:94 11:3 | strict 3:96 4:4 6:1
+ 431s prefixes 28/40 boards 4.93e+07 grown 1.69e+09 kept k6:348331 k7:888188 | final corners 5:446683 6:89498 7:2387 8:2250 9:55 10:94 11:3 | strict 3:104 4:4 6:1
+ 493s prefixes 32/40 boards 5.57e+07 grown 2.13e+09 kept k6:418559 k7:1069441 | final corners 5:464366 6:90226 7:2391 8:2250 9:55 10:94 11:3 | strict 3:104 4:4 6:1
+ 525s prefixes 33/40 boards 5.78e+07 grown 2.37e+09 kept k6:455354 k7:1107047 | final corners 5:464425 6:90238 7:2391 8:2250 9:55 10:94 11:3 | strict 3:104 4:4 6:1
+ 565s prefixes 40/40 boards 6.9e+07 grown 2.65e+09 kept k6:503890 k7:1198867 | final corners 5:465936 6:90365 7:2395 8:2250 9:55 10:94 11:3 | strict 3:104 4:4 6:1
+DONE 565s prefixes 40/40 boards 6.9e+07 grown 2.65e+09 kept k6:503890 k7:1198867 | final corners 5:465936 6:90365 7:2395 8:2250 9:55 10:94 11:3 | strict 3:104 4:4 6:1

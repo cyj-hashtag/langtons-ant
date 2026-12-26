@@ -1,0 +1,7 @@
+  61s tasks 435/2012
+  121s tasks 1103/2012
+  181s tasks 1790/2012
+K=7 TM=1400 KT=8 tasks done 2012 of 2012 | enumerated 1.854e+09 nuclei 11182703 (q3 0 q4 0) boards 3.661e+09 steps 1.752e+12 (479/bd) 200.5s 8.74e+09 st/s SURV 6
+  template walks 11462188, boards with >=4 corners:
+  consecutive corners at KT-1: 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+  consecutive corners at KT  : 1:8500621 2:304167 3:91 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0

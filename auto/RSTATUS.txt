@@ -1,0 +1,386 @@
+2026-12-27 01:24:47
+c6_f1.log: DONE 1s cores 1044568/1044568 boards 1.878e+08 (1.98e+08/s) parents 1.04e+06 | corners 5:210 6:282 7:20 8:9 | loose 9:1 | fast 4:1260 5:74 6:2 7:2 | redo 6.8% bad 229403 | alive 4 long 0 | gpu base 0s leaf 1s
+c6.log:   consecutive corners at KT  : 1:107881974 2:16828261 3:555860 4:46275 5:25314 6:14204 7:949 8:1040 9:5 10:14 11:20
+c7_c.log: DONE 196s cores 2310365/2310365 boards 3.004e+10 (1.54e+08/s) parents 4.19e+08 | corners 5:1545 6:226 7:53 11:1 | loose 8:28 9:3 10:4 11:1 | tidy 4:2494 5:205 6:13 | redo 12.0% bad 126114812 | alive 116 long 0 | gpu base 38s leaf 121s
+c7.log:   consecutive corners at KT  : 1:145003457 2:34031805 3:1746564 4:105329 5:64873 6:11014 7:352 8:185 9:3 10:3 11:1
+c7_t1.log: DONE 3s cores 2310365/2310365 boards 5.62e+08 (2.1e+08/s) parents 2.31e+06 | corners 5:86 6:5 | loose 8:1 | tidy 4:146 5:49 | redo 2.2% bad 487361 | alive 11 long 0 | gpu base 0s leaf 2s
+c7v.log: DONE 1s cores 465/465 boards 7.727e+07 (1.31e+08/s) parents 2.75e+05 | corners 5:1357 6:191 7:183 8:2 11:2 | loose 8:15 9:2 10:2 11:2 | tidy 4:2372 5:185 6:8 7:1 | redo 2.0% bad 108241 | alive 12 long 0 | gpu base 0s leaf 0s
+ce4.log: DONE 23s prefixes 89615/89615 boards 1.466e+09 (6.37e+07/s) nuclei 5146 one-more 0 grown 0 | corners | strict | long 0 | gpu base 1s leaf 20s
+ce4_t3.log: DONE 15s cores 1205/1205 boards 1.764e+09 (1.18e+08/s) parents 2.11e+07 | corners 5:68 6:12 8:1 | loose 8:1 | tidy 4:13 | redo 4.1% bad 2854728 | alive 2115 long 0 | gpu base 3s leaf 8s
+ce4x.log: DONE 60s cores 24/24 boards 4.827e+09 (7.98e+07/s) parents 7.42e+07 | corners 5:3469 6:1276 7:57 8:65 9:3 10:8 | loose 8:106 9:6 10:8 | tidy 4:749 5:2 | redo 3.1% bad 8282722 | alive 2181 long 0 | gpu base 16s leaf 33s
+ce5.log:  60s prefixes 8340/46010 boards 5.246e+09 (8.74e+07/s) nuclei 41 one-more 0 grown 0 | corners | strict | long 0 | gpu base 3s leaf 55s
+ce5x.log: DONE 3s cores 20/20 boards 4.637e+08 (1.52e+08/s) parents 2.43e+06 | corners 5:6 | loose | tidy | redo 0.1% bad 310839 | alive 0 long 0 | gpu base 1s leaf 2s
+cl4_7.log: 181s cores 9480/11942 boards 1.781e+10 (9.83e+07/s) parents 2.02e+08 | corners 5:270 6:4 7:1 | loose 8:1 | alive 76 long 0 | gpu base 26s leaf 130s
+cl5_6.log: DONE 2s cores 1180284/1180284 boards 2.064e+08 (1.16e+08/s) parents 1.18e+06 | corners 5:64 6:95 7:1 8:3 | loose | alive 0 long 0 | gpu base 0s leaf 1s
+cl5_6n.log: DONE 1s cores 1180284/1180284 boards 2.064e+08 (1.53e+08/s) parents 1.18e+06 | corners 5:57 6:95 7:1 8:3 | loose | redo 6.3% bad 612537 | alive 0 long 0 | gpu base 0s leaf 1s
+cl5_7.log: DONE 224s cores 1180284/1180284 boards 2.195e+10 (9.81e+07/s) parents 2.17e+08 | corners 5:5590 6:1876 7:87 8:254 9:4 | loose 8:12 | alive 460 long 0 | gpu base 28s leaf 171s
+cl5_7n.log: DONE 165s cores 1180284/1180284 boards 2.124e+10 (1.29e+08/s) parents 2.14e+08 | corners 5:4433 6:1782 7:86 8:254 9:4 | loose 8:6 | redo 9.1% bad 112226083 | alive 367 long 0 | gpu base 30s leaf 111s
+cl5_8a.log: 61s cores 1040/177115 boards 4.196e+09 (6.84e+07/s) parents 4.05e+07 | corners 5:214546 6:102360 7:3525 8:5720 9:11 10:164 | loose 8:495 9:25 10:10 12:3 | alive 9066 long 0 | gpu base 7s leaf 46s
+cl5_8b.log: LONG 4 3 3676 8880 9024 8 -2,1 3,4 4,4 5,5 4,7 5,9 2,10 10,15 L12
+cl5_8c.log: 182s cores 6080/168127 boards 1.762e+10 (9.7e+07/s) parents 1.78e+08 | corners 5:81814 6:11528 7:773 8:23 9:340 10:21 11:2 12:2 | loose 8:151 9:29 10:17 11:3 12:4 13:1 18:2 | redo 11.1% bad 108285986 | alive 25357 long 26 | gpu base 29s leaf 128s
+cl6a_7.log: DONE 4s cores 2667036/2667036 boards 4.785e+08 (1.29e+08/s) parents 2.67e+06 | corners 5:1835 6:246 7:5 8:2 | loose 8:1 9:1 | alive 0 long 0 | gpu base 0s leaf 3s
+cl6a.log: DONE 500s cores 2667036/2667036 boards 5.046e+10 (1.01e+08/s) parents 4.98e+08 | corners 5:107901 6:17330 7:835 8:334 9:17 10:5 11:6 | loose 8:72 9:27 10:11 11:2 | alive 723 long 0 | gpu base 44s leaf 389s
+cl6c.log: DONE 111s cores 1044568/1044568 boards 1.931e+10 (1.73e+08/s) parents 1.94e+08 | corners 5:1705 6:676 7:386 8:21 10:6 11:7 | loose 8:146 9:92 10:9 11:12 12:7 | tidy 4:1165 5:94 6:29 7:32 | redo 10.6% bad 42542542 | alive 138 long 4 | gpu base 18s leaf 75s
+deep5.log: DONE 31s cores 15/15 boards 1.556e+09 (5.08e+07/s) parents 4.91e+06 | corners 5:44278 6:66320 7:7759 8:235 9:207 10:1139 11:44 12:2 | loose 8:675 9:87 10:116 11:17 12:7 13:1 21:1 | redo 2.1% bad 4727154 | alive 22351 long 53 | gpu base 6s leaf 24s
+deep6.log: DONE 0s cores 17/17 boards 6.198e+06 (2.1e+07/s) parents 1.74e+04 | corners 5:6931 6:16348 7:1288 8:81 9:64 10:337 11:6 12:2 | loose 8:253 9:23 10:30 11:7 12:8 21:2 | redo 3.7% bad 16682 | alive 1081 long 7 | gpu base 0s leaf 0s
+dp5.log: DONE 123s cores 203/203 boards 1.762e+10 (1.43e+08/s) parents 5.96e+07 | corners 5:28499 6:18429 7:2042 8:317 9:36 10:77 11:14 12:1 | loose 8:1093 9:208 10:144 11:34 12:9 13:1 21:1 | tidy 4:16306 5:3193 6:490 7:60 8:2 | redo 0.1% bad 4860058 | alive 1684 long 5 | gpu base 22s leaf 97s
+dp6.log: DONE 1s cores 241/241 boards 1.105e+08 (8.19e+07/s) parents 2.39e+05 | corners 5:15580 6:11003 7:1115 8:256 9:22 10:41 11:9 12:1 | loose 8:800 9:218 10:98 11:30 12:11 21:2 | tidy 4:5466 5:2654 6:463 7:72 8:3 | redo 0.7% bad 48538 | alive 834 long 6 | gpu base 0s leaf 1s
+ea6.log: DONE 47s prefixes 8304/8304 boards 1.362e+10 (2.87e+08/s) nuclei 0 one-more 0 grown 0 | corners | strict | tidy 3:3 | long 0 | gpu base 10s leaf 34s
+ev100G.log: DONE 16s prefixes 40/40 boards 3.645e+09 (2.27e+08/s) nuclei 493538 one-more 0 grown 0 | corners | strict | long 0 | gpu base 3s leaf 12s
+ev100Gv.log: DONE 1s cores 493538/493538 boards 1.991e+08 (1.78e+08/s) parents 4.94e+05 | corners 5:4 | loose | tidy 4:2 | redo 1.8% bad 127992 | alive 0 long 0 | gpu base 0s leaf 1s
+ev101G.log: DONE 29s prefixes 40/40 boards 6.823e+09 (2.36e+08/s) nuclei 557671 one-more 0 grown 0 | corners | strict | long 0 | gpu base 6s leaf 22s
+ev101Gv.log: DONE 1s cores 557671/557671 boards 2.249e+08 (1.79e+08/s) parents 5.58e+05 | corners 5:13 6:2 | loose 8:1 | tidy 4:30 5:1 | redo 1.1% bad 122599 | alive 0 long 0 | gpu base 0s leaf 1s
+ev102C.log: DONE 64s prefixes 10/10 boards 1.218e+10 (1.91e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:921 6:282 7:6 8:2 | strict 3:5 | tidy 3:2187 4:3018 5:375 6:71 | long 1 | gpu base 14s leaf 49s
+ev103D.log: DONE 5s prefixes 36/36 boards 9.464e+08 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:334 6:49 | strict | tidy 3:1483 4:2182 5:192 6:21 | long 0 | gpu base 1s leaf 4s
+ev104G.log: DONE 22s prefixes 40/40 boards 4.904e+09 (2.21e+08/s) nuclei 649629 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 17s
+ev104Gv.log: DONE 2s cores 649629/649629 boards 2.654e+08 (1.7e+08/s) parents 6.5e+05 | corners 5:57 6:3 7:1 | loose | tidy 4:45 5:3 | redo 2.2% bad 160148 | alive 0 long 0 | gpu base 0s leaf 1s
+ev105H.log: DONE 51s prefixes 2/2 boards 8.854e+09 (1.74e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1862 6:487 7:4 | strict | tidy 3:1634 4:4801 5:1015 6:370 | long 0 | gpu base 12s leaf 39s
+ev106H.log: DONE 62s prefixes 2/2 boards 1.135e+10 (1.83e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:726 6:161 7:163 8:14 9:35 10:1 11:2 12:1 13:1 | strict 3:192 | tidy 3:531 4:295 5:248 6:3 7:6 | long 2 | gpu base 16s leaf 46s
+ev107C.log: DONE 43s prefixes 10/10 boards 7.917e+09 (1.86e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:876 6:105 7:4 8:1 | strict | tidy 3:1395 4:1499 5:358 6:28 | long 0 | gpu base 10s leaf 32s
+ev108G.log: DONE 20s prefixes 40/40 boards 4.203e+09 (2.1e+08/s) nuclei 1509818 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 15s
+ev108Gv.log: DONE 3s cores 1509818/1509818 boards 5.992e+08 (1.97e+08/s) parents 1.51e+06 | corners 5:176 6:18 7:5 | loose 8:2 | tidy 4:85 5:2 | redo 0.8% bad 201418 | alive 0 long 0 | gpu base 1s leaf 2s
+ev109D.log: DONE 3s prefixes 17/17 boards 4.876e+08 (1.73e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:73 6:9 | strict | tidy 3:520 4:404 5:34 6:8 | long 0 | gpu base 1s leaf 2s
+ev10B.log: DONE 3s prefixes 115/115 boards 3.029e+08 (1.02e+08/s) nuclei 1210629 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 1s
+ev10Bv.log: DONE 3s cores 1210629/1210629 boards 4.898e+08 (1.86e+08/s) parents 1.21e+06 | corners 5:677 6:84 7:50 | loose 8:5 9:1 | tidy 4:6011 5:29 6:3 | redo 0.8% bad 172768 | alive 0 long 0 | gpu base 0s leaf 2s
+ev110G.log: DONE 21s prefixes 40/40 boards 4.418e+09 (2.09e+08/s) nuclei 1716698 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 15s
+ev110Gv.log: DONE 3s cores 1716698/1716698 boards 7.038e+08 (2.01e+08/s) parents 1.72e+06 | corners 5:39 6:5 | loose | tidy 4:36 | redo 0.5% bad 206407 | alive 0 long 0 | gpu base 1s leaf 3s
+ev111C.log: DONE 37s prefixes 10/10 boards 6.692e+09 (1.82e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3184 6:356 7:75 8:4 9:1 10:2 | strict 3:5 | tidy 3:4944 4:5219 5:847 6:77 7:8 | long 0 | gpu base 8s leaf 28s
+ev112C.log: DONE 44s prefixes 10/10 boards 8.289e+09 (1.87e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2469 6:84 7:7 | strict 3:9 | tidy 3:2286 4:5984 5:762 6:33 | long 0 | gpu base 10s leaf 34s
+ev113C.log: DONE 33s prefixes 10/10 boards 5.86e+09 (1.77e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2229 6:88 7:28 | strict | tidy 3:13594 4:13927 5:1023 6:28 | long 0 | gpu base 8s leaf 25s
+ev114C.log: DONE 39s prefixes 10/10 boards 6.595e+09 (1.69e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2505 6:728 7:26 8:6 9:1 | strict | tidy 3:2178 4:2104 5:694 6:25 | long 0 | gpu base 9s leaf 30s
+ev115C.log: DONE 42s prefixes 10/10 boards 7.564e+09 (1.78e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:817 6:119 7:3 | strict | tidy 3:1265 4:2975 5:430 6:57 7:1 | long 0 | gpu base 11s leaf 31s
+ev116C.log: DONE 42s prefixes 10/10 boards 7.963e+09 (1.88e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:476 6:93 7:1 | strict 3:14 6:1 | tidy 3:389 4:1711 5:349 6:41 | long 0 | gpu base 10s leaf 32s
+ev117C.log: DONE 37s prefixes 10/10 boards 6.84e+09 (1.83e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1729 6:67 7:1 8:1 | strict | tidy 3:5527 4:1738 5:310 | long 0 | gpu base 8s leaf 28s
+ev118C.log: DONE 43s prefixes 10/10 boards 8.096e+09 (1.87e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1350 6:67 7:1 9:1 | strict | tidy 3:8918 4:6664 5:392 6:24 | long 0 | gpu base 10s leaf 33s
+ev119C.log: DONE 40s prefixes 10/10 boards 7.128e+09 (1.78e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1129 6:51 | strict | tidy 3:2157 4:4214 5:674 6:29 | long 0 | gpu base 9s leaf 31s
+ev11D.log: DONE 8s prefixes 40/40 boards 1.165e+09 (1.54e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:12030 6:5884 7:776 8:84 9:20 10:80 11:13 | strict 3:1231 4:31 | tidy 3:19395 4:21653 5:5384 6:780 7:69 8:2 10:2 | long 8 | gpu base 2s leaf 6s
+ev120C.log: DONE 47s prefixes 10/10 boards 8.584e+09 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1863 6:412 7:20 8:1 10:1 | strict | tidy 3:983 4:1196 5:619 6:45 | long 0 | gpu base 11s leaf 36s
+ev121C.log: DONE 43s prefixes 10/10 boards 8.754e+09 (2.01e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:348 6:25 | strict | tidy 3:238 4:253 5:157 6:10 | long 0 | gpu base 10s leaf 33s
+ev122C.log: DONE 53s prefixes 10/10 boards 9.558e+09 (1.81e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:513 6:140 7:2 9:2 10:1 | strict | tidy 3:236 4:448 5:119 6:34 7:2 | long 0 | gpu base 12s leaf 41s
+ev123C.log: DONE 40s prefixes 10/10 boards 7.855e+09 (1.97e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:996 6:29 7:1 | strict | tidy 3:1006 4:2289 5:314 6:15 | long 0 | gpu base 9s leaf 30s
+ev124C.log: DONE 43s prefixes 10/10 boards 7.786e+09 (1.83e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1001 6:130 7:5 | strict | tidy 3:8506 4:16463 5:327 6:23 | long 0 | gpu base 10s leaf 32s
+ev125H.log: DONE 65s prefixes 2/2 boards 1.149e+10 (1.77e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1995 6:436 7:136 8:7 9:2 10:2 11:2 | strict 3:6 | tidy 3:1664 4:2267 5:1034 6:103 7:10 | long 0 | gpu base 16s leaf 48s
+ev126H.log: DONE 58s prefixes 2/2 boards 1.004e+10 (1.74e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:867 6:104 7:15 10:6 | strict | tidy 3:509 4:152 5:231 6:8 | long 1 | gpu base 17s leaf 41s
+ev127E.log: DONE 2s prefixes 764/764 boards 2.72e+08 (1.72e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2718 6:672 7:88 8:1 9:3 10:4 | strict 3:6 | tidy 3:3500 4:3836 5:1273 6:219 7:20 | long 0 | gpu base 0s leaf 1s
+ev128C.log: DONE 34s prefixes 10/10 boards 6.109e+09 (1.79e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1370 6:175 7:20 8:1 10:1 | strict | tidy 3:387 4:151 5:196 | long 0 | gpu base 8s leaf 25s
+ev129G.log: DONE 25s prefixes 40/40 boards 5.374e+09 (2.14e+08/s) nuclei 1426069 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 18s
+ev129Gv.log: DONE 3s cores 1426069/1426069 boards 5.718e+08 (1.85e+08/s) parents 1.43e+06 | corners 5:41 6:7 | loose 8:2 | tidy 4:16 5:3 | redo 0.8% bad 184231 | alive 0 long 0 | gpu base 1s leaf 2s
+ev12D.log: DONE 27s prefixes 150/150 boards 4.048e+09 (1.48e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:24017 6:4923 7:475 8:48 9:44 10:2 11:6 12:1 13:1 | strict 3:544 6:1 7:1 | tidy 3:64115 4:68666 5:8986 6:1443 7:16 8:6 9:1 | long 3 | gpu base 6s leaf 20s
+ev130C.log: DONE 51s prefixes 10/10 boards 9.071e+09 (1.77e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:741 6:14 | strict | tidy 3:686 4:2896 5:405 6:4 | long 0 | gpu base 13s leaf 38s
+ev131H.log: DONE 53s prefixes 2/2 boards 9.335e+09 (1.76e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1255 6:1679 7:18 8:1 | strict | tidy 3:912 4:12 5:6 6:53 7:2 | long 0 | gpu base 15s leaf 38s
+ev132C.log: DONE 49s prefixes 10/10 boards 8.911e+09 (1.83e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:796 6:82 7:4 | strict | tidy 3:4359 4:6251 5:301 6:6 | long 0 | gpu base 13s leaf 36s
+ev133G.log: DONE 27s prefixes 40/40 boards 5.678e+09 (2.11e+08/s) nuclei 1866291 one-more 0 grown 0 | corners | strict | long 0 | gpu base 6s leaf 19s
+ev133Gv.log: DONE 4s cores 1866291/1866291 boards 7.324e+08 (2.05e+08/s) parents 1.87e+06 | corners 5:56 6:3 | loose | tidy 4:55 5:1 | redo 0.8% bad 204997 | alive 0 long 0 | gpu base 1s leaf 3s
+ev134C.log: DONE 51s prefixes 10/10 boards 9.09e+09 (1.79e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1498 6:230 7:5 | strict 3:2 | tidy 3:1329 4:4263 5:326 | long 0 | gpu base 12s leaf 39s
+ev135H.log: 
+ev136H.log: 
+ev137H.log: 
+ev138C.log: 
+ev139H.log: 
+ev13D.log: DONE 27s prefixes 150/150 boards 4.179e+09 (1.55e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:13295 6:3038 7:466 8:26 10:17 | strict 3:304 6:1 | tidy 3:28824 4:23020 5:2444 6:308 7:2 | long 0 | gpu base 6s leaf 20s
+ev140C.log: 
+ev141G.log: DONE 29s prefixes 40/40 boards 5.591e+09 (1.94e+08/s) nuclei 3727719 one-more 0 grown 0 | corners | strict | long 0 | gpu base 6s leaf 19s
+ev141Gv.log: DONE 8s cores 3727719/3727719 boards 1.482e+09 (1.95e+08/s) parents 3.73e+06 | corners 5:7769 6:49 | loose 8:3 | tidy 4:1940 5:7 | redo 0.5% bad 351650 | alive 0 long 0 | gpu base 1s leaf 6s
+ev142H.log: DONE 60s prefixes 2/2 boards 9.969e+09 (1.67e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2993 6:516 7:6 | strict 3:1 | tidy 3:4714 4:3515 5:515 6:116 | long 0 | gpu base 14s leaf 45s
+ev143D.log: DONE 21s prefixes 150/150 boards 3.423e+09 (1.59e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3687 6:807 7:125 8:7 9:5 10:2 11:2 | strict 3:15 | tidy 3:4992 4:2497 5:951 6:127 7:12 | long 0 | gpu base 5s leaf 16s
+ev144D.log: DONE 22s prefixes 150/150 boards 3.513e+09 (1.62e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3379 6:557 7:17 8:1 10:1 | strict | tidy 3:6384 4:1839 5:229 6:4 | long 0 | gpu base 5s leaf 16s
+ev145G.log: DONE 17s prefixes 40/40 boards 3.605e+09 (2.09e+08/s) nuclei 613170 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 13s
+ev145Gv.log: DONE 1s cores 613170/613170 boards 2.537e+08 (1.82e+08/s) parents 6.13e+05 | corners 5:28 6:1 | loose | tidy 4:78 5:1 | redo 1.9% bad 141655 | alive 0 long 0 | gpu base 0s leaf 1s
+ev146D.log: DONE 5s prefixes 31/31 boards 7.934e+08 (1.63e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:597 6:69 7:12 8:1 10:1 | strict | tidy 3:2713 4:2485 5:39 | long 0 | gpu base 1s leaf 4s
+ev147H.log: DONE 70s prefixes 2/2 boards 1.144e+10 (1.64e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3608 6:722 7:2 9:2 10:1 | strict | tidy 3:1469 4:2348 5:967 6:163 7:2 | long 0 | gpu base 16s leaf 53s
+ev148C.log: DONE 56s prefixes 10/10 boards 1.038e+10 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:278 6:124 7:94 8:1 10:2 | strict 3:7 | tidy 3:156 4:20 5:19 6:8 7:1 | long 0 | gpu base 14s leaf 42s
+ev149C.log: DONE 49s prefixes 10/10 boards 9.569e+09 (1.96e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:349 6:15 7:1 11:1 | strict 3:13 | tidy 3:1176 4:1175 5:291 6:8 | long 0 | gpu base 11s leaf 37s
+ev14D.log: DONE 28s prefixes 150/150 boards 4.464e+09 (1.61e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:7468 6:1025 7:28 8:8 | strict 3:26 | tidy 3:13905 4:16521 5:1652 6:61 7:5 | long 0 | gpu base 7s leaf 21s
+ev150D.log: DONE 5s prefixes 35/35 boards 8.648e+08 (1.61e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:560 6:60 7:2 | strict | tidy 3:314 4:136 5:125 6:9 7:1 | long 0 | gpu base 1s leaf 4s
+ev151C.log: DONE 69s prefixes 10/10 boards 1.304e+10 (1.89e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:376 6:103 7:96 8:4 | strict 3:2 | tidy 3:900 4:2897 5:79 6:5 | long 0 | gpu base 17s leaf 51s
+ev152G.log: DONE 14s prefixes 40/40 boards 2.8e+09 (1.96e+08/s) nuclei 995256 one-more 0 grown 0 | corners | strict | long 0 | gpu base 3s leaf 10s
+ev152Gv.log: DONE 2s cores 995256/995256 boards 3.904e+08 (1.59e+08/s) parents 9.95e+05 | corners 5:105 6:22 7:1 | loose 8:17 10:2 | tidy 4:27 5:6 | redo 1.4% bad 152511 | alive 0 long 0 | gpu base 0s leaf 2s
+ev153H.log: DONE 39s prefixes 2/2 boards 6.835e+09 (1.73e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1408 6:72 7:22 | strict | tidy 3:814 4:328 5:623 6:24 7:1 | long 0 | gpu base 10s leaf 29s
+ev154G.log: DONE 24s prefixes 40/40 boards 4.545e+09 (1.93e+08/s) nuclei 3183403 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 15s
+ev154Gv.log: DONE 6s cores 3183403/3183403 boards 1.273e+09 (2.05e+08/s) parents 3.18e+06 | corners 5:17 6:1 | loose 9:1 | tidy 4:9 5:1 | redo 0.4% bad 302235 | alive 0 long 0 | gpu base 1s leaf 5s
+ev155C.log: DONE 48s prefixes 10/10 boards 8.978e+09 (1.88e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:215 6:472 7:13 8:3 9:1 | strict | tidy 3:873 4:11 5:3 6:1 | long 0 | gpu base 10s leaf 37s
+ev156P.log: DONE 2s prefixes 12/12 boards 4.136e+08 (2.22e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:141 6:41 | strict | tidy 3:848 4:2174 5:87 6:12 | long 0 | gpu base 0s leaf 1s
+ev157D.log: DONE 3s prefixes 18/18 boards 4.916e+08 (1.6e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:206 6:40 | strict | tidy 3:479 4:287 5:60 6:2 | long 0 | gpu base 1s leaf 2s
+ev158E.log: DONE 1s prefixes 256/256 boards 9.284e+07 (1.56e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1463 6:309 7:4 | strict | tidy 3:1506 4:1137 5:501 6:38 7:2 | long 0 | gpu base 0s leaf 0s
+ev159H.log: DONE 63s prefixes 2/2 boards 1.183e+10 (1.89e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:40 6:6 7:7 | strict | tidy 3:34 4:78 | long 0 | gpu base 16s leaf 46s
+ev15D.log: DONE 25s prefixes 150/150 boards 4.031e+09 (1.61e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:11300 6:891 7:19 8:1 10:3 11:3 | strict 3:8 | tidy 3:10488 4:8734 5:946 6:45 7:6 | long 0 | gpu base 6s leaf 19s
+ev160G.log: DONE 20s prefixes 40/40 boards 4.33e+09 (2.22e+08/s) nuclei 771424 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 14s
+ev160Gv.log: DONE 2s cores 771424/771424 boards 3.1e+08 (1.85e+08/s) parents 7.71e+05 | corners 5:91 6:8 7:1 8:2 | loose 8:2 | tidy 4:19 5:4 | redo 0.9% bad 142292 | alive 0 long 0 | gpu base 0s leaf 1s
+ev161C.log: DONE 44s prefixes 10/10 boards 8.771e+09 (1.98e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:532 6:275 | strict 3:1 | tidy 3:1357 4:496 5:89 6:15 | long 0 | gpu base 9s leaf 35s
+ev162C.log: DONE 32s prefixes 10/10 boards 5.708e+09 (1.79e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1628 6:62 | strict | tidy 3:954 4:1605 5:269 6:2 | long 0 | gpu base 7s leaf 24s
+ev163C.log: DONE 39s prefixes 10/10 boards 7.127e+09 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:746 6:144 7:42 8:3 | strict | tidy 3:355 4:524 5:24 6:1 | long 0 | gpu base 9s leaf 29s
+ev164G.log: DONE 26s prefixes 40/40 boards 5.764e+09 (2.18e+08/s) nuclei 944113 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 20s
+ev164Gv.log: DONE 2s cores 944113/944113 boards 3.725e+08 (1.83e+08/s) parents 9.44e+05 | corners 5:32 6:3 7:1 | loose 8:1 | tidy 4:10 5:1 | redo 0.8% bad 145148 | alive 0 long 0 | gpu base 0s leaf 2s
+ev165C.log: DONE 56s prefixes 10/10 boards 1.065e+10 (1.89e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:131 6:2 | strict | tidy 3:170 4:357 5:54 | long 0 | gpu base 13s leaf 43s
+ev166D.log: DONE 3s prefixes 20/20 boards 5.131e+08 (1.66e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:332 6:133 7:1 | strict | tidy 3:536 4:380 5:64 6:13 | long 0 | gpu base 1s leaf 2s
+ev167H.log: DONE 53s prefixes 2/2 boards 8.794e+09 (1.66e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:7236 6:109 8:1 | strict | tidy 3:3856 4:7454 5:3532 6:13 | long 0 | gpu base 13s leaf 40s
+ev168G.log: DONE 27s prefixes 40/40 boards 6.348e+09 (2.33e+08/s) nuclei 707728 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 21s
+ev168Gv.log: DONE 2s cores 707728/707728 boards 2.798e+08 (1.8e+08/s) parents 7.08e+05 | corners 5:32 6:27 | loose 8:2 9:1 | tidy 4:16 | redo 0.8% bad 137444 | alive 0 long 0 | gpu base 0s leaf 1s
+ev169C.log: DONE 61s prefixes 10/10 boards 1.175e+10 (1.92e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:144 6:8 | strict | tidy 3:87 4:364 5:123 6:2 | long 0 | gpu base 14s leaf 46s
+ev16D.log: DONE 25s prefixes 150/150 boards 4.116e+09 (1.63e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3884 6:572 7:49 8:2 10:2 | strict 3:18 | tidy 3:6369 4:7848 5:889 6:98 7:1 | long 0 | gpu base 6s leaf 19s
+ev170G.log: DONE 16s prefixes 40/40 boards 3.472e+09 (2.21e+08/s) nuclei 428890 one-more 0 grown 0 | corners | strict | long 0 | gpu base 3s leaf 12s
+ev170Gv.log: DONE 1s cores 428890/428890 boards 1.686e+08 (1.65e+08/s) parents 4.29e+05 | corners 5:18 6:1 | loose 9:2 | tidy 4:5 | redo 2.0% bad 130503 | alive 0 long 0 | gpu base 0s leaf 1s
+ev171C.log: DONE 57s prefixes 10/10 boards 1.083e+10 (1.91e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:158 6:18 | strict | tidy 3:76 4:518 5:125 | long 0 | gpu base 13s leaf 43s
+ev172C.log: DONE 44s prefixes 10/10 boards 8.153e+09 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:202 6:7 | strict | tidy 3:70 4:232 5:43 | long 0 | gpu base 11s leaf 33s
+ev173H.log: DONE 59s prefixes 2/2 boards 9.991e+09 (1.7e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:495 6:163 7:1 8:1 | strict | tidy 3:1627 4:3846 5:267 6:109 8:1 | long 0 | gpu base 16s leaf 43s
+ev174H.log: DONE 67s prefixes 2/2 boards 1.13e+10 (1.67e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1939 6:103 7:1 8:1 9:1 | strict | tidy 3:2033 4:2385 5:561 6:3 | long 0 | gpu base 17s leaf 50s
+ev175G.log: DONE 23s prefixes 40/40 boards 5.031e+09 (2.15e+08/s) nuclei 1549756 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 17s
+ev175Gv.log: DONE 3s cores 1549756/1549756 boards 6.046e+08 (1.99e+08/s) parents 1.55e+06 | corners 5:43 6:12 7:1 | loose 8:17 | tidy 4:38 5:6 | redo 1.0% bad 191479 | alive 0 long 0 | gpu base 1s leaf 2s
+ev176G.log: DONE 25s prefixes 40/40 boards 5.807e+09 (2.29e+08/s) nuclei 744371 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 19s
+ev176Gv.log: DONE 2s cores 744371/744371 boards 2.965e+08 (1.68e+08/s) parents 7.44e+05 | corners 5:118 6:8 8:3 | loose 8:4 9:1 | tidy 4:35 5:2 6:1 7:1 | redo 0.8% bad 117586 | alive 3 long 0 | gpu base 0s leaf 1s
+ev177G.log: DONE 27s prefixes 40/40 boards 5.92e+09 (2.19e+08/s) nuclei 1254557 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 20s
+ev177Gv.log: DONE 3s cores 1254557/1254557 boards 4.78e+08 (1.87e+08/s) parents 1.25e+06 | corners 5:63 6:6 | loose 8:2 | tidy 4:221 5:7 | redo 0.9% bad 167147 | alive 0 long 0 | gpu base 0s leaf 2s
+ev178G.log: DONE 23s prefixes 40/40 boards 5.013e+09 (2.21e+08/s) nuclei 378312 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 17s
+ev178Gv.log: DONE 1s cores 378312/378312 boards 1.522e+08 (1.75e+08/s) parents 3.78e+05 | corners 5:16 6:9 | loose 9:2 | tidy 4:5 5:3 | redo 1.4% bad 119018 | alive 0 long 0 | gpu base 0s leaf 1s
+ev179D.log: DONE 4s prefixes 21/21 boards 6.191e+08 (1.76e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:182 6:5 8:3 | strict 3:3 | tidy 3:304 4:195 5:43 6:2 7:1 | long 0 | gpu base 1s leaf 3s
+ev17D.log: DONE 32s prefixes 150/150 boards 4.233e+09 (1.32e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3039 6:509 7:29 9:1 10:2 11:1 | strict 3:23 | tidy 3:2518 4:691 5:224 6:51 | long 0 | gpu base 8s leaf 23s
+ev180G.log: DONE 8s prefixes 10/10 boards 1.64e+09 (2.1e+08/s) nuclei 484480 one-more 0 grown 0 | corners | strict | long 0 | gpu base 1s leaf 6s
+ev180Gv.log: DONE 1s cores 484480/484480 boards 1.953e+08 (1.9e+08/s) parents 4.84e+05 | corners 5:7 6:2 7:6 | loose | tidy 4:43 | redo 1.6% bad 136713 | alive 0 long 0 | gpu base 0s leaf 1s
+ev181C.log: DONE 33s prefixes 10/10 boards 5.908e+09 (1.78e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1054 6:19 8:3 | strict 3:1 | tidy 3:2598 4:3630 5:444 7:1 | long 0 | gpu base 8s leaf 25s
+ev182D.log: DONE 8s prefixes 54/54 boards 1.445e+09 (1.77e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:259 | strict | tidy 3:93 4:185 5:183 | long 0 | gpu base 2s leaf 6s
+ev183C.log: DONE 66s prefixes 10/10 boards 1.242e+10 (1.89e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:204 6:57 | strict | tidy 3:474 4:536 5:82 | long 0 | gpu base 15s leaf 51s
+ev184H.log: DONE 65s prefixes 2/2 boards 9.648e+09 (1.48e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3557 6:614 7:19 8:3 9:1 | strict 3:1 | tidy 3:4654 4:3304 5:308 6:11 | long 0 | gpu base 14s leaf 51s
+ev185C.log: DONE 38s prefixes 10/10 boards 6.683e+09 (1.76e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1342 6:70 | strict | tidy 3:99 4:50 5:19 | long 0 | gpu base 9s leaf 29s
+ev186C.log: DONE 49s prefixes 10/10 boards 9.311e+09 (1.89e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:32 6:8 | strict | tidy 3:12 4:29 5:8 6:3 | long 0 | gpu base 12s leaf 37s
+ev187H.log: DONE 69s prefixes 2/2 boards 1.147e+10 (1.67e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1824 6:88 7:2 8:1 | strict | tidy 3:862 4:1590 5:297 6:24 8:1 | long 0 | gpu base 17s leaf 51s
+ev188D.log: DONE 3s prefixes 20/20 boards 4.402e+08 (1.67e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:126 6:14 7:1 | strict | tidy 3:82 4:8 5:30 6:1 | long 0 | gpu base 1s leaf 2s
+ev189C.log: DONE 46s prefixes 10/10 boards 9.254e+09 (2.03e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1314 6:16 7:1 | strict 3:2 | tidy 3:29 4:7 5:10 6:6 | long 0 | gpu base 11s leaf 34s
+ev18D.log: DONE 33s prefixes 150/150 boards 3.93e+09 (1.2e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2322 6:622 7:142 8:6 9:7 10:1 11:1 | strict 3:1 | tidy 3:10405 4:9883 5:658 6:57 | long 0 | gpu base 9s leaf 23s
+ev190H.log: DONE 52s prefixes 2/2 boards 9.051e+09 (1.74e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:701 6:244 7:2 | strict | tidy 3:2049 4:6170 5:420 6:195 | long 0 | gpu base 14s leaf 38s
+ev191H.log: DONE 47s prefixes 2/2 boards 8.639e+09 (1.83e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1996 6:277 7:3 | strict | tidy 3:3318 4:473 5:207 6:58 | long 0 | gpu base 12s leaf 35s
+ev192C.log: DONE 74s prefixes 10/10 boards 1.451e+10 (1.96e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:33 6:1 | strict | tidy 3:40 4:172 5:23 | long 0 | gpu base 17s leaf 56s
+ev193H.log: DONE 61s prefixes 2/2 boards 1.056e+10 (1.72e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:536 6:395 7:50 8:2 | strict | tidy 3:2171 4:3688 5:219 6:109 7:1 | long 0 | gpu base 15s leaf 46s
+ev194C.log: DONE 54s prefixes 10/10 boards 1.025e+10 (1.92e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:17 6:21 7:2 10:1 | strict | tidy 3:20 4:17 5:3 6:4 | long 0 | gpu base 13s leaf 40s
+ev195H.log: DONE 62s prefixes 2/2 boards 1.086e+10 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:234 6:23 | strict | tidy 3:42 4:193 5:200 6:13 | long 0 | gpu base 17s leaf 45s
+ev196C.log: DONE 69s prefixes 10/10 boards 1.299e+10 (1.89e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:457 6:60 7:1 | strict | tidy 3:99 4:148 5:21 6:4 | long 0 | gpu base 16s leaf 53s
+ev197C.log: DONE 40s prefixes 10/10 boards 7.49e+09 (1.86e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:449 6:16 7:1 | strict | tidy 3:970 4:1718 5:224 6:3 | long 0 | gpu base 10s leaf 30s
+ev198H.log: DONE 70s prefixes 2/2 boards 1.101e+10 (1.57e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:370 6:252 7:29 8:3 9:1 | strict 3:8 | tidy 3:422 4:76 5:7 6:19 | long 0 | gpu base 16s leaf 54s
+ev199H.log: DONE 56s prefixes 2/2 boards 9.512e+09 (1.69e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:460 6:43 8:1 | strict | tidy 3:321 4:748 5:330 6:17 8:1 | long 0 | gpu base 15s leaf 41s
+ev19D.log: DONE 26s prefixes 150/150 boards 3.711e+09 (1.45e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:4996 6:420 7:29 9:1 10:1 | strict 3:3 | tidy 3:4270 4:1678 5:531 6:1 | long 0 | gpu base 6s leaf 19s
+ev1A.log: DONE 3s prefixes 80/80 boards 4.656e+08 (1.44e+08/s) nuclei 947889 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev1As.log: DONE 1s cores 947889/947889 boards 2.2e+08 (1.83e+08/s) parents 9.48e+05 | corners 5:783 6:60 7:15 | loose 8:4 9:1 | tidy 4:1969 5:295 6:12 | redo 3.7% bad 241398 | alive 73 long 0 | gpu base 0s leaf 1s
+ev1Av.log: DONE 2s cores 1497/1497 boards 2.571e+08 (1.24e+08/s) parents 9.35e+05 | corners 5:15959 6:2338 7:486 8:16 9:2 10:8 11:9 | loose 8:138 9:74 10:19 11:15 12:5 | tidy 4:29336 5:3708 6:371 7:32 10:1 | redo 0.9% bad 141596 | alive 4 long 0 | gpu base 0s leaf 2s
+ev200C.log: DONE 34s prefixes 10/10 boards 5.948e+09 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:467 6:9 | strict | tidy 3:647 4:3316 5:338 6:2 | long 0 | gpu base 8s leaf 26s
+ev201R.log: DONE 52s prefixes 1303/1303 boards 1.517e+10 (3.05e+08/s) nuclei 3426068 one-more 0 grown 6.13e+08 | corners | strict | scored 3.426e+06 kept 4:202 5:31 6:1 | long 0 | gpu base 13s leaf 37s
+ev201Rv.log: DONE 0s cores 234/234 boards 1.967e+07 (1.33e+08/s) parents 8.62e+04 | corners 5:5 6:26 7:7 | loose 8:2 | tidy 4:457 | redo 7.0% bad 50708 | alive 0 long 0 | gpu base 0s leaf 0s
+ev202W.log: DONE 41s prefixes 1072/1072 boards 1.129e+10 (2.77e+08/s) nuclei 124380 one-more 0 grown 0 | corners | strict | long 0 | gpu base 14s leaf 25s
+ev202Ws.log: DONE 0s cores 124380/124380 boards 3.03e+07 (1.86e+08/s) parents 1.24e+05 | corners | loose | tidy | redo 4.7% bad 64648 | alive 0 long 0 | gpu base 0s leaf 0s
+ev202Wv.log: DONE 0s cores 14/14 boards 2.585e+06 (9.61e+07/s) parents 8.81e+03 | corners 5:11 6:1 7:1 | loose 8:1 | tidy 4:1 | redo 2.6% bad 7718 | alive 0 long 0 | gpu base 0s leaf 0s
+ev203M.log: DONE 54s prefixes 7668/7668 boards 5.012e+09 (2.25e+08/s) nuclei 42855248 one-more 0 grown 7.2e+09 | corners | strict | scored 4.286e+07 kept 3:292020 4:7073 5:223 6:10 7:1 | long 0 | gpu base 9s leaf 41s
+ev203Ms.log: DONE 38s cores 299327/299327 boards 6.24e+09 (1.65e+08/s) parents 6.15e+07 | corners 5:245 6:133 7:15 | loose 8:1 | tidy 4:91 5:31 | redo 9.3% bad 16609872 | alive 93 long 0 | gpu base 7s leaf 24s
+ev203Mv.log: DONE 16s cores 187/187 boards 1.951e+09 (1.24e+08/s) parents 1.27e+07 | corners 5:5180 6:4490 7:112 8:6 9:4 | loose 8:80 9:11 10:7 | tidy 4:6037 5:609 6:5 | redo 0.7% bad 881386 | alive 2 long 0 | gpu base 2s leaf 12s
+ev204N.log: DONE 44s prefixes 3542/3542 boards 3.56e+09 (1.83e+08/s) nuclei 28617848 one-more 0 grown 4.55e+09 | corners | strict | scored 2.862e+07 kept 3:90656 4:2649 5:78 6:2 7:1 | long 0 | gpu base 9s leaf 33s
+ev204Ns.log: DONE 12s cores 93386/93386 boards 1.676e+09 (1.4e+08/s) parents 1.77e+07 | corners 5:19 6:2 | loose | tidy 4:13 | redo 6.3% bad 4396895 | alive 77 long 0 | gpu base 2s leaf 8s
+ev204Nv.log: DONE 15s cores 273/273 boards 2.042e+09 (1.4e+08/s) parents 1.38e+07 | corners 5:498 6:137 | loose | tidy 4:181 5:2 | redo 0.7% bad 1035413 | alive 0 long 0 | gpu base 3s leaf 11s
+ev205W.log: DONE 40s prefixes 1072/1072 boards 1.097e+10 (2.77e+08/s) nuclei 145595 one-more 0 grown 0 | corners | strict | long 0 | gpu base 14s leaf 24s
+ev205Ws.log: DONE 0s cores 145595/145595 boards 3.581e+07 (1.91e+08/s) parents 1.46e+05 | corners 5:1 | loose | tidy | redo 4.4% bad 69061 | alive 0 long 0 | gpu base 0s leaf 0s
+ev205Wv.log: DONE 0s cores 5/5 boards 8.949e+05 (5.19e+07/s) parents 3.22e+03 | corners 5:208 | loose | tidy 4:327 | redo 5.1% bad 2632 | alive 0 long 0 | gpu base 0s leaf 0s
+ev206R.log: DONE 52s prefixes 1304/1304 boards 1.504e+10 (3.03e+08/s) nuclei 3962697 one-more 0 grown 7.03e+08 | corners | strict | scored 3.963e+06 kept 4:408 5:95 6:3 | long 0 | gpu base 13s leaf 37s
+ev206Rv.log: DONE 0s cores 506/506 boards 4.681e+07 (1.43e+08/s) parents 2.02e+05 | corners 5:429 6:23 7:5 | loose | tidy 4:2272 5:27 | redo 7.2% bad 123926 | alive 0 long 0 | gpu base 0s leaf 0s
+ev207N.log: DONE 44s prefixes 3541/3541 boards 3.543e+09 (1.81e+08/s) nuclei 27414680 one-more 0 grown 4.39e+09 | corners | strict | scored 2.741e+07 kept 3:95825 4:3052 5:86 6:4 7:1 | long 0 | gpu base 9s leaf 32s
+ev207Ns.log: DONE 14s cores 98968/98968 boards 1.887e+09 (1.38e+08/s) parents 1.98e+07 | corners 5:31 6:1 | loose | tidy 4:15 | redo 4.0% bad 3366870 | alive 551 long 0 | gpu base 2s leaf 9s
+ev207Nv.log: DONE 6s cores 89/89 boards 8.201e+08 (1.33e+08/s) parents 5.61e+06 | corners 5:744 6:69 7:3 | loose 8:1 | tidy 4:399 5:20 | redo 1.1% bad 438492 | alive 0 long 0 | gpu base 1s leaf 4s
+ev208W.log: DONE 43s prefixes 1072/1072 boards 1.259e+10 (2.93e+08/s) nuclei 179480 one-more 0 grown 0 | corners | strict | long 0 | gpu base 14s leaf 27s
+ev208Ws.log: DONE 0s cores 179480/179480 boards 4.397e+07 (1.91e+08/s) parents 1.79e+05 | corners 6:1 | loose | tidy | redo 4.9% bad 86749 | alive 1 long 0 | gpu base 0s leaf 0s
+ev208Wv.log: DONE 0s cores 18/18 boards 2.762e+06 (7.62e+07/s) parents 9.49e+03 | corners 5:58 6:81 7:8 | loose 8:30 9:4 | tidy 4:11 | redo 4.6% bad 7584 | alive 0 long 0 | gpu base 0s leaf 0s
+ev209R.log: DONE 54s prefixes 1304/1304 boards 1.576e+10 (3.03e+08/s) nuclei 4083548 one-more 0 grown 7.27e+08 | corners | strict | scored 4.084e+06 kept 4:257 5:29 6:2 | long 0 | gpu base 14s leaf 39s
+ev209Rv.log: DONE 0s cores 288/288 boards 2.581e+07 (1.31e+08/s) parents 1.09e+05 | corners 5:207 6:15 | loose 8:3 | tidy 4:249 5:35 | redo 5.6% bad 71316 | alive 0 long 0 | gpu base 0s leaf 0s
+ev20D.log: DONE 26s prefixes 150/150 boards 4.079e+09 (1.6e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1514 6:196 7:5 | strict | tidy 3:1802 4:1723 5:270 6:2 | long 0 | gpu base 6s leaf 19s
+ev210M.log: DONE 53s prefixes 7669/7669 boards 4.868e+09 (2.23e+08/s) nuclei 41445455 one-more 0 grown 6.93e+09 | corners | strict | scored 4.145e+07 kept 3:229723 4:5303 5:185 6:10 | long 0 | gpu base 9s leaf 40s
+ev210Ms.log: DONE 29s cores 235221/235221 boards 4.578e+09 (1.6e+08/s) parents 4.69e+07 | corners 5:120 6:28 | loose | tidy 4:46 5:6 | redo 11.6% bad 14492187 | alive 6 long 0 | gpu base 5s leaf 18s
+ev210Mv.log: DONE 16s cores 174/174 boards 1.982e+09 (1.25e+08/s) parents 1.3e+07 | corners 5:2954 6:689 7:138 8:3 9:2 | loose 8:16 9:5 | tidy 4:1487 5:202 | redo 0.6% bad 802404 | alive 0 long 0 | gpu base 2s leaf 12s
+ev211W.log: DONE 77s prefixes 1073/1073 boards 1.293e+10 (1.67e+08/s) nuclei 208166 one-more 0 grown 0 | corners | strict | long 0 | gpu base 31s leaf 44s
+ev211Ws.log: DONE 0s cores 208166/208166 boards 4.971e+07 (1.83e+08/s) parents 2.08e+05 | corners 5:2 6:5 | loose | tidy | redo 5.5% bad 94491 | alive 0 long 0 | gpu base 0s leaf 0s
+ev211Wv.log: DONE 0s cores 15/15 boards 2.297e+06 (1e+08/s) parents 7.87e+03 | corners | loose 10:1 | tidy 4:2 | redo 3.5% bad 6491 | alive 0 long 0 | gpu base 0s leaf 0s
+ev212N.log: DONE 46s prefixes 3542/3542 boards 3.667e+09 (1.82e+08/s) nuclei 29458082 one-more 0 grown 4.68e+09 | corners | strict | scored 2.946e+07 kept 3:99288 4:2465 5:130 6:3 | long 0 | gpu base 9s leaf 34s
+ev212Ns.log: DONE 13s cores 101886/101886 boards 1.844e+09 (1.39e+08/s) parents 1.95e+07 | corners 5:40 6:77 | loose 8:1 | tidy 4:18 | redo 6.4% bad 4721859 | alive 159 long 0 | gpu base 2s leaf 8s
+ev212Nv.log: DONE 9s cores 143/143 boards 1.183e+09 (1.38e+08/s) parents 7.99e+06 | corners 5:2651 6:1462 7:1 | loose 8:16 | tidy 4:205 5:2 | redo 0.2% bad 514879 | alive 0 long 0 | gpu base 1s leaf 6s
+ev213R.log: DONE 48s prefixes 1303/1303 boards 1.397e+10 (3.05e+08/s) nuclei 3107113 one-more 0 grown 5.49e+08 | corners | strict | scored 3.107e+06 kept 4:153 5:15 7:1 | long 0 | gpu base 12s leaf 34s
+ev213Rv.log: DONE 0s cores 169/169 boards 1.417e+07 (1.35e+08/s) parents 6.17e+04 | corners 5:104 6:74 7:64 8:1 | loose 8:16 9:4 | tidy 4:423 5:1 7:5 | redo 7.8% bad 33590 | alive 0 long 0 | gpu base 0s leaf 0s
+ev21D.log: DONE 24s prefixes 150/150 boards 3.865e+09 (1.62e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2279 6:276 7:63 8:5 | strict 3:2 | tidy 3:8118 4:11115 5:718 6:38 | long 0 | gpu base 6s leaf 17s
+ev22M.log: DONE 52s prefixes 7668/7668 boards 4.775e+09 (2.17e+08/s) nuclei 38923084 one-more 0 grown 6.5e+09 | corners | strict | scored 3.892e+07 kept 3:202745 4:4099 5:193 6:5 | long 0 | gpu base 9s leaf 38s
+ev22Ms.log: DONE 25s cores 207042/207042 boards 3.998e+09 (1.61e+08/s) parents 4.11e+07 | corners 5:61 7:1 | loose 8:1 | tidy 4:99 | redo 11.7% bad 12725105 | alive 23 long 0 | gpu base 4s leaf 16s
+ev22Mv.log: DONE 13s cores 166/166 boards 1.625e+09 (1.3e+08/s) parents 1.07e+07 | corners 5:3229 6:72 7:28 8:6 | loose 8:32 9:4 | tidy 4:1656 5:1 6:3 | redo 0.7% bad 935221 | alive 0 long 0 | gpu base 2s leaf 9s
+ev23D.log: DONE 25s prefixes 150/150 boards 4.05e+09 (1.62e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:718 6:94 7:8 9:2 10:1 | strict 3:32 | tidy 3:1110 4:687 5:82 | long 0 | gpu base 6s leaf 19s
+ev24D.log: DONE 26s prefixes 150/150 boards 4.195e+09 (1.59e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1334 6:672 7:18 8:1 10:1 | strict | tidy 3:1121 4:293 5:118 6:1 7:1 | long 0 | gpu base 7s leaf 19s
+ev25D.log: DONE 26s prefixes 150/150 boards 4.168e+09 (1.63e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2330 6:162 7:1 | strict 3:4 | tidy 3:2357 4:2574 5:313 6:1 | long 0 | gpu base 6s leaf 19s
+ev26D.log: DONE 26s prefixes 150/150 boards 4.276e+09 (1.64e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:922 6:48 7:2 | strict 3:7 | tidy 3:752 4:1115 5:214 | long 0 | gpu base 6s leaf 19s
+ev27D.log: DONE 25s prefixes 150/150 boards 3.941e+09 (1.59e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2248 6:105 7:25 8:1 | strict | tidy 3:15464 4:17078 5:516 6:6 | long 0 | gpu base 6s leaf 18s
+ev28D.log: DONE 24s prefixes 146/146 boards 4.024e+09 (1.66e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1303 6:165 7:61 8:6 | strict 4:1 | tidy 3:1197 4:1938 5:134 | long 0 | gpu base 6s leaf 18s
+ev29N.log: DONE 45s prefixes 3541/3541 boards 3.639e+09 (1.84e+08/s) nuclei 29257745 one-more 0 grown 4.68e+09 | corners | strict | scored 2.926e+07 kept 3:103062 4:3073 5:105 6:5 | long 0 | gpu base 9s leaf 34s
+ev29Ns.log: DONE 14s cores 106245/106245 boards 1.975e+09 (1.4e+08/s) parents 2.07e+07 | corners 5:114 6:4 | loose | tidy 4:170 5:2 | redo 5.8% bad 4917250 | alive 35 long 0 | gpu base 3s leaf 9s
+ev29Nv.log: DONE 10s cores 139/139 boards 1.217e+09 (1.24e+08/s) parents 8.28e+06 | corners 5:6636 6:170 7:7 | loose 8:10 | tidy 4:11951 5:132 | redo 0.7% bad 671524 | alive 14 long 0 | gpu base 2s leaf 7s
+ev2B.log: DONE 8s prefixes 200/200 boards 5.319e+08 (6.87e+07/s) nuclei 4538349 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev2Bv.log: DONE 11s cores 4538349/4538349 boards 1.805e+09 (1.71e+08/s) parents 4.54e+06 | corners 5:10623 6:1367 7:235 8:39 9:6 10:7 11:1 12:1 | loose 8:185 9:43 10:18 11:7 12:4 21:1 | tidy 4:42116 5:3731 6:255 7:19 8:3 10:1 | redo 0.6% bad 384911 | alive 6 long 2 | gpu base 2s leaf 9s
+ev30C.log: DONE 38s prefixes 10/10 boards 6.863e+09 (1.8e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:5688 6:2911 7:91 8:13 9:7 10:5 | strict 3:195 | tidy 3:43517 4:52170 5:3231 6:1402 7:23 8:7 9:1 | long 0 | gpu base 8s leaf 30s
+ev31D.log: DONE 12s prefixes 91/91 boards 1.955e+09 (1.67e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:7224 6:238 7:5 | strict 3:6 | tidy 3:13594 4:17756 5:414 6:107 7:1 | long 0 | gpu base 3s leaf 9s
+ev32M.log: DONE 54s prefixes 7668/7668 boards 5.055e+09 (2.26e+08/s) nuclei 42144870 one-more 0 grown 7.06e+09 | corners | strict | scored 4.214e+07 kept 3:210473 4:5051 5:223 6:7 | long 0 | gpu base 9s leaf 41s
+ev32Ms.log: DONE 27s cores 215754/215754 boards 4.228e+09 (1.6e+08/s) parents 4.33e+07 | corners 5:83 6:5 7:2 | loose | tidy 4:126 5:2 | redo 11.6% bad 13247897 | alive 63 long 0 | gpu base 5s leaf 17s
+ev32Mv.log: DONE 12s cores 148/148 boards 1.508e+09 (1.22e+08/s) parents 9.92e+06 | corners 5:4917 6:644 7:32 | loose 8:57 9:10 10:3 | tidy 4:6340 5:102 6:13 7:1 | redo 0.7% bad 831026 | alive 8 long 0 | gpu base 2s leaf 9s
+ev33M.log: DONE 53s prefixes 7669/7669 boards 5.031e+09 (2.24e+08/s) nuclei 41136719 one-more 0 grown 6.89e+09 | corners | strict | scored 4.114e+07 kept 3:195875 4:4641 5:166 6:19 7:2 | long 0 | gpu base 9s leaf 40s
+ev33Ms.log: DONE 25s cores 200703/200703 boards 3.917e+09 (1.58e+08/s) parents 4.01e+07 | corners 5:249 6:64 7:4 | loose | tidy 4:1982 5:55 | redo 11.3% bad 12077507 | alive 15 long 0 | gpu base 4s leaf 16s
+ev33Mv.log: DONE 22s cores 228/228 boards 2.724e+09 (1.25e+08/s) parents 1.8e+07 | corners 5:8676 6:1538 7:64 8:2 | loose 8:19 9:6 10:1 | tidy 4:20206 5:695 6:14 | redo 0.8% bad 1335118 | alive 6 long 0 | gpu base 3s leaf 17s
+ev34W.log: DONE 42s prefixes 1072/1072 boards 1.193e+10 (2.86e+08/s) nuclei 221969 one-more 0 grown 0 | corners | strict | long 0 | gpu base 14s leaf 26s
+ev34Ws.log: DONE 0s cores 221969/221969 boards 5.448e+07 (1.93e+08/s) parents 2.22e+05 | corners 5:2 6:2 | loose | tidy 4:1 | redo 5.2% bad 116009 | alive 0 long 0 | gpu base 0s leaf 0s
+ev34Wv.log: DONE 0s cores 30/30 boards 4.253e+06 (1.01e+08/s) parents 1.51e+04 | corners 5:69 6:90 7:3 | loose | tidy 4:12 5:1 6:2 | redo 3.8% bad 12194 | alive 0 long 0 | gpu base 0s leaf 0s
+ev35C.log: DONE 43s prefixes 10/10 boards 8.417e+09 (1.96e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2530 6:688 7:26 8:2 10:8 11:2 | strict 3:28 | tidy 3:2334 4:3362 5:1205 6:211 7:6 | long 2 | gpu base 10s leaf 32s
+ev36D.log: DONE 5s prefixes 32/32 boards 8.774e+08 (1.62e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:6008 6:465 7:127 | strict | tidy 3:8637 4:886 5:838 6:22 7:8 | long 0 | gpu base 1s leaf 4s
+ev37P.log: DONE 16s prefixes 120/120 boards 3.188e+09 (1.97e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:5734 6:1520 7:16 8:7 9:2 10:1 | strict 3:2 | tidy 3:8804 4:38512 5:3058 6:841 7:6 8:5 9:1 | long 0 | gpu base 4s leaf 11s
+ev38P.log: DONE 29s prefixes 120/120 boards 7.16e+09 (2.49e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:714 6:9 | strict | tidy 3:419 4:3295 5:125 6:4 | long 0 | gpu base 7s leaf 22s
+ev39P.log: DONE 44s prefixes 120/120 boards 1.141e+10 (2.61e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:56 6:4 | strict | tidy 3:18 4:40 5:4 | long 0 | gpu base 10s leaf 33s
+ev3B.log: DONE 7s prefixes 200/200 boards 5.815e+08 (8.65e+07/s) nuclei 3388828 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 3s
+ev3Bv.log: DONE 8s cores 3388828/3388828 boards 1.332e+09 (1.74e+08/s) parents 3.39e+06 | corners 5:2316 6:300 7:43 8:4 | loose 8:38 9:2 11:1 | tidy 4:5368 5:503 6:20 | redo 0.6% bad 287802 | alive 0 long 0 | gpu base 1s leaf 6s
+ev40P.log: DONE 35s prefixes 120/120 boards 8.935e+09 (2.57e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:40 6:1 | strict | tidy 3:34 4:119 5:9 | long 0 | gpu base 8s leaf 26s
+ev41D.log: DONE 26s prefixes 150/150 boards 4.493e+09 (1.72e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1957 6:177 7:7 | strict | tidy 3:2779 4:9768 5:1103 6:115 | long 0 | gpu base 7s leaf 19s
+ev42D.log: DONE 21s prefixes 115/115 boards 3.603e+09 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:294 6:2 | strict | tidy 3:278 4:1075 5:171 | long 0 | gpu base 5s leaf 15s
+ev43E.log: DONE 6s prefixes 2500/2500 boards 8.439e+08 (1.49e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:68948 6:23161 7:2313 8:356 9:75 10:101 11:22 12:1 13:1 14:1 | strict 3:6268 4:62 6:2 7:1 | tidy 3:111056 4:112182 5:24124 6:3455 7:148 8:14 9:2 10:4 | long 16 | gpu base 1s leaf 5s
+ev44G.log: DONE 26s prefixes 40/40 boards 3.76e+09 (1.47e+08/s) nuclei 7946238 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 13s
+ev44Gv.log: DONE 17s cores 7946238/7946238 boards 3.174e+09 (1.89e+08/s) parents 7.95e+06 | corners 5:9875 6:906 7:93 8:7 9:6 10:6 | loose 8:115 9:22 10:14 11:2 | tidy 4:36746 5:3280 6:165 7:16 8:1 10:1 | redo 0.6% bad 589548 | alive 4 long 0 | gpu base 3s leaf 14s
+ev45G.log: DONE 25s prefixes 40/40 boards 4.077e+09 (1.62e+08/s) nuclei 6938088 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 14s
+ev45Gv.log: DONE 13s cores 6938088/6938088 boards 2.713e+09 (2.05e+08/s) parents 6.94e+06 | corners 5:2632 6:244 7:136 8:10 | loose 8:48 | tidy 4:30903 5:652 6:9 | redo 0.4% bad 512120 | alive 0 long 0 | gpu base 2s leaf 11s
+ev46R.log: DONE 57s prefixes 1303/1303 boards 1.615e+10 (2.94e+08/s) nuclei 3725340 one-more 0 grown 6.63e+08 | corners | strict | scored 3.725e+06 kept 4:551 5:43 | long 0 | gpu base 15s leaf 40s
+ev46Rv.log: DONE 0s cores 594/594 boards 5.041e+07 (1.56e+08/s) parents 2.12e+05 | corners 5:158 6:4 | loose 8:2 | tidy 4:181 5:15 | redo 6.3% bad 128819 | alive 0 long 0 | gpu base 0s leaf 0s
+ev47D.log: DONE 28s prefixes 150/150 boards 4.673e+09 (1.7e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:5569 6:696 7:23 8:3 10:1 | strict 3:11 | tidy 3:4723 4:10545 5:3313 6:337 7:1 8:3 | long 0 | gpu base 7s leaf 20s
+ev48D.log: DONE 11s prefixes 67/67 boards 1.951e+09 (1.71e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:789 6:27 7:11 | strict 3:5 | tidy 3:611 4:2091 5:494 6:7 7:1 | long 0 | gpu base 3s leaf 8s
+ev49N.log: DONE 45s prefixes 3542/3542 boards 3.551e+09 (1.78e+08/s) nuclei 28402912 one-more 0 grown 4.54e+09 | corners | strict | scored 2.84e+07 kept 3:111324 4:2408 5:120 6:3 | long 0 | gpu base 9s leaf 33s
+ev49Ns.log: DONE 15s cores 113855/113855 boards 2.052e+09 (1.41e+08/s) parents 2.17e+07 | corners 5:67 6:12 | loose | tidy 4:9 | redo 7.0% bad 5487510 | alive 130 long 0 | gpu base 3s leaf 9s
+ev49Nv.log: DONE 11s cores 133/133 boards 1.471e+09 (1.3e+08/s) parents 9.78e+06 | corners 5:3276 6:406 7:16 8:1 | loose 8:5 9:2 | tidy 4:566 5:16 | redo 0.4% bad 801813 | alive 117 long 0 | gpu base 2s leaf 8s
+ev4B.log: DONE 6s prefixes 200/200 boards 5.555e+08 (8.83e+07/s) nuclei 3021299 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev4Bv.log: DONE 6s cores 3021299/3021299 boards 1.189e+09 (1.85e+08/s) parents 3.02e+06 | corners 5:1100 6:79 7:12 8:3 | loose 8:8 9:6 10:2 | tidy 4:2295 5:176 6:3 | redo 0.5% bad 261169 | alive 0 long 0 | gpu base 1s leaf 5s
+ev50R.log: DONE 54s prefixes 1304/1304 boards 1.515e+10 (2.91e+08/s) nuclei 3908260 one-more 0 grown 6.89e+08 | corners | strict | scored 3.908e+06 kept 4:207 5:31 6:1 | long 0 | gpu base 14s leaf 37s
+ev50Rv.log: DONE 0s cores 239/239 boards 2.222e+07 (1.42e+08/s) parents 9.52e+04 | corners 5:38 6:5 | loose | tidy 4:323 5:8 | redo 6.5% bad 59652 | alive 0 long 0 | gpu base 0s leaf 0s
+ev51B.log: DONE 3s prefixes 168/168 boards 3.116e+08 (9.79e+07/s) nuclei 1390192 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 1s
+ev51Bv.log: DONE 3s cores 1390192/1390192 boards 5.357e+08 (1.82e+08/s) parents 1.39e+06 | corners 5:2761 6:308 7:37 10:2 11:1 | loose 8:52 9:2 10:3 11:1 12:1 | tidy 4:8285 5:1327 6:81 7:5 | redo 0.9% bad 189074 | alive 0 long 0 | gpu base 1s leaf 2s
+ev52D.log: DONE 3s prefixes 19/19 boards 4.859e+08 (1.61e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3355 6:362 7:14 | strict | tidy 3:1600 4:796 5:195 6:8 | long 0 | gpu base 1s leaf 2s
+ev53A.log: DONE 8s prefixes 250/250 boards 1.435e+09 (1.71e+08/s) nuclei 1524380 one-more 0 grown 0 | corners | strict | long 0 | gpu base 1s leaf 6s
+ev53As.log: DONE 2s cores 1524380/1524380 boards 3.531e+08 (1.88e+08/s) parents 1.52e+06 | corners 5:323 6:36 7:4 | loose 8:1 9:1 | tidy 4:3190 5:101 | redo 4.3% bad 369809 | alive 17 long 0 | gpu base 0s leaf 1s
+ev53Av.log: DONE 2s cores 1838/1838 boards 3.092e+08 (1.42e+08/s) parents 1.12e+06 | corners 5:3846 6:1280 7:195 8:2 12:1 | loose 8:19 10:3 12:1 | tidy 4:29999 5:712 6:13 | redo 1.0% bad 152157 | alive 10 long 0 | gpu base 0s leaf 2s
+ev54A.log: DONE 8s prefixes 250/250 boards 1.481e+09 (1.9e+08/s) nuclei 570487 one-more 0 grown 0 | corners | strict | long 0 | gpu base 1s leaf 6s
+ev54As.log: DONE 1s cores 570487/570487 boards 1.361e+08 (1.84e+08/s) parents 5.7e+05 | corners 5:35 6:2 | loose | tidy 4:78 5:4 | redo 6.0% bad 225602 | alive 28 long 0 | gpu base 0s leaf 1s
+ev54Av.log: DONE 0s cores 375/375 boards 6.691e+07 (1.36e+08/s) parents 2.28e+05 | corners 5:585 6:121 7:24 | loose 8:5 | tidy 4:1004 5:45 6:4 | redo 0.9% bad 84250 | alive 0 long 0 | gpu base 0s leaf 0s
+ev55A.log: DONE 8s prefixes 250/250 boards 1.371e+09 (1.72e+08/s) nuclei 1168236 one-more 0 grown 0 | corners | strict | long 0 | gpu base 1s leaf 5s
+ev55As.log: DONE 1s cores 1168236/1168236 boards 2.727e+08 (1.86e+08/s) parents 1.17e+06 | corners 5:352 6:1 | loose 8:1 | tidy 4:101 | redo 1.3% bad 162645 | alive 33 long 0 | gpu base 0s leaf 1s
+ev55Av.log: DONE 1s cores 912/912 boards 1.554e+08 (1.56e+08/s) parents 5.34e+05 | corners 5:346 6:17 | loose | tidy 4:905 5:4 | redo 0.7% bad 110605 | alive 0 long 0 | gpu base 0s leaf 1s
+ev56M.log: DONE 51s prefixes 7668/7668 boards 4.803e+09 (2.23e+08/s) nuclei 38935053 one-more 0 grown 6.51e+09 | corners | strict | scored 3.894e+07 kept 3:197878 4:4219 5:153 6:6 7:1 | long 0 | gpu base 9s leaf 38s
+ev56Ms.log: DONE 24s cores 202257/202257 boards 3.923e+09 (1.63e+08/s) parents 4e+07 | corners 5:55 6:3 | loose 8:2 | tidy 4:103 5:17 | redo 11.7% bad 12742217 | alive 23 long 0 | gpu base 4s leaf 16s
+ev56Mv.log: DONE 15s cores 177/177 boards 1.898e+09 (1.26e+08/s) parents 1.25e+07 | corners 5:1213 6:340 7:55 9:1 11:2 | loose 8:5 9:2 11:3 | tidy 4:3487 5:234 6:18 7:3 | redo 0.7% bad 917355 | alive 8 long 0 | gpu base 2s leaf 11s
+ev57C.log: DONE 38s prefixes 10/10 boards 6.412e+09 (1.68e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:5208 6:630 7:63 | strict | tidy 3:17194 4:8507 5:1279 6:142 7:6 | long 0 | gpu base 9s leaf 29s
+ev58H.log: DONE 108s prefixes 2/2 boards 1.849e+10 (1.71e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:9093 6:4457 7:738 8:72 9:24 10:98 11:14 | strict 3:1040 | tidy 3:10352 4:1432 5:31 6:76 7:46 | long 4 | gpu base 26s leaf 82s
+ev59G.log: DONE 24s prefixes 40/40 boards 4.675e+09 (1.93e+08/s) nuclei 2813832 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 16s
+ev59Gv.log: DONE 6s cores 2813832/2813832 boards 1.115e+09 (1.87e+08/s) parents 2.81e+06 | corners 5:579 6:112 7:28 8:18 | loose 8:7 9:1 10:3 | tidy 4:1709 5:115 6:6 | redo 0.7% bad 235963 | alive 1 long 0 | gpu base 1s leaf 5s
+ev5C.log: DONE 35s prefixes 5/5 boards 6.448e+09 (1.85e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1274 6:241 7:105 9:1 10:4 11:3 | strict 3:166 4:12 | tidy 3:972 4:609 5:32 6:22 7:24 10:2 | long 0 | gpu base 9s leaf 25s
+ev60E.log: DONE 5s prefixes 2500/2500 boards 7.823e+08 (1.63e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:21423 6:2810 7:575 8:49 9:10 10:22 11:3 | strict 3:363 | tidy 3:28994 4:41602 5:7338 6:553 7:7 8:4 | long 0 | gpu base 1s leaf 4s
+ev61E.log: DONE 5s prefixes 2500/2500 boards 8.884e+08 (1.69e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:6938 6:660 7:43 8:3 9:2 | strict 3:18 | tidy 3:13885 4:17656 5:2370 6:2 | long 0 | gpu base 1s leaf 4s
+ev62E.log: DONE 1s prefixes 469/469 boards 1.583e+08 (1.56e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1583 6:675 7:132 8:10 10:1 12:1 | strict 3:35 4:3 | tidy 3:1822 4:2629 5:279 | long 0 | gpu base 0s leaf 1s
+ev63D.log: DONE 7s prefixes 40/40 boards 1.07e+09 (1.49e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1503 6:622 7:69 8:1 10:17 12:1 | strict 3:129 | tidy 3:1281 4:1138 5:187 6:39 7:3 | long 0 | gpu base 2s leaf 5s
+ev64P.log: DONE 15s prefixes 120/120 boards 3.211e+09 (2.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:6114 6:618 7:11 8:3 | strict | tidy 3:2612 4:17493 5:3878 6:386 7:1 8:3 | long 0 | gpu base 3s leaf 11s
+ev65P.log: DONE 22s prefixes 98/98 boards 5.441e+09 (2.44e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:726 6:23 | strict | tidy 3:694 4:4339 5:386 6:6 | long 0 | gpu base 6s leaf 16s
+ev66G.log: DONE 25s prefixes 40/40 boards 5.097e+09 (2.01e+08/s) nuclei 2937137 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 17s
+ev66Gv.log: DONE 6s cores 2937137/2937137 boards 1.123e+09 (2.02e+08/s) parents 2.94e+06 | corners 5:648 6:47 7:2 | loose 8:6 9:3 11:1 | tidy 4:7148 5:130 6:4 | redo 0.7% bad 276419 | alive 0 long 0 | gpu base 1s leaf 4s
+ev67D.log: DONE 26s prefixes 150/150 boards 4.581e+09 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2281 6:130 | strict | tidy 3:2661 4:11226 5:1574 6:82 | long 0 | gpu base 7s leaf 19s
+ev68D.log: DONE 26s prefixes 150/150 boards 4.506e+09 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1074 6:31 | strict | tidy 3:1888 4:2831 5:541 | long 0 | gpu base 7s leaf 19s
+ev69G.log: DONE 27s prefixes 40/40 boards 5.308e+09 (2e+08/s) nuclei 3839027 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 18s
+ev69Gv.log: DONE 8s cores 3839027/3839027 boards 1.497e+09 (1.92e+08/s) parents 3.84e+06 | corners 5:738 6:147 7:8 8:4 11:1 | loose 8:19 9:3 10:1 11:1 | tidy 4:953 5:42 6:14 | redo 0.5% bad 325952 | alive 0 long 0 | gpu base 1s leaf 6s
+ev6B.log: DONE 6s prefixes 200/200 boards 5.215e+08 (9.14e+07/s) nuclei 2615095 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev6Bv.log: DONE 6s cores 2615095/2615095 boards 1.028e+09 (1.83e+08/s) parents 2.62e+06 | corners 5:2287 6:183 7:17 | loose 8:17 9:1 | tidy 4:3052 5:213 6:4 | redo 0.5% bad 291193 | alive 0 long 0 | gpu base 1s leaf 5s
+ev70D.log: DONE 26s prefixes 150/150 boards 4.663e+09 (1.76e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:559 6:15 7:4 | strict | tidy 3:247 4:864 5:345 6:7 | long 0 | gpu base 7s leaf 19s
+ev71D.log: DONE 23s prefixes 127/127 boards 4.024e+09 (1.73e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:464 6:5 8:2 | strict | tidy 3:942 4:3762 5:258 6:2 | long 0 | gpu base 6s leaf 17s
+ev72H.log: DONE 62s prefixes 2/2 boards 1.086e+10 (1.75e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:493 6:324 7:19 8:6 9:3 11:1 | strict 3:37 | tidy 3:3435 4:4051 5:254 6:147 7:6 8:5 9:1 10:1 | long 0 | gpu base 16s leaf 46s
+ev73E.log: DONE 3s prefixes 1548/1548 boards 6.352e+08 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:4132 6:172 7:6 8:4 | strict | tidy 3:2741 4:13901 5:3074 6:111 | long 0 | gpu base 1s leaf 3s
+ev74P.log: DONE 2s prefixes 15/15 boards 4.777e+08 (2.36e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:534 6:13 | strict | tidy 3:204 4:1191 5:347 6:5 | long 0 | gpu base 0s leaf 2s
+ev75C.log: DONE 46s prefixes 10/10 boards 7.698e+09 (1.67e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:10446 6:556 7:18 8:2 9:1 | strict 3:1 | tidy 3:8469 4:16462 5:4591 6:231 8:1 | long 0 | gpu base 10s leaf 36s
+ev76G.log: DONE 24s prefixes 40/40 boards 5.387e+09 (2.22e+08/s) nuclei 1382103 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 18s
+ev76Gv.log: DONE 3s cores 1382103/1382103 boards 5.438e+08 (1.84e+08/s) parents 1.38e+06 | corners 5:109 6:50 | loose 8:1 9:1 | tidy 4:164 5:5 | redo 0.9% bad 176247 | alive 0 long 0 | gpu base 1s leaf 2s
+ev77D.log: DONE 11s prefixes 62/62 boards 1.854e+09 (1.7e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:539 6:14 7:2 | strict | tidy 3:609 4:875 5:272 6:5 | long 0 | gpu base 3s leaf 8s
+ev78H.log: DONE 60s prefixes 2/2 boards 1.079e+10 (1.81e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:99 6:16 7:9 10:1 | strict | tidy 3:47 4:33 5:16 7:6 | long 0 | gpu base 16s leaf 43s
+ev79C.log: DONE 48s prefixes 10/10 boards 8.435e+09 (1.74e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2458 6:434 7:12 8:4 9:1 | strict | tidy 3:3191 4:7832 5:724 6:217 8:1 | long 0 | gpu base 11s leaf 37s
+ev7B.log: DONE 6s prefixes 200/200 boards 5.369e+08 (9.54e+07/s) nuclei 2580942 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev7Bv.log: DONE 5s cores 2580942/2580942 boards 1.002e+09 (1.83e+08/s) parents 2.58e+06 | corners 5:1025 6:90 7:27 8:2 | loose 8:9 | tidy 4:4707 5:50 6:3 | redo 0.5% bad 252956 | alive 0 long 0 | gpu base 1s leaf 4s
+ev80D.log: DONE 3s prefixes 22/22 boards 5.446e+08 (1.69e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:271 6:3 | strict | tidy 3:83 4:97 5:39 6:1 | long 0 | gpu base 1s leaf 2s
+ev81C.log: DONE 42s prefixes 10/10 boards 7.654e+09 (1.81e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1221 6:334 7:44 8:3 | strict 3:1 | tidy 3:2090 4:2766 5:724 6:95 7:1 8:1 | long 0 | gpu base 10s leaf 32s
+ev82G.log: DONE 27s prefixes 40/40 boards 5.365e+09 (2.01e+08/s) nuclei 3197040 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 18s
+ev82Gv.log: DONE 7s cores 3197040/3197040 boards 1.249e+09 (1.82e+08/s) parents 3.2e+06 | corners 5:202 6:59 7:1 | loose 8:1 9:2 | tidy 4:100 5:37 6:8 | redo 0.7% bad 280259 | alive 0 long 0 | gpu base 1s leaf 6s
+ev83G.log: DONE 23s prefixes 40/40 boards 5.022e+09 (2.15e+08/s) nuclei 1472664 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 17s
+ev83Gv.log: DONE 3s cores 1472664/1472664 boards 5.963e+08 (1.81e+08/s) parents 1.47e+06 | corners 5:139 6:6 7:1 | loose 11:1 | tidy 4:98 5:9 6:2 | redo 1.4% bad 215364 | alive 0 long 0 | gpu base 1s leaf 3s
+ev84H.log: DONE 78s prefixes 2/2 boards 1.395e+10 (1.78e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1539 6:667 7:167 8:12 10:5 11:2 | strict 3:590 | tidy 3:2204 4:3379 5:965 6:199 7:9 8:1 | long 0 | gpu base 21s leaf 57s
+ev85H.log: DONE 40s prefixes 2/2 boards 7.472e+09 (1.86e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1517 6:233 7:4 8:2 | strict | tidy 3:1211 4:3599 5:1039 6:176 7:4 8:1 | long 0 | gpu base 10s leaf 30s
+ev86D.log: DONE 2s prefixes 15/15 boards 3.801e+08 (1.65e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:145 6:25 7:1 8:1 | strict | tidy 3:160 4:25 5:42 6:2 | long 0 | gpu base 1s leaf 2s
+ev87C.log: DONE 56s prefixes 10/10 boards 1.062e+10 (1.9e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2052 6:150 7:1 | strict | tidy 3:23276 4:26580 5:811 6:5 | long 0 | gpu base 13s leaf 43s
+ev88D.log: DONE 3s prefixes 20/20 boards 4.112e+08 (1.5e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1088 6:105 | strict 3:1 | tidy 3:2076 4:377 5:185 6:14 | long 0 | gpu base 1s leaf 2s
+ev89H.log: DONE 53s prefixes 2/2 boards 8.346e+09 (1.58e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:8793 6:1663 7:150 8:2 9:4 | strict | tidy 3:36489 4:34025 5:2276 6:566 7:8 | long 0 | gpu base 13s leaf 39s
+ev8B.log: DONE 5s prefixes 200/200 boards 5.91e+08 (1.15e+08/s) nuclei 1864810 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev8Bv.log: DONE 4s cores 1864810/1864810 boards 7.371e+08 (1.83e+08/s) parents 1.86e+06 | corners 5:248 6:66 7:19 8:2 | loose 8:3 9:3 | tidy 4:209 5:17 6:1 | redo 0.7% bad 212975 | alive 0 long 0 | gpu base 1s leaf 3s
+ev90G.log: DONE 28s prefixes 40/40 boards 6.033e+09 (2.14e+08/s) nuclei 2398972 one-more 0 grown 0 | corners | strict | long 0 | gpu base 5s leaf 20s
+ev90Gv.log: DONE 5s cores 2398972/2398972 boards 9.714e+08 (1.98e+08/s) parents 2.4e+06 | corners 5:134 6:7 | loose | tidy 4:217 5:3 | redo 0.5% bad 243482 | alive 0 long 0 | gpu base 1s leaf 4s
+ev91H.log: DONE 39s prefixes 2/2 boards 6.648e+09 (1.68e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:914 6:461 7:34 8:2 | strict 3:6 | tidy 3:9642 4:6869 5:358 6:146 7:8 | long 0 | gpu base 10s leaf 29s
+ev92G.log: DONE 24s prefixes 40/40 boards 5.094e+09 (2.11e+08/s) nuclei 2015189 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 17s
+ev92Gv.log: DONE 4s cores 2015189/2015189 boards 7.914e+08 (1.85e+08/s) parents 2.02e+06 | corners 5:282 6:35 7:16 | loose 8:1 9:1 10:2 | tidy 4:117 5:44 6:1 | redo 1.1% bad 202595 | alive 1 long 0 | gpu base 1s leaf 3s
+ev93P.log: DONE 4s prefixes 18/18 boards 9.095e+08 (2.32e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:28 6:2 | strict | tidy 3:9 4:10 5:14 | long 0 | gpu base 1s leaf 3s
+ev94C.log: DONE 51s prefixes 10/10 boards 9.325e+09 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3397 6:943 7:35 8:2 9:1 10:2 | strict 3:3 | tidy 3:2751 4:2382 5:559 6:66 7:2 | long 0 | gpu base 11s leaf 39s
+ev95D.log: DONE 5s prefixes 35/35 boards 7.603e+08 (1.6e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:982 6:195 7:4 8:2 | strict | tidy 3:1999 4:440 5:210 6:14 | long 0 | gpu base 1s leaf 4s
+ev96G.log: DONE 22s prefixes 40/40 boards 4.891e+09 (2.23e+08/s) nuclei 909099 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 16s
+ev96Gv.log: DONE 2s cores 909099/909099 boards 3.583e+08 (1.9e+08/s) parents 9.09e+05 | corners 5:85 6:2 7:2 8:1 | loose 8:2 | tidy 4:808 5:45 | redo 1.1% bad 155592 | alive 0 long 0 | gpu base 0s leaf 1s
+ev97E.log: DONE 1s prefixes 284/284 boards 1.022e+08 (1.5e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:1823 6:152 7:8 8:3 | strict | tidy 3:1672 4:1654 5:914 6:46 | long 0 | gpu base 0s leaf 0s
+ev98C.log: DONE 33s prefixes 10/10 boards 6.163e+09 (1.84e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:2978 6:908 7:177 8:8 11:4 | strict 3:117 | tidy 3:9269 4:13314 5:632 6:39 7:1 | long 0 | gpu base 8s leaf 25s
+ev99C.log: DONE 44s prefixes 10/10 boards 8.252e+09 (1.87e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:405 6:73 7:3 | strict 3:3 6:1 7:1 | tidy 3:241 4:888 5:207 6:24 7:1 | long 0 | gpu base 10s leaf 33s
+ev9B.log: DONE 5s prefixes 200/200 boards 5.871e+08 (1.12e+08/s) nuclei 2015314 one-more 0 grown 0 | corners | strict | long 0 | gpu base 0s leaf 2s
+ev9Bv.log: DONE 4s cores 2015314/2015314 boards 7.753e+08 (1.75e+08/s) parents 2.02e+06 | corners 5:203 6:40 | loose 8:3 | tidy 4:2224 5:20 | redo 0.7% bad 226815 | alive 0 long 0 | gpu base 1s leaf 4s
+evolve.log: 00:20:43 ev213R R: 1 beginnings (first 12618-13921), 0.8 min, gain 0 | total 3013, tidy [(6, 2768), (7, 225), (8, 17), (9, 1), (10, 2)] | per minute B:0 C:1 D:1 E:0 P:0 G:0 H:1 R:0 W:0 M:0 N:0
+exo_a.log: DONE 97s cores 980/980 boards 1.158e+10 (1.2e+08/s) parents 7.54e+07 | corners 5:39821 6:10983 7:435 8:42 9:6 10:11 11:2 12:1 | loose 8:2030 9:403 10:54 11:4 12:4 13:1 21:1 | tidy 4:42540 5:3532 6:148 7:8 8:2 | redo 0.7% bad 5173935 | alive 7850 long 2 | gpu base 14s leaf 75s
+exo_b.log: DONE 61s cores 74261/74261 boards 1.071e+10 (1.76e+08/s) parents 3.48e+07 | corners 5:3128 6:1448 7:426 8:15 9:1 10:10 11:7 | loose 8:662 9:168 10:73 11:15 12:7 | tidy 4:4565 5:144 6:71 7:30 10:1 | redo 0.2% bad 2712635 | alive 676 long 0 | gpu base 10s leaf 49s
+exo_c.log: DONE 28s prefixes 110/110 boards 6.651e+09 (2.39e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:3649 6:1527 7:26 8:6 10:1 | strict 3:15 | tidy 3:12670 4:26688 5:1159 6:751 7:2 8:1 | long 0 | gpu base 6s leaf 22s
+k4s_t3.log: DONE 557s cores 35639/35639 boards 6.151e+10 (1.1e+08/s) parents 6.71e+08 | corners 5:3555 6:772 7:36 10:6 | loose 8:8 10:3 | tidy 4:27 5:13 | redo 6.2% bad 490500183 | alive 1880 long 6 | gpu base 98s leaf 344s
+k4w.log: DONE 35s cores 10/10 boards 3.338e+09 (9.66e+07/s) parents 3.71e+07 | corners 5:70091 6:68558 7:7737 8:235 9:206 10:1151 11:42 | loose 8:656 9:91 10:120 11:16 | tidy 4:2174 5:582 6:54 7:18 | redo 10.5% bad 26724904 | alive 1713 long 10 | gpu base 6s leaf 21s
+k4x.log: 254s cores 105/250 boards 2.671e+10 (1.05e+08/s) parents 3.1e+08 | corners 5:8962 6:2517 7:51 8:8 9:1 | loose 8:77 9:8 10:2 11:1 | tidy 4:1993 5:227 6:113 | redo 3.2% bad 27643326 | alive 225 long 0 | gpu base 43s leaf 162s
+k5_f2.log: DONE 153s cores 1180284/1180284 boards 2.124e+10 (1.39e+08/s) parents 2.14e+08 | corners 5:4433 6:1782 7:86 8:254 9:4 | loose 8:6 | fast 4:25862 5:1315 6:77 | redo 9.1% bad 112226083 | alive 367 long 0 | gpu base 28s leaf 101s
+k5L_f2.log: DONE 6s cores 31590/31590 boards 6.976e+08 (1.23e+08/s) parents 7.05e+06 | corners 5:3259 6:1785 7:146 8:254 | loose 8:3 | fast 4:79694 5:1950 6:72 7:10 | redo 13.5% bad 2264532 | alive 53 long 0 | gpu base 1s leaf 4s
+k5L_h2.log: DONE 6s cores 31590/31590 boards 6.976e+08 (1.22e+08/s) parents 7.05e+06 | corners 5:3259 6:1785 7:146 8:254 | loose 8:3 | redo 13.5% bad 2264532 | alive 53 long 0 | gpu base 1s leaf 4s
+k5L_h3.log: DONE 133s cores 6000/6000 boards 1.509e+10 (1.13e+08/s) parents 1.57e+08 | corners 5:157664 6:97671 7:6431 8:5679 9:12 10:121 | loose 8:90 9:11 10:1 | redo 12.6% bad 72180188 | alive 8336 long 0 | gpu base 20s leaf 91s
+k5L.log: DONE 344s prefixes 46010/46010 boards 2.954e+10 (2.05e+08/s) nuclei 245440429 one-more 0 grown 4.11e+10 | corners | strict | scored 2.454e+08 kept 4:30386 5:1143 6:57 7:4 | long 0 | gpu base 61s leaf 258s
+k5.log: DONE 207s prefixes 46010/46010 boards 2.954e+10 (1.43e+08/s) nuclei 1180284 one-more 0 grown 0 | corners | strict | long 0 | gpu base 24s leaf 164s
+k5L_t2.log: DONE 6s cores 31590/31590 boards 6.976e+08 (1.26e+08/s) parents 7.05e+06 | corners 5:3259 6:1785 7:146 8:254 | loose 8:3 | tidy 4:2379 5:91 | redo 13.5% bad 2264532 | alive 56 long 0 | gpu base 1s leaf 4s
+k5r8.log: DONE 79s cores 6000/6000 boards 1.03e+10 (1.31e+08/s) parents 1.09e+08 | corners 5:44 6:1 9:1 | loose 8:1 9:1 | tidy 4:11 | redo 0.7% bad 6445407 | alive 172 long 0 | gpu base 14s leaf 54s
+k5_t2.log: DONE 154s cores 1180284/1180284 boards 2.124e+10 (1.38e+08/s) parents 2.14e+08 | corners 5:4433 6:1782 7:86 8:254 9:4 | loose 8:6 | tidy 4:2150 5:104 | redo 9.1% bad 112226083 | alive 371 long 0 | gpu base 27s leaf 102s
+k5w.log: DONE 98s cores 980/980 boards 1.171e+10 (1.19e+08/s) parents 7.63e+07 | corners 5:304302 6:172587 7:6475 8:6380 9:41 10:215 11:2 12:2 | loose 8:352 9:40 10:23 11:3 12:4 13:1 21:1 | tidy 4:42569 5:3545 6:148 7:8 8:2 | redo 6.8% bad 58480797 | alive 739 long 2 | gpu base 16s leaf 74s
+k6a_f1.log: DONE 3s cores 2667036/2667036 boards 4.789e+08 (1.89e+08/s) parents 2.67e+06 | corners 5:783 6:121 7:5 8:2 | loose 8:1 9:1 | fast 4:4562 5:373 6:12 7:1 | redo 6.7% bad 662696 | alive 4 long 0 | gpu base 0s leaf 2s
+k6all_t1.log: DONE 4s cores 3711604/3711604 boards 9.035e+08 (2.14e+08/s) parents 3.71e+06 | corners 5:159 6:31 7:20 | loose 8:1 9:2 | tidy 4:544 5:5 | redo 5.0% bad 1264714 | alive 13 long 0 | gpu base 1s leaf 3s
+k6a.log:  961s prefixes 17059/24351 boards 1.398e+11 (1.63e+08/s) nuclei 1653642 one-more 6964696 grown 1.72e+10 | corners 5:90023 6:15934 7:636 8:348 9:10 10:2 11:5 | strict 3:162 4:4 | long 0 | gpu base 287s leaf 570s
+k6b.log:  180s prefixes 1522/32095 boards 2.353e+10 (1.5e+08/s) nuclei 347139 one-more 911372 grown 3.53e+09 | corners 5:8835 6:453 7:5 8:11 | strict | long 0 | gpu base 59s leaf 96s
+k6R.log:  300s prefixes 6193/24351 boards 7.094e+10 (2.45e+08/s) nuclei 15529066 one-more 0 grown 2.76e+09 | corners | strict | scored 1.553e+07 kept 4:1180 5:141 6:3 7:1 | long 0 | gpu base 89s leaf 199s
+k6v.log: DONE 60s cores 74261/74261 boards 1.071e+10 (1.8e+08/s) parents 3.48e+07 | corners 5:3112 6:1404 7:421 8:15 9:1 10:10 11:7 | loose 8:175 9:65 10:21 11:14 12:5 | tidy 4:4569 5:144 6:65 7:30 10:1 | redo 0.2% bad 2712291 | alive 175 long 0 | gpu base 9s leaf 48s
+k6w.log: cores 60000, starting at 0, KT 8 W 3000 S 2500 limits 700 500 1200 12000
+kx4.log: DONE 88s cores 10/10 boards 9.207e+09 (1.04e+08/s) parents 1e+08 | corners 5:645 6:321 7:38 8:5 10:2 12:1 | loose 8:14 9:6 10:3 11:2 12:4 13:1 21:1 | tidy 4:1280 5:32 6:25 7:8 8:2 10:1 | redo 1.7% bad 6609820 | alive 11 long 2 | gpu base 17s leaf 57s
+kx5.log: DONE 8s cores 11/11 boards 1.021e+09 (1.25e+08/s) parents 3.52e+06 | corners 5:1050 6:676 7:208 8:21 9:37 10:2 11:2 12:2 13:1 | loose 8:70 9:62 10:19 11:40 12:6 13:2 15:1 21:1 | tidy 4:127 5:14 6:14 7:16 8:2 | redo 0.1% bad 304038 | alive 64 long 2 | gpu base 1s leaf 6s
+kx6.log: DONE 0s cores 15/15 boards 5.058e+06 (8.39e+07/s) parents 1.18e+04 | corners 5:80 6:92 7:6 8:1 9:2 10:2 13:1 | loose 8:7 9:2 10:2 13:1 | tidy 4:7 6:6 7:6 | redo 2.7% bad 11163 | alive 0 long 0 | gpu base 0s leaf 0s
+kx7.log: DONE 0s cores 21/21 boards 1.632e+04 (3.84e+06/s) parents 21 | corners 5:2 6:8 7:3 9:1 10:2 13:1 | loose 8:1 9:1 10:2 13:1 | tidy 4:4 6:4 7:4 | redo 8.2% bad 19 | alive 0 long 0 | gpu base 0s leaf 0s
+n9_a.log: DONE 3s cores 1/1 boards 2.889e+08 (8.39e+07/s) parents 2.72e+06 | corners 5:2267 6:2409 7:2482 8:1365 9:93 10:325 11:124 12:568 13:4 14:22 16:3 18:1 20:2 21:2 27:2 | loose 8:1353 9:604 10:266 11:143 12:310 13:112 14:29 15:16 16:10 17:10 18:16 19:3 20:6 21:6 22:2 26:1 27:1 | tidy 4:7461 5:457 6:316 7:342 8:130 9:4 12:4 21:1 26:1
+n9_b.log: DONE 9s cores 17/17 boards 4.662e+08 (5.25e+07/s) parents 3.03e+06 | corners 5:649729 6:1155369 7:139777 8:13438 9:10717 10:31743 11:1325 12:495 13:2 14:17 15:8 16:4 17:1 19:2 20:2 21:1 26:1 | loose 8:9957 9:1638 10:999 11:301 12:277 13:56 14:18 15:16 16:7 17:6 18:9 19:4 20:6 21:5 22:2 26:1 | tidy 4:37466 5:5314 6:2655 7:491 8:1
+n9c.log: DONE 49s cores 241/241 boards 4.627e+09 (9.39e+07/s) parents 3.26e+07 | corners 5:108045 6:367131 7:41299 8:8164 9:909 10:673 11:344 12:73 13:9 14:8 15:4 16:3 17:3 26:1 | loose 8:31857 9:5835 10:2705 11:1025 12:382 13:59 14:22 15:29 16:7 17:7 18:9 19:3 20:6 21:5 22:2 26:1 | tidy 4:24436 5:9436 6:16266 7:2122 8:113 9:3 10:6 11:2 
+p6a_c.log: LONG 2 2 2576 7732 9024 8 3,2 2,-1 0,7 7,-5 9,-1 -1,-7 6,-9 3,-8 F2 L10
+p6a.log: DONE 62s prefixes 1965/1965 boards 1.078e+10 (1.75e+08/s) nuclei 8428016 one-more 0 grown 0 | corners | strict | long 0 | gpu base 8s leaf 43s
+p6a_t1.log: DONE 14s cores 8428016/8428016 boards 1.956e+09 (1.41e+08/s) parents 8.43e+06 | corners 5:1468 6:98 7:19 | loose 8:8 9:2 | tidy 4:5504 5:361 6:12 | redo 1.1% bad 728976 | alive 185 long 0 | gpu base 3s leaf 11s
+p6av.log: DONE 9s cores 7018/7018 boards 1.162e+09 (1.27e+08/s) parents 4.13e+06 | corners 5:20565 6:3771 7:628 8:18 9:2 10:8 11:9 | loose 8:179 9:74 10:22 11:15 12:5 | tidy 4:64503 5:4416 6:386 7:32 10:1 | redo 0.4% bad 342350 | alive 122 long 0 | gpu base 1s leaf 7s
+p7a.log: DONE 59s prefixes 2000/2000 boards 5.749e+09 (9.77e+07/s) nuclei 27901139 one-more 0 grown 0 | corners | strict | long 0 | gpu base 4s leaf 24s
+p7av.log: DONE 60s cores 27901139/27901139 boards 1.096e+10 (1.82e+08/s) parents 2.79e+07 | corners 5:14650 6:1811 7:380 8:49 9:5 10:7 11:1 12:1 | loose 8:235 9:52 10:23 11:8 12:5 21:2 | tidy 4:60821 5:3301 6:198 7:13 8:3 10:1 | redo 0.4% bad 1858490 | alive 7 long 3 | gpu base 10s leaf 48s
+p8a.log: DONE 282s prefixes 1000/1000 boards 6.841e+10 (2.42e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:11428 6:1840 7:30 8:7 9:1 10:1 | strict 3:25 | tidy 3:27881 4:61750 5:3346 6:795 7:2 8:1 | long 0 | gpu base 69s leaf 212s
+p8x.log: DONE 10s prefixes 1/1 boards 1.098e+09 (1.05e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:20 6:13 7:8 9:1 10:2 | strict 3:36 4:12 | tidy 3:238 4:532 5:7 6:3 7:5 10:1 | long 0 | gpu base 3s leaf 7s
+p8y.log: DONE 54s prefixes 1/1 boards 6.478e+09 (1.19e+08/s) nuclei 0 one-more 0 grown 0 | corners 5:33 6:15 7:12 8:2 9:1 10:2 | strict 3:87 4:31 | tidy 3:273 4:624 5:10 6:3 7:5 8:1 10:1 | long 2 | gpu base 17s leaf 37s
+queue.log: 00:20:43 end 48 (0)
+u4.log: DONE 13s prefixes 89615/89615 boards 1.464e+09 (1.16e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:3400 10:887 11:327 12:97 13:34 14:19 15:4 16:2 17:1 | strict | tidy | long 0 | gpu base 1s leaf 10s
+u5.log: DONE 243s prefixes 46010/46010 boards 2.954e+10 (1.21e+08/s) nuclei 0 one-more 0 grown 0 | corners 9:84705 10:19121 11:8265 12:3014 13:769 14:454 15:183 16:18 17:6 18:3 | strict | tidy | long 0 | gpu base 28s leaf 209s
+u6.log: DONE 2921s prefixes 24351/24351 boards 2.817e+11 (9.64e+07/s) nuclei 0 one-more 0 grown 0 | corners 10:179893 11:72745 12:39705 13:7796 14:4221 15:1873 16:244 17:117 18:13 19:10 20:1 | strict | tidy | long 0 | gpu base 520s leaf 2372s
+ug5.log: DONE 1s cores 3961/3961 boards 1.685e+06 (1.83e+06/s) parents 3.96e+03 | corners 9:53631 10:21793 11:10732 12:5081 13:1902 14:1094 15:535 16:150 17:74 18:24 19:9 20:3 21:1 22:1 | loose | tidy | redo 0.0% bad 0 | alive 306 long 219 | gpu base 1s leaf 0s
+ug6.log: DONE 1s cores 3957/3957 boards 1.516e+06 (1.55e+06/s) parents 3.96e+03 | corners 9:41100 10:36137 11:33329 12:29173 13:15559 14:9130 15:3898 16:1390 17:797 18:311 19:136 20:56 21:17 22:5 27:2 | loose | tidy | redo 0.0% bad 0 | alive 4680 long 3920 | gpu base 1s leaf 0s
+ug7.log: DONE 2s cores 5954/5954 boards 2.059e+06 (1.37e+06/s) parents 5.95e+03 | corners 9:58178 10:53517 11:42050 12:35446 13:20505 14:14657 15:7568 16:3453 17:2015 18:951 19:497 20:182 21:67 22:35 23:2 24:2 | loose | tidy | redo 0.0% bad 0 | alive 9329 long 7850 | gpu base 1s leaf 0s
+ug8.log: DONE 2s cores 6884/6884 boards 2.233e+06 (1.27e+06/s) parents 6.88e+03 | corners 9:65921 10:57663 11:45826 12:34069 13:21952 14:18941 15:12257 16:7207 17:5036 18:3024 19:1392 20:572 21:392 22:107 23:43 24:41 25:4 26:2 | loose | tidy | redo 0.0% bad 0 | alive 11070 long 8762 | gpu base 1s leaf 0s
+w46.log: DONE 19s cores 4717/4717 boards 6.248e+08 (3.21e+07/s) parents 2.08e+06 | corners 9:3648023 10:1660459 11:806732 12:452580 13:185838 14:109801 15:50929 16:17059 17:10078 18:4903 19:2471 20:840 21:271 22:143 23:129 24:23 25:10 26:2 27:3 | loose | tidy | redo 0.0% bad 0 | alive 1925 long 1399 | gpu base 3s leaf 15s
+w48.log: DONE 110s cores 38642/38642 boards 4.891e+09 (4.45e+07/s) parents 1.64e+07 | corners 9:51747944 10:40316915 11:28128381 12:22173954 13:17731680 14:18189702 15:13963557 16:9756949 17:5417788 18:2830113 19:1384025 20:655407 21:368900 22:198616 23:142378 24:40601 25:21741 26:13297 27:9708 28:4456 29:2756 30:1068 31:427 32:198 33:53
+w578.log: DONE 2s cores 108653/108653 boards 5.364e+07 (3.19e+07/s) parents 1.09e+05 | corners 9:1267077 10:1083514 11:861559 12:599338 13:537671 14:517875 15:617107 16:648990 17:614262 18:371787 19:236601 20:103715 21:43545 22:22759 23:10699 24:2299 25:865 26:714 27:217 28:90 29:49 30:4 31:5 | loose | tidy | redo 0.0% bad 0 | alive 3329 
+w57.log: DONE 57s cores 39997/39997 boards 5.481e+09 (9.59e+07/s) parents 1.78e+07 | corners 9:28776077 10:21873900 11:12944555 12:7141456 13:2920104 14:2082899 15:1205733 16:305075 17:202722 18:79139 19:35715 20:11517 21:5007 22:2080 23:1172 24:320 25:216 26:88 27:55 28:23 29:9 30:5 33:1 | loose | tidy | redo 0.0% bad 0 | alive 4023 lon
+w58.log: DONE 1946s cores 3000/3000 boards 1.35e+11 (6.93e+07/s) parents 4.65e+08 | corners 9:307889334 10:201404933 11:146490100 12:137919547 13:86022413 14:72532902 15:46332140 16:14762800 17:9518634 18:4135943 19:1908213 20:716767 21:368145 22:162140 23:94454 24:39765 25:19964 26:12328 27:7231 28:4023 29:2891 30:1148 31:436 32:168 33:
+w68.log: DONE 143s cores 90000/90000 boards 1.354e+10 (9.46e+07/s) parents 4.33e+07 | corners 9:84609816 10:59596128 11:48614681 12:46059900 13:19795743 14:16273133 15:9873699 16:2522926 17:1760349 18:533084 19:264277 20:83136 21:38444 22:11644 23:6393 24:1902 25:899 26:392 27:308 28:128 29:69 30:55 31:12 32:1 33:1 | loose | tidy | redo 
+8-square boards by consecutive corners {2: 14, 3: 50, 4: 5, 5: 24315, 6: 2432, 7: 475, 8: 26, 9: 852517, 10: 795331, 11: 541905, 12: 835658, 13: 425125, 14: 289060, 15: 185001, 16: 104298, 17: 270651, 18: 121593, 19: 63921, 20: 28075, 21: 16590, 22: 9691, 23: 7381, 24: 4064, 25: 1943, 26: 1106, 27: 806, 28: 471, 29: 310, 30: 156, 31: 111, 32: 48, 33: 33, 34: 5, 35: 2, 36: 2}
+ by strict chain {0: 4558519, 1: 22298, 2: 2326, 3: 27, 6: 1}
+candidates run for 200000 steps 4190292, alive 1, proved False
+0
+

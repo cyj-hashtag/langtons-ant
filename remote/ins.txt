@@ -1,0 +1,1 @@
+python3 evolve.py 0.12 >> runs/evolve.log 2>&1

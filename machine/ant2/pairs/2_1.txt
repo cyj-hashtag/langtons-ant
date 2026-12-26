@@ -1,0 +1,1 @@
+20 one line -> 24 (shifts 3,1; 12 ways to run): 1e+07 corners; laps worked: 0:6591731 1:3426701  | full 40 laps: 0 (1 in 0)

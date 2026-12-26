@@ -1,0 +1,267 @@
+12-26 16:45:40 === supervisor started
+12-26 16:46:03 === supervisor ended
+12-26 16:49:49 === supervisor started
+12-26 16:50:13 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au1.pre 7 8 1700 runs/au1.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 16:50:45 === supervisor started
+12-26 16:50:53 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au1.pre 7 8 1700 runs/au1.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 16:50:54 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1200 8 1000 200 100 0 9000 16 9000 runs/mc 1 18000 1e9 1e9
+12-26 16:53:54 gpu done in 180s, code 0: DONE 175s prefixes 60/60 boards 6.49e+07 grown 5.37e+08 kept k7:3034203 | final corners 5:242723 6:40780 7:357 8:3984 9:3 10:23 | strict
+12-26 16:53:54 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au2.pre 6 8 1400 runs/au2.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:03:24 gpu done in 570s, code 0: DONE 565s prefixes 40/40 boards 6.9e+07 grown 2.65e+09 kept k6:503890 k7:1198867 | final corners 5:465936 6:90365 7:2395 8:2250 9:55 10:94 11:3 | strict 3:104 4:4 6:1
+12-26 17:03:28 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au3.pre 7 8 1700 runs/au3.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:04:32 gpu done in 64s, code 0: DONE 56s prefixes 60/60 boards 7.3e+07 grown 4.04e+08 kept k7:2263765 | final corners 5:69300 6:47324 7:836 8:590 9:22 10:78 | strict
+12-26 17:04:32 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au4.pre 6 8 1400 runs/au4.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:06:03 cpu done in 909s, code 0:   consecutive corners at KT  : 1:8351889 2:55647895 3:19698775 4:2729556 5:656418 6:251252 7:9006 8:32334 9:12 10:320 11:0
+12-26 17:06:03 cpu start: D:\LangtonsAnt\engine\hunt11.exe 0 0 8 1000 200 100 0 9000 16 7200 runs/mr 1 0 1e9 1e9
+12-26 17:06:17 cpu done in 14s, code 0:   consecutive corners at KT  : 1:212472 2:3101540 3:309545 4:23565 5:1943 6:21 7:0 8:0 9:0 10:0 11:0
+12-26 17:06:17 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_0 40 0 1e9 1e9
+12-26 17:08:14 cpu done in 117s, code 0:   consecutive corners at KT  : 1:558267 2:4713770 3:1989335 4:264078 5:9484 6:223 7:0 8:0 9:0 10:0 11:0
+12-26 17:08:14 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_1 40 1 1e9 1e9
+12-26 17:08:32 gpu done in 240s, code 0: DONE 237s prefixes 40/40 boards 6.88e+07 grown 3.23e+09 kept k6:657786 k7:1497917 | final corners 5:48097 6:2329 7:39 | strict
+12-26 17:08:35 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au5.pre 7 8 1700 runs/au5.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:09:22 cpu done in 68s, code 0:   consecutive corners at KT  : 1:553315 2:4423256 3:872151 4:37119 5:12599 6:668 7:14 8:0 9:0 10:0 11:0
+12-26 17:09:22 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_2 40 2 1e9 1e9
+12-26 17:09:37 gpu done in 62s, code 0: DONE 57s prefixes 60/60 boards 7.91e+07 grown 4.51e+08 kept k7:2651147 | final corners 5:29658 6:2677 7:14 8:10 | strict
+12-26 17:09:37 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au6.pre 6 8 1400 runs/au6.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:10:39 cpu done in 77s, code 0:   consecutive corners at KT  : 1:503419 2:2680967 3:648352 4:46479 5:2781 6:31 7:0 8:0 9:0 10:0 11:0
+12-26 17:10:39 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_3 40 3 1e9 1e9
+12-26 17:12:03 gpu done in 146s, code 0: DONE 141s prefixes 40/40 boards 5.74e+07 grown 1.62e+09 kept k6:360353 k7:937873 | final corners 5:130044 6:11783 7:184 8:49 | strict
+12-26 17:12:06 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au7.pre 7 8 1700 runs/au7.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:12:33 gpu done in 27s, code 0: DONE 25s prefixes 60/60 boards 6.61e+07 grown 3.14e+08 kept k7:1774107 | final corners 5:74294 6:6683 7:76 8:34 | strict
+12-26 17:12:33 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au8.pre 6 8 1400 runs/au8.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:13:09 cpu done in 150s, code 0:   consecutive corners at KT  : 1:529660 2:4587183 3:1556880 4:280113 5:2640 6:31 7:0 8:0 9:0 10:0 11:0
+12-26 17:13:09 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_4 40 4 1e9 1e9
+12-26 17:14:16 cpu done in 67s, code 0:   consecutive corners at KT  : 1:342655 2:2728373 3:628875 4:44085 5:6643 6:28 7:0 8:0 9:0 10:0 11:0
+12-26 17:14:16 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_5 40 5 1e9 1e9
+12-26 17:14:38 gpu done in 125s, code 0: DONE 123s prefixes 40/40 boards 6.33e+07 grown 1.52e+09 kept k6:335406 k7:601113 | final corners 5:8557 6:168 | strict
+12-26 17:14:41 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au9.pre 7 8 1700 runs/au9.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:15:17 gpu done in 36s, code 0: DONE 31s prefixes 60/60 boards 6.54e+07 grown 2.89e+08 kept k7:1702201 | final corners 5:7911 6:267 7:8 | strict
+12-26 17:15:17 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au10.pre 6 8 1400 runs/au10.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:15:30 cpu done in 74s, code 0:   consecutive corners at KT  : 1:299066 2:2746692 3:1011393 4:83606 5:4155 6:277 7:3 8:6 9:0 10:0 11:0
+12-26 17:15:30 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_6 40 6 1e9 1e9
+12-26 17:16:28 cpu done in 57s, code 0:   consecutive corners at KT  : 1:293706 2:2751242 3:701144 4:49311 5:1433 6:581 7:0 8:0 9:0 10:0 11:0
+12-26 17:16:28 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_7 40 7 1e9 1e9
+12-26 17:17:32 cpu done in 64s, code 0:   consecutive corners at KT  : 1:1020316 2:3775458 3:1151838 4:115467 5:135084 6:1228 7:7 8:0 9:0 10:0 11:0
+12-26 17:17:32 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_8 40 8 1e9 1e9
+12-26 17:17:58 gpu done in 160s, code 0: DONE 157s prefixes 40/40 boards 6.56e+07 grown 1.6e+09 kept k6:328654 k7:509871 | final corners 5:13060 6:1218 7:387 11:6 | strict 3:109
+12-26 17:18:01 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au11.pre 7 8 1700 runs/au11.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:18:36 cpu done in 64s, code 0:   consecutive corners at KT  : 1:772229 2:4501311 3:1100267 4:120014 5:16923 6:5550 7:0 8:0 9:0 10:0 11:0
+12-26 17:18:36 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_9 40 9 1e9 1e9
+12-26 17:18:47 gpu done in 46s, code 0: DONE 41s prefixes 60/60 boards 5.63e+07 grown 2.89e+08 kept k7:1856654 | final corners 5:38147 6:4394 7:53 8:1 9:4 | strict 3:17
+12-26 17:18:47 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au12.pre 6 8 1400 runs/au12.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:20:06 cpu done in 90s, code 0:   consecutive corners at KT  : 1:657259 2:2981982 3:631407 4:65921 5:1012 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 17:20:06 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_10 40 10 1e9 1e9
+12-26 17:20:30 gpu done in 103s, code 0: DONE 99s prefixes 40/40 boards 5.81e+07 grown 1.14e+09 kept k6:271199 k7:349839 | final corners 5:101561 6:6561 7:542 8:1 9:6 11:6 | strict 3:109
+12-26 17:20:34 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au13.pre 7 8 1700 runs/au13.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:21:10 gpu done in 36s, code 0: DONE 32s prefixes 60/60 boards 7.45e+07 grown 3.08e+08 kept k7:1801499 | final corners 5:55467 6:975 7:114 8:3 9:2 | strict 3:17
+12-26 17:21:10 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au14.pre 6 8 1400 runs/au14.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:21:33 cpu done in 87s, code 0:   consecutive corners at KT  : 1:361139 2:3165036 3:818965 4:63829 5:3575 6:36 7:0 8:0 9:0 10:0 11:0
+12-26 17:21:33 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_11 40 11 1e9 1e9
+12-26 17:22:23 cpu done in 50s, code 0:   consecutive corners at KT  : 1:193933 2:2593598 3:514508 4:14928 5:1189 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 17:22:23 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_12 40 12 1e9 1e9
+12-26 17:23:34 cpu done in 71s, code 0:   consecutive corners at KT  : 1:361963 2:3399220 3:1206198 4:36105 5:6738 6:768 7:0 8:0 9:0 10:0 11:0
+12-26 17:23:34 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_13 40 13 1e9 1e9
+12-26 17:23:58 gpu done in 168s, code 0: DONE 166s prefixes 40/40 boards 6.25e+07 grown 1.84e+09 kept k6:367997 k7:437746 | final corners 5:32696 6:111 7:29 8:4 9:2 | strict
+12-26 17:24:02 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au15.pre 7 8 1700 runs/au15.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:24:34 gpu done in 32s, code 0: DONE 28s prefixes 36/36 boards 5.75e+07 grown 2.16e+08 kept k7:1242891 | final corners 5:8839 6:342 7:42 8:4 | strict
+12-26 17:24:34 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au16.pre 6 8 1400 runs/au16.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:24:57 cpu done in 83s, code 0:   consecutive corners at KT  : 1:508377 2:3567524 3:1464511 4:85380 5:1781 6:68 7:16 8:0 9:0 10:0 11:0
+12-26 17:24:57 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_14 40 14 1e9 1e9
+12-26 17:26:40 gpu done in 126s, code 0: DONE 123s prefixes 40/40 boards 7.25e+07 grown 1.47e+09 kept k6:350682 k7:296833 | final corners 5:4319 6:293 7:221 9:1 11:5 | strict 3:3
+12-26 17:26:42 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au17.pre 7 8 1700 runs/au17.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:26:51 gpu done in 9s, code 0: DONE 7s prefixes 23/23 boards 2.86e+07 grown 7.7e+07 kept k7:424125 | final corners 5:2875 6:88 7:19 | strict
+12-26 17:26:51 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au18.pre 6 8 1400 runs/au18.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:27:43 gpu done in 52s, code 0: DONE 50s prefixes 40/40 boards 7.44e+07 grown 7.56e+08 kept k6:139198 k7:204156 | final corners 5:4110 6:56 7:3 | strict
+12-26 17:27:46 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au19.pre 7 8 1700 runs/au19.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:27:53 gpu done in 7s, code 0: DONE 4s prefixes 8/8 boards 1.76e+07 grown 4.8e+07 kept k7:294087 | final corners 5:82 6:1 | strict
+12-26 17:27:53 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au20.pre 6 8 1400 runs/au20.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:28:51 gpu done in 58s, code 0: DONE 56s prefixes 40/40 boards 8.14e+07 grown 8.38e+08 kept k6:211661 k7:217775 | final corners 5:1269 6:106 | strict
+12-26 17:28:54 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au21.pre 7 8 1700 runs/au21.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:29:08 gpu done in 14s, code 0: DONE 12s prefixes 21/21 boards 4.5e+07 grown 1.41e+08 kept k7:850446 | final corners 5:458 6:7 | strict
+12-26 17:29:08 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au22.pre 6 8 1400 runs/au22.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:30:01 gpu done in 53s, code 0: DONE 51s prefixes 40/40 boards 7.45e+07 grown 7.78e+08 kept k6:180830 k7:202027 | final corners 5:947 6:17 | strict
+12-26 17:30:03 cpu done in 306s, code 0:   consecutive corners at KT  : 1:1511442 2:12614832 3:5559841 4:1158519 5:114693 6:2541 7:2 8:0 9:0 10:0 11:0
+12-26 17:30:03 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_15 40 15 1e9 1e9
+12-26 17:30:03 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au23.pre 7 8 1700 runs/au23.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:30:10 gpu done in 7s, code 0: DONE 2s prefixes 5/5 boards 5.68e+06 grown 1.73e+07 kept k7:105400 | final corners 5:71 6:4 | strict
+12-26 17:30:10 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au24.pre 6 8 1400 runs/au24.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:30:55 gpu done in 45s, code 0: DONE 41s prefixes 40/40 boards 7.52e+07 grown 3e+08 kept k6:98263 k7:81822 | final corners 5:14 6:7 | strict
+12-26 17:30:58 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au25.pre 7 8 1700 runs/au25.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:31:02 gpu done in 4s, code 0: DONE 2s prefixes 5/5 boards 1.51e+07 grown 9.8e+06 kept k7:54594 | final corners 5:20 6:1 7:1 | strict
+12-26 17:31:02 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au26.pre 6 8 1400 runs/au26.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:31:18 gpu done in 16s, code 0: DONE 14s prefixes 19/19 boards 4.07e+07 grown 1.85e+08 kept k6:54894 k7:41023 | final corners 5:49 | strict
+12-26 17:31:25 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au27.pre 6 8 1400 runs/au27.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:31:56 cpu done in 113s, code 0:   consecutive corners at KT  : 1:598128 2:4694733 3:2532718 4:64763 5:4077 6:24 7:0 8:0 9:0 10:0 11:0
+12-26 17:31:56 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_16 40 16 1e9 1e9
+12-26 17:33:47 cpu done in 111s, code 0:   consecutive corners at KT  : 1:427758 2:3632100 3:914865 4:114053 5:8549 6:7 7:0 8:0 9:0 10:0 11:0
+12-26 17:33:47 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_17 40 17 1e9 1e9
+12-26 17:34:50 cpu done in 63s, code 0:   consecutive corners at KT  : 1:532318 2:2914030 3:1705732 4:229271 5:13758 6:61 7:0 8:0 9:0 10:0 11:0
+12-26 17:34:50 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_18 40 18 1e9 1e9
+12-26 17:35:59 cpu done in 69s, code 0:   consecutive corners at KT  : 1:271319 2:3912520 3:1264113 4:70289 5:957 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 17:35:59 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_19 40 19 1e9 1e9
+12-26 17:37:20 cpu done in 80s, code 0:   consecutive corners at KT  : 1:293899 2:3809178 3:695103 4:20090 5:2653 6:24 7:0 8:0 9:0 10:0 11:0
+12-26 17:37:20 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_20 40 20 1e9 1e9
+12-26 17:39:43 cpu done in 143s, code 0:   consecutive corners at KT  : 1:2483924 2:8987231 3:1187352 4:48944 5:14089 6:4617 7:376 8:0 9:0 10:0 11:0
+12-26 17:39:43 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_21 40 21 1e9 1e9
+12-26 17:40:45 cpu done in 62s, code 0:   consecutive corners at KT  : 1:230770 2:2492136 3:552752 4:18812 5:587 6:29 7:0 8:0 9:0 10:0 11:0
+12-26 17:40:45 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_22 40 22 1e9 1e9
+12-26 17:41:47 cpu done in 62s, code 0:   consecutive corners at KT  : 1:412022 2:3731547 3:1004064 4:152011 5:4140 6:10 7:0 8:0 9:0 10:0 11:0
+12-26 17:41:47 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_23 40 23 1e9 1e9
+12-26 17:43:18 cpu done in 91s, code 0:   consecutive corners at KT  : 1:433023 2:3224776 3:1479717 4:90826 5:1590 6:262 7:12 8:0 9:0 10:0 11:0
+12-26 17:43:18 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_24 40 24 1e9 1e9
+12-26 17:44:23 cpu done in 65s, code 0:   consecutive corners at KT  : 1:345586 2:3009115 3:813521 4:26678 5:4570 6:223 7:0 8:0 9:0 10:0 11:0
+12-26 17:44:23 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_25 40 25 1e9 1e9
+12-26 17:46:53 cpu done in 150s, code 0:   consecutive corners at KT  : 1:520522 2:6584189 3:2073129 4:48554 5:1336 6:103 7:0 8:0 9:0 10:0 11:0
+12-26 17:46:53 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_26 40 26 1e9 1e9
+12-26 17:47:51 cpu done in 58s, code 0:   consecutive corners at KT  : 1:380150 2:3689993 3:907840 4:32838 5:17060 6:288 7:0 8:0 9:0 10:0 11:0
+12-26 17:47:51 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_27 40 27 1e9 1e9
+12-26 17:49:02 cpu done in 71s, code 0:   consecutive corners at KT  : 1:671081 2:4759147 3:1068216 4:107388 5:20420 6:3309 7:2 8:0 9:0 10:0 11:0
+12-26 17:49:02 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_28 40 28 1e9 1e9
+12-26 17:50:48 cpu done in 106s, code 0:   consecutive corners at KT  : 1:2792933 2:5396378 3:3320540 4:873947 5:406851 6:1911 7:0 8:0 9:0 10:0 11:0
+12-26 17:50:48 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_29 40 29 1e9 1e9
+12-26 17:52:05 cpu done in 77s, code 0:   consecutive corners at KT  : 1:477553 2:4118094 3:1180680 4:72821 5:12237 6:89 7:0 8:0 9:0 10:0 11:0
+12-26 17:52:05 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_30 40 30 1e9 1e9
+12-26 17:53:10 cpu done in 65s, code 0:   consecutive corners at KT  : 1:398056 2:2887110 3:892496 4:74461 5:1730 6:54 7:0 8:0 9:0 10:0 11:0
+12-26 17:53:10 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_31 40 31 1e9 1e9
+12-26 17:54:13 cpu done in 63s, code 0:   consecutive corners at KT  : 1:304798 2:2314115 3:700328 4:23458 5:544 6:21 7:0 8:0 9:0 10:0 11:0
+12-26 17:54:13 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_32 40 32 1e9 1e9
+12-26 17:54:46 gpu done in 1400s, code 0: DONE 1397s prefixes 40/40 boards 5.15e+07 grown 1.34e+10 kept k6:3465894 k7:3094513 | final corners 5:7151 6:147 | strict
+12-26 17:54:50 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au28.pre 7 8 1700 runs/au28.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:55:07 cpu done in 54s, code 0:   consecutive corners at KT  : 1:718763 2:3155772 3:747355 4:120695 5:6180 6:232 7:0 8:5 9:0 10:0 11:0
+12-26 17:55:07 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_33 40 33 1e9 1e9
+12-26 17:56:05 gpu done in 75s, code 0: DONE 69s prefixes 60/60 boards 5.53e+07 grown 2.93e+08 kept k7:1824764 | final corners 5:64955 6:631 7:12 9:5 | strict
+12-26 17:56:05 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au29.pre 6 8 1400 runs/au29.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:56:28 cpu done in 81s, code 0:   consecutive corners at KT  : 1:639864 2:4306062 3:2490463 4:83415 5:1462 6:184 7:1 8:0 9:0 10:0 11:0
+12-26 17:56:28 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_34 40 34 1e9 1e9
+12-26 17:57:35 gpu done in 90s, code 0: DONE 88s prefixes 40/40 boards 5.53e+07 grown 7.1e+08 kept k6:207462 k7:259477 | final corners 5:22422 6:1004 7:26 8:4 9:5 | strict
+12-26 17:57:37 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au30.pre 7 8 1700 runs/au30.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:58:08 gpu done in 31s, code 0: DONE 29s prefixes 59/59 boards 7.78e+07 grown 3.77e+08 kept k7:2296337 | final corners 5:10969 6:367 7:38 8:4 | strict
+12-26 17:58:08 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au31.pre 6 8 1400 runs/au31.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:58:13 cpu done in 104s, code 0:   consecutive corners at KT  : 1:476757 2:3241489 3:1502172 4:188462 5:14058 6:28 7:0 8:0 9:0 10:0 11:0
+12-26 17:58:13 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_35 40 35 1e9 1e9
+12-26 17:59:07 gpu done in 59s, code 0: DONE 57s prefixes 22/22 boards 3.21e+07 grown 3.3e+08 kept k6:72697 k7:178288 | final corners 5:4128 6:58 | strict
+12-26 17:59:09 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au32.pre 7 8 1700 runs/au32.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:59:12 gpu done in 3s, code 0: DONE 1s prefixes 4/4 boards 4.17e+06 grown 7.7e+06 kept k7:43763 | final corners 5:21 6:16 7:3 | strict
+12-26 17:59:12 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au33.pre 6 8 1400 runs/au33.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:59:16 gpu done in 4s, code 0: DONE 2s prefixes 3/3 boards 5.35e+06 grown 2.94e+07 kept k6:6117 k7:5736 | final corners 5:8 | strict
+12-26 17:59:18 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au34.pre 6 8 1400 runs/au34.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 17:59:47 cpu done in 94s, code 0:   consecutive corners at KT  : 1:270809 2:6152911 3:666250 4:74880 5:3666 6:46 7:0 8:0 9:0 10:0 11:0
+12-26 17:59:47 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_36 40 36 1e9 1e9
+12-26 18:00:41 cpu done in 54s, code 0:   consecutive corners at KT  : 1:473960 2:2674397 3:1187674 4:128623 5:2634 6:50 7:0 8:0 9:0 10:0 11:0
+12-26 18:00:41 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_37 40 37 1e9 1e9
+12-26 18:01:32 cpu done in 51s, code 0:   consecutive corners at KT  : 1:326405 2:2199105 3:633035 4:66873 5:2894 6:27 7:0 8:0 9:0 10:0 11:0
+12-26 18:01:32 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_38 40 38 1e9 1e9
+12-26 18:02:25 cpu done in 53s, code 0:   consecutive corners at KT  : 1:695908 2:2448190 3:540548 4:70607 5:6277 6:36 7:23 8:0 9:0 10:2 11:0
+12-26 18:02:25 cpu start: D:\LangtonsAnt\engine\hunt11.exe 5 1500 8 1000 200 100 0 9000 16 1500 runs/m5_39 40 39 1e9 1e9
+12-26 18:03:58 cpu done in 93s, code 0:   consecutive corners at KT  : 1:2525756 2:5674744 3:1850636 4:1502004 5:496110 6:219219 7:14424 8:209 9:10 10:2 11:0
+12-26 18:03:58 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_0 1500 0 1e9 1e9
+12-26 18:05:00 cpu done in 62s, code 0:   consecutive corners at KT  : 1:112500 2:612200 3:37684 4:6703 5:178 6:13 7:0 8:0 9:0 10:0 11:0
+12-26 18:05:00 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_1 1500 1 1e9 1e9
+12-26 18:07:07 gpu done in 469s, code 0: DONE 467s prefixes 40/40 boards 5.45e+07 grown 5.24e+09 kept k6:1985065 k7:893195 | final corners 5:301 6:41 7:13 8:1 9:1 | strict
+12-26 18:07:09 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au35.pre 7 8 1700 runs/au35.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:07:14 cpu done in 134s, code 0:   consecutive corners at KT  : 1:275018 2:713882 3:19605 4:612 5:7 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:07:14 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_2 1500 2 1e9 1e9
+12-26 18:07:22 gpu done in 13s, code 0: DONE 11s prefixes 24/24 boards 2.07e+07 grown 1.19e+08 kept k7:684545 | final corners 5:24607 6:476 7:12 9:2 | strict
+12-26 18:07:22 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au36.pre 6 8 1400 runs/au36.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:07:38 gpu done in 15s, code 0: DONE 12s prefixes 16/16 boards 1.17e+07 grown 1.57e+08 kept k6:54841 k7:105817 | final corners 5:27246 6:907 7:12 9:1 | strict
+12-26 18:07:40 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au37.pre 7 8 1700 runs/au37.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:07:45 gpu done in 5s, code 0: DONE 2s prefixes 7/7 boards 4.57e+06 grown 2.97e+07 kept k7:160616 | final corners 5:5377 6:445 7:3 | strict
+12-26 18:07:48 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au38.pre 6 8 1400 runs/au38.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:08:12 cpu done in 58s, code 0:   consecutive corners at KT  : 1:96759 2:241120 3:3526 4:242 5:6 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:08:12 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_3 1500 3 1e9 1e9
+12-26 18:10:42 cpu done in 150s, code 0:   consecutive corners at KT  : 1:389507 2:1680968 3:52018 4:1622 5:246 6:5 7:0 8:0 9:0 10:0 11:0
+12-26 18:10:42 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_4 1500 4 1e9 1e9
+12-26 18:12:37 gpu done in 289s, code 0: DONE 287s prefixes 40/40 boards 5.7e+07 grown 4.62e+09 kept k6:1763627 k7:906058 | final corners 5:395 6:3 | strict
+12-26 18:12:39 cpu done in 117s, code 0:   consecutive corners at KT  : 1:176945 2:1967619 3:20750 4:138 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:12:39 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_5 1500 5 1e9 1e9
+12-26 18:12:40 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au39.pre 7 8 1700 runs/au39.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:12:47 gpu done in 7s, code 0: DONE 3s prefixes 3/3 boards 5.59e+06 grown 4.08e+07 kept k7:255493 | final corners 5:1 | strict
+12-26 18:12:47 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au40.pre 6 8 1400 runs/au40.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:12:50 gpu done in 3s, code 0: DONE 1s prefixes 1/1 boards 2.05e+06 grown 4.67e+06 kept k6:2108 k7:660 | final corners 5:4 6:2 | strict
+12-26 18:12:54 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au41.pre 6 8 1400 runs/au41.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:14:03 cpu done in 84s, code 0:   consecutive corners at KT  : 1:145329 2:478531 3:9761 4:254 5:22 6:1 7:0 8:0 9:0 10:0 11:0
+12-26 18:14:03 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_6 1500 6 1e9 1e9
+12-26 18:14:39 cpu done in 36s, code 0:   consecutive corners at KT  : 1:27935 2:110263 3:1592 4:24 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:14:39 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_7 1500 7 1e9 1e9
+12-26 18:16:52 gpu done in 238s, code 0: DONE 236s prefixes 40/40 boards 5.09e+07 grown 3.74e+09 kept k6:1225696 k7:898838 | final corners 5:515 | strict
+12-26 18:16:52 cpu done in 133s, code 0:   consecutive corners at KT  : 1:171145 2:1223472 3:28708 4:901 5:243 6:1 7:0 8:0 9:0 10:0 11:0
+12-26 18:16:52 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_8 1500 8 1e9 1e9
+12-26 18:16:55 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au42.pre 7 8 1700 runs/au42.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:16:58 gpu done in 3s, code 0: DONE 0s prefixes 1/1 boards 2.47e+06 grown 4.85e+05 kept k7:2919 | final corners | strict
+12-26 18:16:58 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au43.pre 6 8 1400 runs/au43.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:17:01 gpu done in 3s, code 0: DONE 1s prefixes 2/2 boards 4.7e+06 grown 1.28e+06 kept k6:773 k7:515 | final corners 5:331 6:5 | strict
+12-26 18:17:04 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au44.pre 7 8 1700 runs/au44.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:17:07 gpu done in 3s, code 0: DONE 1s prefixes 1/1 boards 6.72e+06 grown 1.69e+06 kept k7:10072 | final corners 5:159 6:2 | strict
+12-26 18:17:11 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au45.pre 6 8 1400 runs/au45.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:19:09 cpu done in 136s, code 0:   consecutive corners at KT  : 1:268895 2:1320933 3:163693 4:1487 5:53 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:19:09 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_9 1500 9 1e9 1e9
+12-26 18:19:43 gpu done in 152s, code 0: DONE 149s prefixes 40/40 boards 6.58e+07 grown 2.44e+09 kept k6:1140665 k7:450196 | final corners 5:802 6:3 | strict
+12-26 18:19:45 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au46.pre 7 8 1700 runs/au46.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:19:50 gpu done in 5s, code 0: DONE 3s prefixes 1/1 boards 5.9e+06 grown 4.11e+07 kept k7:225860 | final corners 5:447 6:27 | strict 3:1
+12-26 18:19:51 cpu done in 42s, code 0:   consecutive corners at KT  : 1:41983 2:199624 3:9796 4:246 5:1 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:19:51 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_10 1500 10 1e9 1e9
+12-26 18:19:54 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au47.pre 6 8 1400 runs/au47.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:20:52 cpu done in 61s, code 0:   consecutive corners at KT  : 1:24406 2:172542 3:7565 4:62 5:9 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:20:52 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_11 1500 11 1e9 1e9
+12-26 18:21:47 cpu done in 55s, code 0:   consecutive corners at KT  : 1:83068 2:236021 3:4798 4:373 5:23 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:21:47 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_12 1500 12 1e9 1e9
+12-26 18:23:13 cpu done in 86s, code 0:   consecutive corners at KT  : 1:76579 2:625353 3:10791 4:141 5:5 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:23:13 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_13 1500 13 1e9 1e9
+12-26 18:23:14 gpu done in 200s, code 0: DONE 197s prefixes 40/40 boards 5.52e+07 grown 3.13e+09 kept k6:943927 k7:586847 | final corners 5:448 6:2 | strict
+12-26 18:23:18 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au48.pre 7 8 1700 runs/au48.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:23:21 gpu done in 3s, code 0: DONE 1s prefixes 1/1 boards 6.9e+05 grown 7.86e+06 kept k7:50595 | final corners 5:17 | strict
+12-26 18:23:25 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au49.pre 6 8 1400 runs/au49.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:24:17 cpu done in 64s, code 0:   consecutive corners at KT  : 1:61229 2:525900 3:11886 4:440 5:0 6:6 7:0 8:0 9:0 10:0 11:0
+12-26 18:24:17 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_14 1500 14 1e9 1e9
+12-26 18:26:17 gpu done in 172s, code 0: DONE 169s prefixes 40/40 boards 6.08e+07 grown 2.5e+09 kept k6:947238 k7:570561 | final corners 5:644 6:8 | strict
+12-26 18:26:19 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au50.pre 7 8 1700 runs/au50.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:26:26 gpu done in 7s, code 0: DONE 5s prefixes 7/7 boards 8.86e+06 grown 7.46e+07 kept k7:456094 | final corners 5:178 6:22 | strict
+12-26 18:26:26 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au51.pre 6 8 1400 runs/au51.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:26:29 gpu done in 3s, code 0: DONE 0s prefixes 2/2 boards 2.87e+06 grown 2.97e+06 kept k6:2132 k7:1376 | final corners 5:14 6:294 7:3 | strict
+12-26 18:26:32 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au52.pre 6 8 1400 runs/au52.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:27:10 cpu done in 173s, code 0:   consecutive corners at KT  : 1:484751 2:1742469 3:43707 4:1458 5:80 6:282 7:2 8:0 9:0 10:0 11:0
+12-26 18:27:10 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_15 1500 15 1e9 1e9
+12-26 18:27:55 cpu done in 45s, code 0:   consecutive corners at KT  : 1:16085 2:318167 3:5090 4:122 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:27:55 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_16 1500 16 1e9 1e9
+12-26 18:28:59 gpu done in 147s, code 0: DONE 145s prefixes 40/40 boards 5.44e+07 grown 2.36e+09 kept k6:868472 k7:654700 | final corners 5:407 | strict
+12-26 18:29:02 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au53.pre 6 8 1400 runs/au53.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:30:06 cpu done in 131s, code 0:   consecutive corners at KT  : 1:104148 2:1344347 3:16267 4:341 5:139 6:2 7:0 8:0 9:0 10:0 11:0
+12-26 18:30:06 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_17 1500 17 1e9 1e9
+12-26 18:30:59 cpu done in 53s, code 0:   consecutive corners at KT  : 1:47361 2:258809 3:7935 4:608 5:2 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:30:59 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_18 1500 18 1e9 1e9
+12-26 18:32:13 gpu done in 191s, code 0: DONE 189s prefixes 40/40 boards 5.09e+07 grown 3.05e+09 kept k6:799947 k7:750940 | final corners 5:598 6:5 7:2 | strict
+12-26 18:32:15 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au54.pre 7 8 1700 runs/au54.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:32:18 gpu done in 3s, code 0: DONE 1s prefixes 3/3 boards 4.48e+06 grown 9.45e+06 kept k7:56843 | final corners 5:140 6:5 7:2 | strict
+12-26 18:32:18 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au55.pre 6 8 1400 runs/au55.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:32:21 gpu done in 2s, code 0: DONE 0s prefixes 1/1 boards 8.32e+05 grown 1.05e+05 kept k6:96 k7:37 | final corners 5:147 6:1 | strict
+12-26 18:32:23 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au56.pre 6 8 1400 runs/au56.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:34:55 cpu done in 236s, code 0:   consecutive corners at KT  : 1:104347 2:3557071 3:24428 4:140 5:4 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:34:55 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_19 1500 19 1e9 1e9
+12-26 18:35:35 gpu done in 191s, code 0: DONE 188s prefixes 40/40 boards 5.39e+07 grown 3.16e+09 kept k6:898380 k7:992829 | final corners 5:1080 6:111 7:182 8:17 9:94 | strict
+12-26 18:35:37 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au57.pre 7 8 1700 runs/au57.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:35:44 gpu done in 7s, code 0: DONE 5s prefixes 9/9 boards 2.02e+07 grown 6.4e+07 kept k7:363359 | final corners 5:392 6:67 7:53 8:15 9:89 | strict
+12-26 18:35:47 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au58.pre 6 8 1400 runs/au58.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:35:51 cpu done in 56s, code 0:   consecutive corners at KT  : 1:30430 2:289527 3:4540 4:12 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:35:51 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_20 1500 20 1e9 1e9
+12-26 18:38:07 gpu done in 140s, code 0: DONE 138s prefixes 40/40 boards 6.38e+07 grown 2.25e+09 kept k6:845136 k7:522679 | final corners 5:1649 6:54 | strict
+12-26 18:38:09 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au59.pre 7 8 1700 runs/au59.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:38:12 gpu done in 3s, code 0: DONE 0s prefixes 1/1 boards 1.21e+06 grown 4.47e+06 kept k7:25316 | final corners 5:32 6:24 | strict
+12-26 18:38:15 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au60.pre 6 8 1400 runs/au60.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:38:34 cpu done in 163s, code 0:   consecutive corners at KT  : 1:111403 2:475422 3:14121 4:1247 5:105 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:38:34 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_21 1500 21 1e9 1e9
+12-26 18:40:15 cpu done in 100s, code 0:   consecutive corners at KT  : 1:59393 2:317848 3:7899 4:577 5:17 6:0 7:0 8:0 9:0 10:0 11:0
+12-26 18:40:15 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_22 1500 22 1e9 1e9
+12-26 18:40:34 gpu done in 139s, code 0: DONE 136s prefixes 40/40 boards 5.59e+07 grown 2.07e+09 kept k6:709239 k7:719852 | final corners 5:2156 | strict
+12-26 18:40:39 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au61.pre 6 8 1400 runs/au61.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:42:23 cpu done in 128s, code 0:   consecutive corners at KT  : 1:210078 2:1384100 3:42644 4:5495 5:131 6:2 7:0 8:0 9:0 10:0 11:0
+12-26 18:42:23 cpu start: D:\LangtonsAnt\engine\hunt11.exe 6 1200 8 1000 200 100 0 9000 16 1500 runs/m6_23 1500 23 1e9 1e9
+12-26 18:43:09 gpu done in 150s, code 0: DONE 147s prefixes 40/40 boards 6.68e+07 grown 2.28e+09 kept k6:745354 k7:716257 | final corners 5:3666 6:16 7:1 | strict 3:1
+12-26 18:43:12 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au62.pre 7 8 1700 runs/au62.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:43:16 gpu done in 4s, code 0: DONE 2s prefixes 6/6 boards 6.05e+06 grown 2e+07 kept k7:120626 | final corners 5:132 6:6 | strict
+12-26 18:43:16 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au63.pre 6 8 1400 runs/au63.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:43:18 gpu done in 2s, code 0: DONE 0s prefixes 1/1 boards 3.7e+05 grown 6.66e+05 kept k6:773 k7:388 | final corners 5:95 6:1 | strict
+12-26 18:43:21 gpu start: D:\LangtonsAnt\gpu\gdp2.exe runs/au64.pre 6 8 1400 runs/au64.out 3000 0 64 3072 2000000 D:/LangtonsAnt 200
+12-26 18:58:34 === supervisor started
+12-26 19:02:49 cpu start: D:\LangtonsAnt\engine\hunt15.exe 6 1000 8 1100 250 0 0 9000 16 3000 runs/s6_0 64 0 0 0
+12-26 19:08:50 cpu done in 361s, code 0:   consecutive corners at KT  : 1:3545553 2:629979 3:17532 4:1262 5:147 6:51 7:0 8:0 9:0 10:0 11:0
+12-26 19:08:50 cpu start: D:\LangtonsAnt\engine\hunt15.exe 6 1000 8 1100 250 0 0 9000 16 3000 runs/s6_1 64 1 0 0

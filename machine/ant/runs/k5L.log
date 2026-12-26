@@ -1,0 +1,9 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+prefixes 46010, starting at 0
+ 60s prefixes 8575/46010 boards 5.461e+09 (2.15e+08/s) nuclei 44647842 one-more 0 grown 7.46e+09 | corners | strict | scored 4.465e+07 kept 4:4728 5:217 6:6 | long 0 | gpu base 10s leaf 45s
+ 120s prefixes 16976/46010 boards 1.09e+10 (2.16e+08/s) nuclei 89826853 one-more 0 grown 1.5e+10 | corners | strict | scored 8.983e+07 kept 4:10116 5:453 6:13 | long 0 | gpu base 20s leaf 91s
+ 180s prefixes 25343/46010 boards 1.635e+10 (2.15e+08/s) nuclei 134142073 one-more 0 grown 2.24e+10 | corners | strict | scored 1.341e+08 kept 4:15221 5:645 6:33 7:3 | long 0 | gpu base 30s leaf 136s
+ 240s prefixes 31535/46010 boards 2.028e+10 (2.01e+08/s) nuclei 166728517 one-more 0 grown 2.79e+10 | corners | strict | scored 1.667e+08 kept 4:19687 5:771 6:40 7:4 | long 0 | gpu base 43s leaf 179s
+ 300s prefixes 39833/46010 boards 2.565e+10 (2.04e+08/s) nuclei 212330665 one-more 0 grown 3.56e+10 | corners | strict | scored 2.123e+08 kept 4:25887 5:987 6:49 7:4 | long 0 | gpu base 53s leaf 225s
+DONE 344s prefixes 46010/46010 boards 2.954e+10 (2.05e+08/s) nuclei 245440429 one-more 0 grown 4.11e+10 | corners | strict | scored 2.454e+08 kept 4:30386 5:1143 6:57 7:4 | long 0 | gpu base 61s leaf 258s

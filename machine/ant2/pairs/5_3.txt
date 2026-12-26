@@ -1,0 +1,1 @@
+48b -> 20 three lines (shifts 1,1; 116 ways to run): 1.24e+07 corners; laps worked: 0:9797426 1:2201855 2:325386 3:46526 4:4087 5:258 6:14  | full 40 laps: 0 (1 in 0)

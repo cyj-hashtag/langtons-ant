@@ -1,0 +1,5 @@
+#include "../engine/tmpl.h"
+#include "gant.h"
+int main(){ GAnt G; if(!G.init("D:/LangtonsAnt",0,64,1536,300000)) return 1; int8_t s[6][2]={{-2,1},{3,4},{4,4},{5,5},{4,7},{5,8}}; auto go=[&](int k,int lo,int hi,const char*nm){ GPar p; p.k=k; memcpy(p.xy,s,2*k); p.lo=lo;p.hi=hi; std::vector<GPar> P(64,p); std::vector<GOut> out; int n=0; G.run(P.data(),1,out,n); printf("%s: children %d flagged %zu\n",nm,n,out.size()); for(auto&o:out) if(o.ccb>=2||(o.x()==2&&o.y()==7)||(o.x()==5&&o.y()==8)) printf("   (%d,%d) t0 %d cn %d ccb %d tA %d tB %d end %d\n",o.x(),o.y(),o.t0,o.cn,o.ccb,o.tA,o.tB,o.tend); };
+  go(5,1490,2500,"nucleus +1"); go(6,1586,1785,"nucleus,(5,8) +1"); go(5,-1,1300,"nucleus from last square"); 
+  TS*n=(TS*)_mm_malloc(sizeof(TS),64); tsInit(*n); for(int i=0;i<6;i++) tsPut(*n,s[i][0],s[i][1]); int t58=-1,t27=-1; while(n->t<1800){ if(n->x==5&&n->y==8&&t58<0&&!(n->c[tsP(*n)]&2)) t58=n->t; if(n->x==2&&n->y==7&&t27<0&&!(n->c[tsP(*n)]&2)) t27=n->t; tsStep(*n);} printf("CPU: (5,8) first met at %d, (2,7) at %d\n",t58,t27); }

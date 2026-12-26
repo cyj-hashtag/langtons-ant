@@ -1,0 +1,8 @@
+  A(20 below) -> leaves left, period 0                                92  (2.35e-05)
+  A(20 below) -> leaves left, period 20 line now at 3              22131  (0.00566)
+  A(20 below) -> leaves left, period 4 line now at -1            1238753  (0.317)
+  A(20 below) -> runs away                                        804677  (0.206)
+  A(20 below) -> stuck in chaos                                  1843821  (0.472)
+  B(4 above)  -> leaves left, period 4 line now at -1            3528083  (0.902)
+  B(4 above)  -> runs away                                        264295  (0.0675)
+  B(4 above)  -> stuck in chaos                                   120548  (0.0308)

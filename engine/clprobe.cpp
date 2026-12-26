@@ -1,0 +1,6 @@
+#include <windows.h>
+#include <cstdio>
+#include <cstdint>
+typedef int (__stdcall *F1)(unsigned,void**,unsigned*); typedef int (__stdcall *F2)(void*,unsigned,size_t,void*,size_t*); typedef int (__stdcall *F3)(void*,uint64_t,unsigned,void**,unsigned*);
+int main(){ HMODULE h=LoadLibraryA("OpenCL.dll"); if(!h){printf("no OpenCL.dll\n");return 0;} F1 gp=(F1)GetProcAddress(h,"clGetPlatformIDs"); F2 pi=(F2)GetProcAddress(h,"clGetPlatformInfo"); F3 gd=(F3)GetProcAddress(h,"clGetDeviceIDs"); F2 di=(F2)GetProcAddress(h,"clGetDeviceInfo");
+  void*p[8]; unsigned n=0; int r=gp(8,p,&n); printf("platforms %u (r=%d)\n",n,r); for(unsigned i=0;i<n;i++){ char b[512]={0}; pi(p[i],0x0902,512,b,0); printf("platform %s\n",b); void*d[8]; unsigned m=0; gd(p[i],0xFFFFFFFF,8,d,&m); for(unsigned j=0;j<m;j++){ char nm[256]={0},v[256]={0}; unsigned cu=0,mhz=0; uint64_t lds=0,gm=0; size_t wg=0; di(d[j],0x102B,256,nm,0); di(d[j],0x102F,256,v,0); di(d[j],0x1002,4,&cu,0); di(d[j],0x100C,4,&mhz,0); di(d[j],0x1023,8,&lds,0); di(d[j],0x101F,8,&gm,0); di(d[j],0x1004,8,&wg,0); printf("  dev %s | %s | CU %u | %u MHz | LDS %llu | mem %llu MB | wg %zu\n",nm,v,cu,mhz,(unsigned long long)lds,(unsigned long long)(gm>>20),wg); } } }

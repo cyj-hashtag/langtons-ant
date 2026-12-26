@@ -1,0 +1,4 @@
+K=6 TM=1200 KT=8 tasks done 22 of 32095 | enumerated 1.909e+08 nuclei 59791 (q3 0 q4 0) boards 2.884e+08 steps 1.558e+11 (540/bd) 63.7s 2.45e+09 st/s SURV 0
+  template walks 204557, boards with >=4 corners: k7:1 k8:169
+  consecutive corners at KT-1: 1:9170 2:22764 3:122 4:5 5:0 6:0 7:0 8:0 9:0 10:0 11:0
+  consecutive corners at KT  : 1:61229 2:525900 3:11886 4:440 5:0 6:6 7:0 8:0 9:0 10:0 11:0

@@ -1,0 +1,18 @@
+GPU 0/1: gfx1103, 6 compute units, local memory 65536
+library words on GPU: 352
+30s prefixes 1233/8483 boards 3.4e+08 nuclei 0 grown 0 | corners 3:49 4:0 5+:0
+60s prefixes 2164/8483 boards 6.88e+08 nuclei 0 grown 0 | corners 3:49 4:0 5+:0
+90s prefixes 3492/8483 boards 9.98e+08 nuclei 0 grown 0 | corners 3:49 4:0 5+:0
+120s prefixes 4442/8483 boards 1.25e+09 nuclei 0 grown 0 | corners 3:49 4:0 5+:0
+150s prefixes 5605/8483 boards 1.61e+09 nuclei 0 grown 0 | corners 3:50 4:0 5+:0
+180s prefixes 6746/8483 boards 1.97e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+210s prefixes 7371/8483 boards 2.17e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+241s prefixes 7442/8483 boards 2.2e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+271s prefixes 7481/8483 boards 2.23e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+301s prefixes 7581/8483 boards 2.25e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+332s prefixes 7625/8483 boards 2.28e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+362s prefixes 7647/8483 boards 2.29e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+392s prefixes 7713/8483 boards 2.32e+09 nuclei 0 grown 0 | corners 3:54 4:0 5+:0
+422s prefixes 7787/8483 boards 2.35e+09 nuclei 0 grown 0 | corners 3:55 4:0 5+:0
+453s prefixes 7857/8483 boards 2.37e+09 nuclei 0 grown 0 | corners 3:55 4:0 5+:0
+DONE 476s prefixes 8483/8483 boards 2.615e+09 nuclei 0 grown 0 children/s 5.5e+06 alive 0 | corners: 1:64625963 2:384407 3:55

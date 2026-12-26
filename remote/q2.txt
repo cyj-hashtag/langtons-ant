@@ -1,0 +1,12 @@
+NOGROW=1 GF0=640 L5=15360 ./gpu/gfull6 6 8 1200 1001 32095 0 3216 runs/k6s0.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6s0.log 2>&1
+SL=3 SCORE=runs/k6s0.score L5=15360 ./gpu/gclose6 runs/k6s0.out.nuclei 8 1100 600 runs/cl6s0.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6s0.log 2>&1
+NOGROW=1 GF0=640 L5=15360 ./gpu/gfull6 6 8 1200 1001 32095 3216 6433 runs/k6s1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6s1.log 2>&1
+SL=3 SCORE=runs/k6s1.score L5=15360 ./gpu/gclose6 runs/k6s1.out.nuclei 8 1100 600 runs/cl6s1.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6s1.log 2>&1
+NOGROW=1 GF0=640 L5=15360 ./gpu/gfull6 6 8 1200 1001 32095 6433 9650 runs/k6s2.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6s2.log 2>&1
+SL=3 SCORE=runs/k6s2.score L5=15360 ./gpu/gclose6 runs/k6s2.out.nuclei 8 1100 600 runs/cl6s2.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6s2.log 2>&1
+NOGROW=1 GF0=640 L5=15360 ./gpu/gfull6 6 8 1200 1001 32095 9650 12866 runs/k6s3.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6s3.log 2>&1
+SL=3 SCORE=runs/k6s3.score L5=15360 ./gpu/gclose6 runs/k6s3.out.nuclei 8 1100 600 runs/cl6s3.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6s3.log 2>&1
+NOGROW=1 GF0=640 L5=15360 ./gpu/gfull6 6 8 1200 1001 32095 12866 16083 runs/k6s4.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6s4.log 2>&1
+SL=3 SCORE=runs/k6s4.score L5=15360 ./gpu/gclose6 runs/k6s4.out.nuclei 8 1100 600 runs/cl6s4.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6s4.log 2>&1
+NOGROW=1 GF0=640 L5=15360 ./gpu/gfull6 6 8 1200 1001 32095 16083 19300 runs/k6s5.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/k6s5.log 2>&1
+SL=3 SCORE=runs/k6s5.score L5=15360 ./gpu/gclose6 runs/k6s5.out.nuclei 8 1100 600 runs/cl6s5.out 0 64 9216 10000000 48 /hy-tmp/ant > runs/cl6s5.log 2>&1

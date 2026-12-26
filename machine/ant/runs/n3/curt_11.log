@@ -1,0 +1,4 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+curtain, line 11 to 18: 2.32e+10 right ends (7.72e+07/s); cycles: 0:907826934 1:4189361202 2:773590421 3:102764596 4:13159415 5:1444158 6:254670 7:15372 8:708 9:57 10:3 | real grid (200 cycles):
+   best on the real grid 0: 
+   different endless right ends: 0
