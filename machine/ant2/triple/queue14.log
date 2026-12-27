@@ -1,0 +1,11 @@
+RD 4, 5+7
+AB 00: 0 solutions [] x time 90.0 steps 1.22e+09 situations 14652565 lost 0 open at start 0 5; solutions 0 TIMEUP | furthest -3 most 4265835
+AB 20: 0 solutions [] x time 90.0 steps 2.5e+09 situations 24430049 lost 0 open at start 0 5; solutions 0 TIMEUP | furthest -4 most 6133302
+AB 11: 0 solutions [] x time 90.0 steps 1.42e+09 situations 13418639 lost 0 open at start 0 5; solutions 0 TIMEUP | furthest -5 most 3539460
+AB 31: 0 solutions [] x time 69.4 steps 1.27e+09 situations 16267615 lost 0 open at start 0 5; solutions 0 complete | furthest 0 most 5379214
+BA 00: 0 solutions [] x time 54.8 steps 9.26e+08 situations 10790582 lost 0 open at start 5 0; solutions 0 complete | furthest -3 most 3613224
+BA 20: 0 solutions [] x time 35.8 steps 8.24e+08 situations 9338898 lost 0 open at start 5 0; solutions 0 complete | furthest 1 most 4404537
+BA 11: 0 solutions [] x time 25.2 steps 4.13e+08 situations 6421879 lost 0 open at start 5 0; solutions 0 complete | furthest 0 most 2338925
+BA 31: 0 solutions [] x time 28.0 steps 3.25e+08 situations 5495850 lost 0 open at start 5 0; solutions 0 complete | furthest 1 most 3455148
+533 s
+RD 5, 5+7

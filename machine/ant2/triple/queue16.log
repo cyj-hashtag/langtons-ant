@@ -1,0 +1,7 @@
+T g 10 leaves N order 0: 0 solutions []  300.0 steps 2.38e+10 situations 181522411 lost 10 open at start 0 0; solutions 0 TIMEUP | furthest -3 most 60819414 | 312 s
+T g 10 leaves N order 1: 0 solutions []  300.0 steps 1.41e+10 situations 118268118 lost 0 open at start 0 0; solutions 0 TIMEUP | furthest -3 most 47380785 | 624 s
+T g 10 leaves W order 0: 0 solutions []  300.0 steps 1.64e+10 situations 132645970 lost 0 open at start 0 0; solutions 0 TIMEUP | furthest -3 most 51284600 | 936 s
+T g 10 leaves W order 1: 0 solutions []  300.0 steps 1.89e+10 situations 153500393 lost 2 open at start 0 0; solutions 0 TIMEUP | furthest -3 most 53993486 | 1247 s
+T g 11 leaves N order 0: 0 solutions []  300.0 steps 1.03e+10 situations 93912395 lost 0 open at start 0 0; solutions 0 TIMEUP | furthest -4 most 48790368 | 1557 s
+T g 11 leaves N order 1: 0 solutions []  300.0 steps 1.07e+10 situations 103426910 lost 1 open at start 0 0; solutions 0 TIMEUP | furthest -3 most 39401330 | 1869 s
+T g 11 leaves W order 0: 0 solutions []  300.0 steps 8.91e+09 situations 81520779 lost 0 open at start 0 0; solutions 0 TIMEUP | furthest 0 most 52833505 | 2179 s

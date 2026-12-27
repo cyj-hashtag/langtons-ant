@@ -1,0 +1,1 @@
+fam2.pkl [0:266] lap 2 west 5,4, lap 3 west 5,4: 0 strips with a pair of laps, 0 solutions, open 0; 57 s

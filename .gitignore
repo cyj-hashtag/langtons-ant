@@ -12,3 +12,5 @@ __pycache__/
 /auto/rseen.txt
 # files of other people, see README.md
 /sources/
+# problem files for the graphics card: written again by exotic/triple/prob.py
+/exotic/triple/*.bin

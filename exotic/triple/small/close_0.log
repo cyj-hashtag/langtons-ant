@@ -1,0 +1,10 @@
+inner corners: [(243, 6), (279, 6), (299, 2), (331, 2), (331, 6), (363, 6)]
+outer corners by displacement mod 4: {(3, 0): [(303, (-5, 24)), (391, (-13, 24)), (423, (-9, 44))], (2, 1): [(333, (-6, 29)), (401, (-14, 25)), (421, (-14, 29))], (1, 2): [(363, (-7, 34)), (431, (-15, 30)), (431, (-15, 30))], (0, 3): [(393, (-8, 39)), (461, (-16, 35)), (461, (-16, 35))]}
+heads 243 299
+(11, 158, 0, [np.float64(12.0), np.float64(11.0), np.float64(0.0), np.float64(12.25), np.float64(8.75), np.float64(-0.0), np.float64(8.0), np.float64(23.25), np.float64(20.75)])
+(11, 158, 1, [np.float64(12.0), np.float64(12.0), np.float64(-0.0), np.float64(12.25), np.float64(9.75), np.float64(0.0), np.float64(8.0), np.float64(23.25), np.float64(21.75)])
+(11, 158, 2, [np.float64(12.0), np.float64(13.0), np.float64(0.0), np.float64(12.25), np.float64(10.75), np.float64(0.0), np.float64(8.0), np.float64(23.25), np.float64(22.75)])
+(7, 226, 0, [np.float64(10.0), np.float64(12.0), np.float64(0.0), np.float64(12.25), np.float64(11.75), np.float64(0.0), np.float64(8.0), np.float64(21.25), np.float64(21.75)])
+(7, 226, 1, [np.float64(10.0), np.float64(13.0), np.float64(0.0), np.float64(12.25), np.float64(12.75), np.float64(0.0), np.float64(8.0), np.float64(21.25), np.float64(22.75)])
+(7, 226, 2, [np.float64(10.0), np.float64(14.0), np.float64(0.0), np.float64(12.25), np.float64(13.75), np.float64(0.0), np.float64(8.0), np.float64(21.25), np.float64(23.75)])
+0 768 tested 0 whole 50 s

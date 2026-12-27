@@ -1,0 +1,4 @@
+k 30 ['only=x'] A 5,7 lap 3 5,4: 40 solutions;  10.4 steps 1.54e+08 situations 1138964 lost 0 cut by lap 3 34165; lap 3: 619443 situations, 688 sets, mean 1732; cut short 0; solutions 40 MAXSOL | left end of the corner trail -9 smallest diagonal reached -87
+      lap A wrong readings 0 squares left 53 third lap found again: 4 of 4
+      lap A wrong readings 0 squares left 49 third lap found again: 4 of 4
+      lap A wrong readings 0 squares left 53 third lap found again: 4 of 4

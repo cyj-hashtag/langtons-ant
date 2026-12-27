@@ -1,0 +1,1 @@
+c4 channel 7,5 EXT 4: 238 ways, 0 wrong, late 4 of 4, 238 rests, squares [(35, 5), (39, 6), (43, 62), (47, 31), (51, 94), (55, 40)], left ends of width 14: 7; 43 s

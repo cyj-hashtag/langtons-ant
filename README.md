@@ -1,6 +1,13 @@
 # Langton 蚂蚁：找不会建高速公路的小起点
 
-这是 `D:\LangtonsAnt` 和租用机器的私有备份，第一次备份于 2026-12-27。笔记和代码是英文的。
+这里是这个项目的笔记、程序和数据，2026-12-28 起公开。笔记和代码是英文的。研究由 cyj-hashtag 指导，程序和文字由 Claude（Anthropic）编写。
+
+**目前的状态（2026-12-28）**
+
+- 8 格的起点还没有找到，搜索没有做完，也没有证明它不存在。
+- 双重螺旋：黑格从 8,318 个减到 2,560 个（`exotic/triple/small/double_small.txt`）。我们的证书程序证明它会一直走下去，还没有别人核对过。思路和两圈交换的位置来自 404RubberDuck，五个外角里有四个来自 Gundersen 的第一个螺旋。
+- 三重螺旋：还没有找到，缺一个零件。
+- 笔记里写明了哪些已证明、哪些只是测试过、哪些是猜测。写错过的地方也留着，并注明了更正。
 
 ## 先看这几个文件
 
@@ -9,6 +16,8 @@
 | `PROGRESS.md` | 总进度、已有结论、怎么继续搜索 |
 | `CURTAIN.md` | "幕帘"：蚂蚁来回扫一条黑线 |
 | `EXOTIC.md` | 8 格起点能不能来自特殊构造 |
+| `exotic/triple/NOTES.md` | 双重和三重螺旋 |
+| `post/double.md` | 2026-12-28 发到[讨论帖](https://github.com/nasqret/langton/issues/1#issuecomment-8124010722)的双重螺旋，带核对程序 |
 | `post/comment.md` | 2026-12-27 发到[讨论帖](https://github.com/nasqret/langton/issues/1#issuecomment-8100774038)的内容，同一文件夹里有核对程序 |
 
 ## 文件夹
@@ -26,7 +35,7 @@
 ## 恢复
 
 1. 克隆这个仓库。
-2. 原始数据（约 5 GB）压缩成三个文件，在 [Release data-2026-12-27](https://github.com/cyj-hashtag/langtons-ant/releases/tag/data-2026-12-27)。下载后用 Windows 自带的 `tar` 解压：
+2. 原始数据（约 5 GB）压缩成四个文件，在 [Release data-2026-12-27](https://github.com/cyj-hashtag/langtons-ant/releases/tag/data-2026-12-27)。下载后用 Windows 自带的 `tar` 解压：
 
    ```powershell
    tar -xf laptop-2026-12-27.tar.zst
@@ -40,7 +49,11 @@
    tar -xf machine-new-2026-12-27b.tar.xz
    ```
 
-   第三个文件只有 12 月 27 日下午之前新增的内容，要最后解压。
+   ```powershell
+   tar -xf machine-new-2026-12-28.tar.xz
+   ```
+
+   后两个文件只有当时新增或改动的内容，要按这个顺序最后解压。
 
 3. 要连租用机器，把 `tools/machine.example.sh` 复制成 `tools/machine.sh`，填上地址和钥匙文件。
 

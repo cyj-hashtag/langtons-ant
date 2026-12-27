@@ -1,0 +1,42 @@
+c4 north channel 5,7 EXT 8: 1257 ways, 0 wrong, 1257 rests, squares [(30, 2), (34, 11), (38, 34), (42, 140), (46, 370), (50, 700)]; 42 s
+     0.0 steps 2.06e+05 situations 1635 lost 0 solutions 0 complete
+     0.0 steps 2.54e+05 situations 2118 lost 0 solutions 0 complete
+     20.0 steps 8.91e+08 situations 8231773 lost 0 solutions 1257 TIMEUP
+n057.pkl west channel 5,4 KA 8: 0 of 1257 passable, open 0, table full 0; 8 s 
+n057.pkl north channel 5,7 KA 8: 0 of 1257 passable, open 0, table full 0; 12 s 
+O north channel 5,7 EXT 8: 1014 ways, 0 wrong, 1014 rests, squares [(46, 2), (50, 8), (54, 31), (58, 110), (62, 333), (66, 530)]; 44 s
+     0.0 steps 2.1e+05 situations 1635 lost 0 solutions 0 complete
+     0.0 steps 2.56e+05 situations 2120 lost 0 solutions 0 complete
+     20.0 steps 6.77e+08 situations 5220544 lost 0 solutions 1014 TIMEUP
+n157.pkl west channel 5,4 KA 8: 0 of 1014 passable, open 0, table full 0; 5 s 
+n157.pkl north channel 5,7 KA 8: 0 of 1014 passable, open 0, table full 0; 14 s 
+c4 north channel 6,7 EXT 8: 459 ways, 0 wrong, 459 rests, squares [(30, 2), (34, 5), (38, 28), (42, 74), (46, 250), (50, 100)]; 54 s
+     0.1 steps 1.93e+06 situations 10088 lost 0 solutions 0 complete
+     0.3 steps 3e+06 situations 12253 lost 0 solutions 0 complete
+     45.0 steps 1.77e+09 situations 16304499 lost 0 solutions 459 TIMEUP
+n067.pkl west channel 5,4 KA 8: 0 of 459 passable, open 0, table full 0; 3 s 
+n067.pkl north channel 5,7 KA 8: 0 of 459 passable, open 0, table full 0; 3 s 
+O north channel 6,7 EXT 8: 362 ways, 0 wrong, 362 rests, squares [(46, 2), (50, 2), (54, 25), (58, 48), (62, 235), (66, 50)]; 53 s
+     0.3 steps 1.94e+06 situations 10076 lost 0 solutions 0 complete
+     0.4 steps 2.97e+06 situations 12286 lost 0 solutions 0 complete
+     45.0 steps 1.67e+09 situations 14822395 lost 0 solutions 362 TIMEUP
+n167.pkl west channel 5,4 KA 8: 0 of 362 passable, open 0, table full 0; 2 s 
+n167.pkl north channel 5,7 KA 8: 0 of 362 passable, open 0, table full 0; 4 s 
+c4 north channel 5,8 EXT 8: 1667 ways, 0 wrong, 1667 rests, squares [(30, 2), (34, 13), (38, 37), (42, 174), (46, 431), (50, 1010)]; 74 s
+     0.0 steps 7.35e+05 situations 4344 lost 0 solutions 0 complete
+     0.1 steps 9.16e+05 situations 5851 lost 0 solutions 0 complete
+     45.0 steps 1.41e+09 situations 9877292 lost 0 solutions 1667 TIMEUP
+n058.pkl west channel 5,4 KA 8: 0 of 1667 passable, open 0, table full 0; 13 s 
+n058.pkl north channel 5,7 KA 8: 0 of 1667 passable, open 0, table full 0; 16 s 
+O north channel 5,8 EXT 8: 2053 ways, 0 wrong, 2053 rests, squares [(46, 2), (50, 13), (54, 37), (58, 188), (62, 483), (66, 1330)]; 89 s
+     0.1 steps 7.33e+05 situations 4387 lost 0 solutions 0 complete
+     0.1 steps 9.24e+05 situations 5912 lost 0 solutions 0 complete
+     45.0 steps 1.71e+09 situations 11859794 lost 0 solutions 2053 TIMEUP
+n158.pkl west channel 5,4 KA 8: 0 of 2053 passable, open 0, table full 0; 14 s 
+n158.pkl north channel 5,7 KA 8: 0 of 2053 passable, open 0, table full 0; 19 s 
+c4 north channel 7,7 EXT 8: 96 ways, 0 wrong, 96 rests, squares [(34, 4), (38, 6), (42, 44), (46, 22), (50, 20)]; 63 s
+     1.1 steps 5.47e+06 situations 76626 lost 0 solutions 0 complete
+     1.3 steps 7.55e+06 situations 111854 lost 0 solutions 0 complete
+     60.0 steps 2.79e+09 situations 32456179 lost 25 solutions 96 TIMEUP
+n077.pkl west channel 5,4 KA 8: 0 of 96 passable, open 0, table full 0; 1 s 
+n077.pkl north channel 5,7 KA 8: 0 of 96 passable, open 0, table full 0; 1 s 

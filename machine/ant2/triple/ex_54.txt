@@ -1,0 +1,1 @@
+c4 channel 5,4 EXT 4: 384 ways, 0 wrong, late 0 of 4, 384 rests, squares [(35, 6), (39, 16), (43, 82), (47, 116), (51, 124), (55, 40)], left ends of width 14: 7; 8 s

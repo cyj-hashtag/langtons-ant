@@ -1,0 +1,1 @@
+w2.pkl [0:2160] channel 5,4 KA 8: 0 of 2160 crossable, 0 alignments open; 34 s 

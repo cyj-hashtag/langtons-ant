@@ -1,0 +1,2 @@
+lap B free after 310 turns of its climb, channel 10,15, K 250 [] : 0 ways;  40.1 steps 1.24e+09 situations 8655006 lost 1495 cut by lap 3 0; lap 3: 0 situations, 0 sets, mean 0; cut short 0; solutions 0 TIMEUP
+    alive: 34:0 31:0 28:0 25:0 22:0 19:0 16:0 13:0 10:0 7:0 4:0 1:0 -2:0 -5:4452 -8:1931631 -11:91775 -14:41014 -17:36527 -20:105919 -23:8213

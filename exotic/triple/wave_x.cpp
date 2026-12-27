@@ -1,0 +1,51 @@
+// wave problem.txt [K=0] [verbose] : settled motion of n passes going west (each cycle of n passes moves everything by S=(sx,sy)), computed directly.
+// A pass that visits a square u for the first time reads  M(u) + (visits of all passes to u+S, u+2S, ...) + (visits of earlier passes to u)  mod 2, counted so far.
+// Up to K of these readings may be inverted ("loans": the missing visits must come later). At the end every reading must agree with the final counts.
+// problem file:  several blocks "P name n sx sy q m  x y (m squares of the trail, repeating with (q,q))  then n lines: x y heading prefix-word"
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <cstdint>
+#include <string>
+#include <vector>
+#include <iostream>
+#include <fstream>
+#include <sstream>
+#include <algorithm>
+#include <map>
+#include <set>
+using namespace std; typedef uint8_t u8; static const char*VW="RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR"; static const int DX[4]={0,1,0,-1},DY[4]={1,0,-1,0};
+static const int X0=-260,X1=140,Y0=-130,Y1=110,W=X1-X0,H=Y1-Y0; enum{ VIS=1,COL=2,ODD=4,VIO=8,NOC=16 };
+struct Ant{ int x,y,h,mx,sx,sy,per; long n,td; bool dist,done; int vx,vy; string tail; };
+struct Sol{ vector<Ant> a; vector<pair<int,int>> left; int flips; vector<string> w; vector<array<int,3>> loans; };
+struct Wave{ string name; int n,sx,sy,q; set<pair<int,int>> T; vector<array<int,3>> st; vector<string> pre; bool dep=false; vector<u8> med; vector<vector<u8>> c; vector<pair<u8*,u8>> log; vector<int> vc; vector<Ant> a; vector<string> w; int XS=100000,OC=99,opn=0,PART=0,PARTS=1; long br=0; int R=30,TL=9000,LM=500,ylo=1000,yhi=-1000; long steps=0,ends[8]={0}; map<string,long> kinds; vector<Sol> sol; size_t maxsol=2000; bool statopen=false; map<pair<int,int>,long> openh; vector<array<int,3>> loans; long budget=40000000000L;
+    inline int id(int x,int y)const{ return (y-Y0)*W+(x-X0); } inline bool in(int x,int y)const{ return x>=X0&&x<X1&&y>=Y0&&y<Y1; }
+    void set8(u8&r,u8 v){ log.push_back({&r,r}); r=v; }
+    void undo(size_t m){ while(log.size()>m){ auto&p=log.back(); u8 now=*p.first; if(p.first>=(u8*)0){ if((now^p.second)&VIO){ // column count of open readings
+                int k=-1; for(int i=0;i<n;i++) if(p.first>=c[i].data()&&p.first<c[i].data()+c[i].size()){ k=i; break; } int x=(int)((p.first-c[k].data())%W); vc[x]+=(p.second&VIO)?1:-1; opn+=(p.second&VIO)?1:-1; } } *p.first=p.second; log.pop_back(); } }
+    void init(){ opn=0; ylo=1000; yhi=-1000; med.assign(W*H,0); for(int y=Y0;y<Y1;y++) for(int x=X0;x<X1;x++) if(q){ int r=((y%q)+q)%q; if(T.count({x-(y-r),r})) med[id(x,y)]=1; } c.assign(n,vector<u8>(W*H,0)); vc.assign(W,0); a.clear(); w.assign(n,""); for(int k=0;k<n;k++){ Ant b; b.x=st[k][0]; b.y=st[k][1]; b.h=st[k][2]; b.per=0; b.n=0; b.td=0; b.dist=b.done=false; int pi=0; for(char t:pre[k]){ int z=id(b.x,b.y); u8&r=c[k][z]; bool L=t=='L'; if(b.y<ylo) ylo=b.y; if(b.y>yhi) yhi=b.y; bool chk=pi++>=96; if(!(r&VIS)){ bool need=chk&&(first(k,b.x,b.y)!=(L?1:0)); r=VIS|(chk?0:NOC)|(L?COL:0)|(need?VIO:0)|(r&ODD); if(need){ vc[b.x-X0]++; opn++; } } else if(((r&COL)?1:0)!=(L?1:0)) { printf("prefix does not fit at turn %d\n",pi); exit(4); }
+                r^=COL|ODD; for(int i=k+1;i<n;i++){ u8&q2=c[i][z]; if((q2&VIS)&&!(q2&NOC)){ q2^=VIO; vc[b.x-X0]+=(q2&VIO)?1:-1; opn+=(q2&VIO)?1:-1; } } for(int j=1;;j++){ int X=b.x-j*sx,Y=b.y-j*sy; if(Y<ylo||X<X0) break; int y=id(X,Y); for(int i=0;i<n;i++){ u8&q2=c[i][y]; if((q2&VIS)&&!(q2&NOC)){ q2^=VIO; vc[X-X0]+=(q2&VIO)?1:-1; opn+=(q2&VIO)?1:-1; } } }
+                w[k]+=t; b.h=(b.h+(L?3:1))&3; b.x+=DX[b.h]; b.y+=DY[b.h]; } b.mx=b.sx=b.x; b.sy=b.y; b.dist=dep; a.push_back(b); } }
+    // one step of pass k; flip: invert a first reading. returns false if out of the window
+    int first(int k,int x,int y){ int v=med[id(x,y)]; for(int i=0;i<k;i++) v^=(c[i][id(x,y)]&ODD)?1:0; for(int j=1;;j++){ int X=x+j*sx,Y=y+j*sy; if(Y>yhi||X>=X1) break; int z=id(X,Y); for(int i=0;i<n;i++) v^=(c[i][z]&ODD)?1:0; } return v; }
+    void step(int k,bool flip){ Ant&b=a[k]; if(b.y<ylo) ylo=b.y; if(b.y>yhi) yhi=b.y; int z=id(b.x,b.y); u8&r=c[k][z]; u8 o=r,v=o; if(!(o&VIS)){ int col=first(k,b.x,b.y)^(flip?1:0); v=VIS|(col?COL:0)|(flip?VIO:0); if(flip){ vc[b.x-X0]++; opn++; } } int cc=v&COL?1:0; v^=COL|ODD; set8(r,v); w[k]+=cc?'L':'R'; steps++;
+        for(int i=k+1;i<n;i++){ u8&t=c[i][z]; if((t&VIS)&&!(t&NOC)){ set8(t,t^VIO); vc[b.x-X0]+=(t&VIO)?1:-1; opn+=(t&VIO)?1:-1; } } for(int j=1;;j++){ int X=b.x-j*sx,Y=b.y-j*sy; if(Y<ylo||X<X0) break; int y=id(X,Y); for(int i=0;i<n;i++){ u8&t=c[i][y]; if((t&VIS)&&!(t&NOC)){ set8(t,t^VIO); vc[X-X0]+=(t&VIO)?1:-1; opn+=(t&VIO)?1:-1; } } }
+        b.h=(b.h+(cc?3:1))&3; b.x+=DX[b.h]; b.y+=DY[b.h]; b.n++; size_t m=w[k].size(); if(m>32&&w[k][m-1]==w[k][m-33]) b.per++; else { if(b.per>0&&!b.dist){ b.dist=true; b.td=b.n; } b.per=0; } if(b.x<b.mx) b.mx=b.x; }
+    void finish(int fl){ Sol s; s.a=a; s.flips=fl; s.w=w; s.loans=loans; set<pair<int,int>> L; // what is left behind: parity of all visits plus the medium, by classes modulo S
+        int xl=-1000; for(auto&b:a) xl=max(xl,b.mx); map<pair<int,int>,int> par; for(int y=Y0;y<Y1;y++) for(int x=X0;x<X1;x++){ int v=0; for(int i=0;i<n;i++) v^=(c[i][id(x,y)]&ODD)?1:0; int r=((y%sy)+sy)%sy,m=(y-r)/sy; pair<int,int> cl={x-m*sx,r}; if(v) par[cl]^=1; } for(int d=-240;d<140;d++) for(int r=0;r<sy;r++){ pair<int,int> cl={d,r}; int v=par.count(cl)?par[cl]:0; int rr=q?((r%q)+q)%q:0; if(q&&T.count({d-(r-rr),rr})) v^=1; if(v) L.insert(cl); } for(auto&p:L) if(p.first>xl+30&&p.first<95) s.left.push_back(p); sol.push_back(s); }
+    int mode=0; // order of the passes: 0 time, 1 current column, 2 westernmost column
+    int pick(){ int k=-1; double best=0; bool allV=true; for(auto&e:a) if(e.per<64||e.dist==false&&0) allV=false; for(int i=0;i<n;i++) if(!a[i].done){ double p; Ant&e=a[i]; if(mode==0) p=-(double)e.n; else if(mode==1) p=(e.x-e.sx)*1000.0-e.n*0.01; else p=(e.mx-e.sx)*1000.0-e.n*0.01; if(k<0||p>best){ k=i; best=p; } } return k; }
+    void go(int kl,int used){ for(;;){ if(steps>budget||sol.size()>=maxsol) return; int k=pick(); if(k<0) return; Ant&b=a[k];
+            if(b.x<X0+30||b.y<Y0+12||b.y>Y1-12||b.x>b.sx+30||b.n>TL||(b.dist&&b.n-b.td>LM&&b.per<32)){ ends[b.x<X0+30?1:b.x>b.sx+30?2:b.n>TL?3:4]++; return; }
+            if(opn>OC){ ends[5]++; return; } int prog=-1000; for(auto&e:a) prog=max(prog,e.mx); for(int x=prog+R;x<prog+R+6&&x<X1;x++) if(x>X0&&vc[x-X0]>0){ ends[5]++; return; }
+            bool any=false,allV=true; for(auto&e:a){ any|=e.dist; if(e.per<128||e.mx>XS) allV=false; } if(any&&allV){ // every pass has settled into a period of 32 turns
+                string kd; bool V=true; for(int i=0;i<n;i++){ int hx=0,hy=0,h=a[i].h; size_t m=w[i].size(); int x=0,y=0; for(int t=0;t<32;t++){ char ch=w[i][m-32+t]; h=(h+(ch=='L'?3:1))&3; x+=DX[h]; y+=DY[h]; } hx=x; hy=y; if(hx!=-4||hy!=0) V=false; kd+=to_string(hx)+","+to_string(hy)+" "; } kinds[kd]++; if(!V){ ends[6]++; return; }
+                int open=0; for(int x=max(prog-6,X0);x<X1;x++) open+=vc[x-X0]; if(statopen&&a[0].per==128){ openh[{used,open}]++; if(open<=12){ // where are the open readings, and on which wall does the ant leave?  position of the ant at the last beginning of V
+                    static const string V(VW); size_t m=w[0].size(); int t=0; for(;t<32;t++) if(w[0].compare(m-32-t,32,V)==0) break; int x=a[0].x,y=a[0].y,h=a[0].h; for(int j=0;j<32+t;j++){ x-=DX[h]; y-=DY[h]; h=(h+(w[0][m-1-j]=='L'?1:3))&3; } printf("OPEN %d wall %d %d %d :",used,x,y,h); for(int Y=ylo;Y<=yhi;Y++) for(int X=X0;X<X1;X++) if(c[0][id(X,Y)]&VIO) printf(" %d,%d",X,Y); printf("\n"); } } if(!open){ ends[0]++; finish(used); return; } bool far=true; for(auto&e:a) if(e.per<900) far=false; if(far){ ends[7]++; return; } }
+            bool fr=!(c[k][id(b.x,b.y)]&VIS); if(fr&&kl>0&&any&&opn<OC&&(used!=1||PARTS==1||(br++)%PARTS==PART)){ size_t m=log.size(); vector<Ant> sa=a; vector<size_t> sw; for(auto&s:w) sw.push_back(s.size()); loans.push_back({k,b.x,b.y}); step(k,true); go(kl-1,used+1); loans.pop_back(); undo(m); a=sa; for(int i=0;i<n;i++) w[i].resize(sw[i]); }
+            step(k,false); if(kl==0&&log.size()>50000000) log.clear(); } }
+};
+int main(int ac,char**av){ ifstream f(av[1]); int K=ac>2?atoi(av[2]):0,verb=ac>3?atoi(av[3]):1,mode=ac>4?atoi(av[4]):0,LM=ac>5?atoi(av[5]):500,OC=ac>6?atoi(av[6]):99,PART=ac>7?atoi(av[7]):0,PARTS=ac>8?atoi(av[8]):1; int XS=getenv("XS")?atoi(getenv("XS")):100000; string tag; long tot[8]={0}; int nb=0,good=0; while(f>>tag){ Wave v; v.dep=tag=="C"; v.statopen=verb==3; int m; f>>v.name>>v.n>>v.sx>>v.sy>>v.q>>m; for(int i=0;i<m;i++){ int x,y; f>>x>>y; v.T.insert({x,y}); } for(int k=0;k<v.n;k++){ int x,y,h; string p; f>>x>>y>>h>>p; v.st.push_back({x,y,h}); v.pre.push_back(p); } nb++; v.mode=mode; v.LM=LM; v.OC=OC; v.XS=XS; v.PART=PART; v.PARTS=PARTS; for(int kk=PARTS>1?K:0;kk<=K;kk++){ v.br=0; v.init(); v.log.clear(); v.steps=0; v.go(kk,0); if(v.sol.size()) break; } for(int i=0;i<8;i++) tot[i]+=v.ends[i];
+        if(verb>1||v.sol.size()){ printf("%s: solutions %zu; ends: fits %ld, west edge %ld, back east %ld, too long %ld, up/down %ld, open reading left behind %ld, other motion %ld, V but unfitting %ld;",v.name.c_str(),v.sol.size(),v.ends[0],v.ends[1],v.ends[2],v.ends[3],v.ends[4],v.ends[5],v.ends[6],v.ends[7]); for(auto&p:v.kinds) printf(" [%s] %ld",p.first.c_str(),p.second); printf("\n"); }
+        if(v.sol.size()) good++; if(v.statopen){ printf("   open readings when the wall is reached (loans used, open: how often):"); for(auto&p:v.openh) printf(" %d,%d:%ld",p.first.first,p.first.second,p.second); printf("\n"); } for(auto&s:v.sol){ printf("  SOL loans %d; way out:",s.flips); for(int i=0;i<v.n;i++) printf(" (%d,%d) in %ld",s.a[i].x-s.a[i].sx,s.a[i].y-s.a[i].sy,s.a[i].n); printf("; left behind %zu:",s.left.size()); for(auto&p:s.left) printf(" %d,%d",p.first,p.second); printf("\n"); if(verb>2) for(int i=0;i<v.n;i++) printf("    W%d %d %d %d %s\n",i,v.st[i][0],v.st[i][1],v.st[i][2],s.w[i].c_str()); } fflush(stdout); }
+    printf("%d problems, %d with solutions; ends: fits %ld, west edge %ld, back east %ld, too long %ld, up/down %ld, open reading %ld, other motion %ld, V unfitting %ld\n",nb,good,tot[0],tot[1],tot[2],tot[3],tot[4],tot[5],tot[6],tot[7]); }

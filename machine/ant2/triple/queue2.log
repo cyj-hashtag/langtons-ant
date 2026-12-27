@@ -1,0 +1,6 @@
+west, T2c.pkl channel 5,4: 0 of 20 trails crossed, 0 ways, late alignments 0 of 80, 0 s []
+T2c.pkl: 20 different trails, 0 of them passable, 0 further laps with 0 different trails; alignments out of time 0; 0 s; squares left behind: []
+west, T2c.pkl [0:20] channel 6,5: 0 ways; late {} of 22; 23 s []
+north, T2c.pkl [0:20] channel 5,8: 0 ways; late {} of 44; 9 s []
+west, T2c.pkl [0:20] channel 7,5: 0 ways; late {} of 44; 144 s []
+QUEUE DONE

@@ -1,0 +1,11 @@
+   verified: lap 2 without wrong reading 108 third lap found again 108 of 108 | [('c4|t.10', 50), ('c4|t.10', 50), ('c4|t.10', 42), ('c4|t.10', 50), ('c4|t.10', 46), ('c4|t.10', 46), ('c4|t.10', 46), ('c4|t.10', 38)]
+   verified: lap 2 without wrong reading 320 third lap found again 320 of 320 | [('c4|t.01', 43), ('c4|t.01', 47), ('c4|t.01', 43), ('c4|t.01', 43), ('c4|t.01', 47), ('c4|t.01', 35), ('c4|t.01', 47), ('c4|t.01', 39)]
+k 30 ['only=x'] A 5,7 lap 3 5,4: 40 solutions;  8.9 steps 1.46e+08 situations 1061508 lost 0 cut by lap 3 34165; lap 3: 577651 situations, 655 sets, mean 1721; cut short 0; solutions 40 MAXSOL | left end of the corner trail -9 smallest diagonal reached -85
+      lap A wrong readings 0 squares left 49 third lap found again: 4 of 4
+      lap A wrong readings 0 squares left 53 third lap found again: 4 of 4
+Traceback (most recent call last):
+  File "/hy-tmp/ant2/triple/jx.py", line 26, in <module>
+    for st, w in sol[:40]: b, c, PA = restx(st, w, B); r = third(c, RD3, OC3, 10, 10, before=24); ok = [q for q in r if len(q) > 2 and q[1] == 0]; G.append(dict(k=k, start=st, w=w, B=B, wrong=b, trail=c, third=r)); print('      lap A wrong readings', b, 'squares left', len(c), 'third lap found again:', len(ok), 'of', len(r)) if len(G) <= 3 else None
+                                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+QUEUE DONE

@@ -1,11 +1,11 @@
-2026-12-27 13:29:29
+2026-12-28 00:40:58
 HERE
 #1
 #2
 1
 #3
-27-12:28:19 TM 800 part 178/400: clean 626205, second corner 5278, deeper 1, near misses 1, best (5, 5); seconds [10, 3, 5, 1]; 8-square starts 1.11e+11, tidy corners {'1': 10, '2': 37, '3': 75, '4': 5, '5': 4056, '6': 521, '7': 33}
-27-12:28:37 TM 800 part 179/400: clean 614043, second corner 5270, deeper 1, near misses 43, best (5, 5); seconds [10, 3, 5, 1]; 8-square starts 1.12e+11, tidy corners {'1': 10, '2': 37, '3': 75, '4': 5, '5': 4099, '6': 521, '7': 33}
-27-12:28:56 TM 800 part 180/400: clean 630142, second corner 5280, deeper 1, near misses 3, best (5, 7); seconds [10, 3, 5, 1]; 8-square starts 1.12e+11, tidy corners {'1': 10, '2': 37, '3': 75, '4': 5, '5': 4102, '6': 521, '7': 33}
-27-12:29:13 TM 800 part 181/400: clean 620655, second corner 4544, deeper 1, near misses 2, best (5, 5); seconds [10, 3, 4, 1]; 8-square starts 1.13e+11, tidy corners {'1': 10, '2': 37, '3': 75, '4': 5, '5': 4104, '6': 521, '7': 33}
+27-23:39:57 TM 1400 part 1197/2600: clean 551663, second corner 3622, deeper 0, near misses 0, best -; seconds [10, 3, 3, 0]; 8-square starts 3.88e+11, tidy corners {'1': 20, '2': 247, '3': 108, '4': 3, '5': 7137, '6': 681, '7': 14}
+27-23:40:13 TM 1400 part 1198/2600: clean 567554, second corner 3249, deeper 0, near misses 0, best -; seconds [10, 3, 3, 0]; 8-square starts 3.88e+11, tidy corners {'1': 20, '2': 247, '3': 108, '4': 3, '5': 7137, '6': 681, '7': 14}
+27-23:40:29 TM 1400 part 1199/2600: clean 547536, second corner 2921, deeper 0, near misses 1, best (2, 11); seconds [11, 3, 3, 0]; 8-square starts 3.88e+11, tidy corners {'1': 20, '2': 248, '3': 108, '4': 3, '5': 7137, '6': 681, '7': 14}
+27-23:40:46 TM 1400 part 1200/2600: clean 545350, second corner 3333, deeper 1, near misses 590, best (5, 8); seconds [10, 3, 3, 1]; 8-square starts 3.89e+11, tidy corners {'1': 20, '2': 248, '3': 108, '4': 3, '5': 7727, '6': 681, '7': 14}
 5131s 67180/69530 beginnings, 3350297039 starts, open 0

@@ -1,0 +1,1 @@
+xvar.pkl [0:186] channel 5,4 KA 14: 0 of 186 crossable, 0 alignments open; 29 s 

@@ -1,0 +1,5 @@
+k 30 ['only=x'] A 5,7 lap 3 5,7: 0 solutions;  7.3 steps 4.18e+07 situations 254560 lost 0 cut by lap 3 354; lap 3: 1934775 situations, 68 sets, mean 47032; cut short 0; solutions 0 complete | left end of the corner trail -9 smallest diagonal reached -4
+k 30 ['only=x'] A 5,7 lap 3 6,7: 0 solutions;  43.2 steps 4.19e+07 situations 255045 lost 0 cut by lap 3 700; lap 3: 14468147 situations, 77 sets, mean 297431; cut short 0; solutions 0 complete | left end of the corner trail -9 smallest diagonal reached -5
+k 30 ['only=x'] A 5,7 lap 3 7,7: 0 solutions;  95.6 steps 4.31e+07 situations 256066 lost 0 cut by lap 3 13648; lap 3: 46298636 situations, 81 sets, mean 975465; cut short 88; solutions 0 complete | left end of the corner trail -9 smallest diagonal reached -6
+k 30 ['only=x'] A 5,7 lap 3 5,9: 0 solutions;  60.6 steps 4.18e+07 situations 254862 lost 0 cut by lap 3 354; lap 3: 18824829 situations, 79 sets, mean 364551; cut short 54; solutions 0 complete | left end of the corner trail -9 smallest diagonal reached -4
+QUEUE DONE

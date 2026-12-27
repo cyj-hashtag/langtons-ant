@@ -1,5 +1,5 @@
 #!/bin/bash
-# backup.sh "message" : commit everything that belongs in the repository and push it to the private GitHub repository.
+# backup.sh "message" : commit everything that belongs in the repository and push it to the GitHub repository (public since 2026-12-28).
 # Stops if a file matches one of the patterns in tools/private.txt (one regular expression per line; that file stays on this computer).
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 1
 [ -s tools/private.txt ] || { echo "tools/private.txt is missing: list what must never be pushed, one pattern per line"; exit 1; }

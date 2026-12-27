@@ -1,0 +1,1 @@
+k12.pkl [0:4] channel 8,5 KA 12: 0 of 4 crossable, 0 alignments open; 25 s 

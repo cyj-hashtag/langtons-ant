@@ -1,0 +1,6 @@
+50 of 255 runs, open 0, found 0, how far beyond the left end: [(-4, 28), (0, 11), (4, 11)], 76 s
+100 of 255 runs, open 1, found 0, how far beyond the left end: [(-4, 57), (0, 21), (4, 22)], 169 s
+150 of 255 runs, open 1, found 0, how far beyond the left end: [(-4, 88), (0, 31), (4, 31)], 245 s
+200 of 255 runs, open 1, found 0, how far beyond the left end: [(-4, 118), (0, 41), (4, 41)], 318 s
+250 of 255 runs, open 1, found 0, how far beyond the left end: [(-4, 148), (0, 51), (4, 51)], 390 s
+DONE climb: 255 runs, open 1, found 0, reach [(-4, 153), (0, 51), (4, 51)], 405 s
