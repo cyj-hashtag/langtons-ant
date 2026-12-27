@@ -1,0 +1,87 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+32 -> 32 (rows per lap 2,2; 14 ways to run): 2.71e+10 corners (5.64e+07/s); laps: 0:3397289071 1:120540702 2:3514725893 3:1482374673 4:744000346 5:383076395 6:165859744 7:65132357 8:24662333 9:9450010 10:3594063 11:1468615 12:545040 13:231304 14:92510 15:70197 16:18514 17:34210 18:26137 19:24576 20:943 21:552 22:798 23:198 24:1238 25:84 26:156 27:52 28:26 29:18 30:43 31:27 32:8 33:7 34:2 35:1 37:2 38:1 40:2 60:16656 | 60 laps: 1 in 1.63e+06 | real grid: 0 laps x114488 1 laps x9763
+   seen 114488 times, breaks
+   seen 2030 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 0 64
+   seen 1866 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -32 96
+   seen 1078 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -96 160
+   seen 1021 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -64 128
+   seen 503 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 96 0 64
+   seen 485 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 64 0 96
+   seen 301 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -64 96 0 96
+   seen 301 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -64 128
+   seen 269 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 160 -64 128
+   seen 267 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 128 -64 160
+   seen 225 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -64 128
+   seen 200 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -32 96
+   seen 192 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -32 96
+   seen 157 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 0 32 0 96
+   seen 129 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -64 96 -64 160
+   seen 116 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -128 160 -64 160
+   seen 113 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 128 -32 96
+   seen 55 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -32 64 -32 128
+   seen 54 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 64 -32 128
+   seen 50 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 96 -32 128
+   seen 46 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 128 -32 96
+   seen 46 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -32 64 32 64
+   seen 28 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 128 -32 128
+   seen 26 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -32 64 -32 128
+   seen 26 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -96 128 -96 192
+   seen 20 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -96 128 -32 128
+   seen 13 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 96 -32 128
+   seen 9 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -24 88
+   seen 7 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 96 0 96
+   seen 7 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -96 160
+   seen 7 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -72 136
+   seen 7 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -56 120
+   seen 6 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 96 -64 160
+   seen 6 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -56 88 -24 120
+   seen 6 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -136 200
+   seen 5 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths 0 64
+   seen 5 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 24 40
+   seen 5 times, a few marks stay: period 1 laps, marks 2 -> 2, growth of the lap lengths 32
+   seen 4 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -64 96 0 96
+   seen 4 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -136 168 -104 200
+   seen 4 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths -128 192
+   seen 4 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 8 56
+   seen 4 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -104 168
+   seen 3 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -32 64 32 64
+   seen 3 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -128 160 -96 192
+   seen 3 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -72 136 -40 104
+   seen 3 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -56 120 -24 88
+   seen 3 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -40 104
+   seen 2 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -24 88 8 56
+   seen 2 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths 8 56
+   seen 2 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -72 136
+   seen 2 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -104 168
+   seen 2 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -96 128 -32 128
+   seen 2 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 8 56 40 24
+   seen 1 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -24 56 8 88
+   seen 1 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -104 136 -72 168
+   seen 1 times, clean: period 4 laps, marks 0 -> 0, growth of the lap lengths -104 136 -104 200
+   seen 1 times, clean: period 2 laps, marks 0 -> 0, growth of the lap lengths -24 88
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths 0 32 64 32
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -96 128 -96 192
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -64 96 -64 160
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -160 192 -96 192
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -136 168 -136 232
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -128 192 -96 160
+   seen 1 times, a few marks stay: period 4 laps, marks 2 -> 2, growth of the lap lengths -104 136 -72 168
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 8 24 40 56
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths 16 16 48 48
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -72 104 -40 136
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -60 92 -60 156
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -56 88 8 88
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -56 88 -56 152
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -40 72 -40 136
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -24 56 -24 120
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -168 200 -104 200
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -136 168 -72 168
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -112 176 -80 144
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -104 136 -40 136
+   seen 1 times, a few marks stay: period 4 laps, marks 1 -> 1, growth of the lap lengths -104 136 -104 200
+   seen 1 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths 28 36
+   seen 1 times, a few marks stay: period 2 laps, marks 2 -> 2, growth of the lap lengths 24 40
+   seen 1 times, a few marks stay: period 2 laps, marks 2 -> 1, growth of the lap lengths -144 208
+   seen 1 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths 4 60
+   seen 1 times, a few marks stay: period 2 laps, marks 1 -> 1, growth of the lap lengths -60 124
+   kinds: 84

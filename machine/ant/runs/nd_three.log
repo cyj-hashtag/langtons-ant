@@ -1,0 +1,17 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+library words on GPU: 352
+prefixes 1, starting at 0
+ 20s prefixes 0/1 boards 1.146e+09 (5.7e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 6s leaf 14s
+ 40s prefixes 0/1 boards 2.304e+09 (5.73e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 12s leaf 28s
+ 60s prefixes 0/1 boards 3.333e+09 (5.51e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 18s leaf 42s
+ 80s prefixes 0/1 boards 4.438e+09 (5.51e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 24s leaf 57s
+ 101s prefixes 0/1 boards 5.53e+09 (5.5e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 29s leaf 71s
+ 121s prefixes 0/1 boards 6.564e+09 (5.44e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 35s leaf 86s
+ 141s prefixes 0/1 boards 7.537e+09 (5.36e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 40s leaf 100s
+ 161s prefixes 0/1 boards 8.612e+09 (5.35e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 46s leaf 114s
+ 181s prefixes 0/1 boards 9.421e+09 (5.2e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 53s leaf 127s
+ 201s prefixes 0/1 boards 1.032e+10 (5.13e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 60s leaf 141s
+ 221s prefixes 0/1 boards 1.124e+10 (5.08e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 67s leaf 154s
+ 241s prefixes 0/1 boards 1.198e+10 (4.97e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 74s leaf 167s
+ 262s prefixes 0/1 boards 1.288e+10 (4.92e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 80s leaf 181s
+DONE 273s prefixes 1/1 boards 1.314e+10 (4.81e+07/s) nuclei 0 one-more 0 grown 0 | corners 5:1 | strict | tidy 3:1 | long 0 | gpu base 83s leaf 189s

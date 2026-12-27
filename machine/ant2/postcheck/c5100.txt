@@ -1,0 +1,1 @@
+TM 5100: 69530 beginnings with 6 squares, 3362328530 starts with 8; sample 0 on the highway (20 periods seen, latest at step 0), 0 not within 400,000 steps

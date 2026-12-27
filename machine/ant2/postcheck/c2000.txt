@@ -1,0 +1,2 @@
+TM 2000: 43407 beginnings with 6 squares, 329313806 starts with 8; sample 19846 on the highway (20 periods seen, latest at step 101033), 0 not within 400,000 steps
+cpu-done

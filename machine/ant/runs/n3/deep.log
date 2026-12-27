@@ -1,0 +1,22 @@
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+dx +0 width 16 reach  5, 34+14 squares: 13133808 beginnings, nodes 5.9e+10 (1.17e+09/s), cycles 1.085e+08, expected 0.1023, hits 0, ENDLESS 0 (50.2 s)
+dx +0 width 16 reach  6, 34+14 squares: 14879656 beginnings, nodes 1.17e+12 (2.09e+09/s), cycles 3.922e+09, expected 0.0870, hits 0, ENDLESS 0 (560.1 s)
+dx +0 width 16 reach  7, 34+14 squares: 13490315 beginnings, nodes 1.46e+12 (2.06e+09/s), cycles 8.669e+09, expected 0.0952, hits 0, ENDLESS 0 (708.5 s)
+dx +0 width 16 reach  8, 34+14 squares: 13932937 beginnings, nodes 1.35e+12 (1.91e+09/s), cycles 1.155e+10, expected 0.1168, hits 0, ENDLESS 0 (707.0 s)
+dx +0 width 16 reach  9, 34+14 squares: 14202928 beginnings, nodes 1.46e+12 (1.82e+09/s), cycles 1.913e+10, expected 0.1203, hits 0, ENDLESS 0 (806.0 s)
+dx +0 width 16 reach 10, 34+14 squares: 14322279 beginnings, nodes 1.73e+12 (1.8e+09/s), cycles 2.553e+10, expected 0.1187, hits 0, ENDLESS 0 (963.8 s)
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+dx +2 width 16 reach  5, 34+14 squares: 13107133 beginnings, nodes 5.87e+10 (1.17e+09/s), cycles 1.088e+08, expected 0.1023, hits 0, ENDLESS 0 (50.2 s)
+dx +2 width 16 reach  6, 34+14 squares: 14868442 beginnings, nodes 1.16e+12 (2.06e+09/s), cycles 3.923e+09, expected 0.0870, hits 0, ENDLESS 0 (564.7 s)
+dx +2 width 16 reach  7, 34+14 squares: 13483095 beginnings, nodes 1.45e+12 (2.03e+09/s), cycles 8.677e+09, expected 0.0952, hits 0, ENDLESS 0 (715.2 s)
+dx +2 width 16 reach  8, 34+14 squares: 13929533 beginnings, nodes 1.35e+12 (1.9e+09/s), cycles 1.156e+10, expected 0.1168, hits 0, ENDLESS 0 (709.0 s)
+dx +4 width 16 reach  5, 34+14 squares: 13141314 beginnings, nodes 5.92e+10 (1.17e+09/s), cycles 1.111e+08, expected 0.1027, hits 0, ENDLESS 0 (50.4 s)
+dx +4 width 16 reach  6, 34+14 squares: 14882163 beginnings, nodes 1.17e+12 (1.99e+09/s), cycles 3.96e+09, expected 0.0872, hits 0, ENDLESS 0 (588.9 s)
+dx +4 width 16 reach  7, 34+14 squares: 13491286 beginnings, nodes 1.46e+12 (1.96e+09/s), cycles 8.752e+09, expected 0.0952, hits 0, ENDLESS 0 (747.8 s)
+dx +4 width 16 reach  8, 34+14 squares: 13933305 beginnings, nodes 1.35e+12 (1.86e+09/s), cycles 1.156e+10, expected 0.1168, hits 0, ENDLESS 0 (725.1 s)
+GPU 0/1: NVIDIA GeForce RTX 5070, 48 compute units, local memory 49152
+dx +0 width 16 reach  5, 37+14 squares: 51791650 beginnings, nodes 4.45e+11 (1.48e+09/s), cycles 7.292e+08, expected 0.1058, hits 0, ENDLESS 0 (301.1 s)
+dx +0 width 16 reach  6, 37+14 squares: 58131898 beginnings, nodes 8e+12 (2.15e+09/s), cycles 2.412e+10, expected 0.0915, hits 0, ENDLESS 0 (3727.0 s)
+dx +0 width 16 reach  7, 37+14 squares: 51910799 beginnings, nodes 9.98e+12 (2.06e+09/s), cycles 5.721e+10, expected 0.0995, hits 0, ENDLESS 0 (4847.9 s)
+dx +0 width 16 reach  8, 37+14 squares: 53834786 beginnings, nodes 9.33e+12 (1.93e+09/s), cycles 7.717e+10, expected 0.1215, hits 0, ENDLESS 0 (4833.2 s)
+dx +0 width 16 reach  9, 37+14 squares: 55049631 beginnings, nodes 1.02e+13 (1.75e+09/s), cycles 1.289e+11, expected 0.1258, hits 0, ENDLESS 0 (5817.9 s)

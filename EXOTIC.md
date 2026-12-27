@@ -59,6 +59,8 @@ Not tested: the three known walls that need 12 to 14 patterned rows behind them,
 
 New detector: cut the walk into blocks of 32 steps and count the blocks that repeat the turns 20, 24, 30, 32, 44 or 48 steps earlier. The score is the best count in 48 blocks in a row. It knows nothing about walls, corners or shapes.
 
+Note (27 December): totals below for 4 squares and for 8 squares include walks that wrapped round the 64x64 board; inside the box there are 1,422,005,373 starts with 4 squares and 29,540,006,224 with 5.
+
 Control: given only the first 6 squares of the known 9-square starts, it brings back two of the three as numbers 1 and 2 of 74 million boards (22 and 23 blocks, the next best 15). It misses the third, whose first walls are short.
 
 | boards | boards tested | still regular enough to check | no highway after 200,000 steps |

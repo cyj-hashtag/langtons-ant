@@ -1,0 +1,4 @@
+// lineage: for boards on stdin (token x,y in time order) print for every prefix of length>=J: ccb cn tA and first corner (gap,leave,enter)
+#include "tmpl.h"
+int main(int ac,char**av){ int J=atoi(av[1]); char b[4096]; TS*n=(TS*)_mm_malloc(sizeof(TS),64); while(fgets(b,4096,stdin)){ int xy[20][2],k=0; for(char*p=strtok(b," \n");p;p=strtok(0," \n")) if(strchr(p,',')){ sscanf(p,"%d,%d",&xy[k][0],&xy[k][1]); k++; }
+    for(int j=J;j<=k;j++){ tsInit(*n); for(int a=0;a<j;a++) tsPut(*n,xy[a][0],xy[a][1]); int left=j,tl=0; while(left&&n->t<20000){ bool nw=(n->c[tsP(*n)]&3)==1; tsStep(*n); if(nw){left--;tl=n->t;} } n->v.cn=0; n->v.ccb=0; n->v.cA=0; while(n->t<20000){ tsStep(*n); bool w=n->v.e>tl; int ref=w?n->v.e:tl; if(n->t-ref>(w?(n->v.lreg?950:345):640)) break; } printf("%d:%d/%d@%d ",j,n->v.ccb,n->v.cn,n->v.cA); } printf("\n"); } }

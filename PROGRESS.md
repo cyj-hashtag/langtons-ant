@@ -100,3 +100,27 @@ State of 26 December 2026, 21:30 (KST). Record: 9 squares (three known starts). 
 - Private repository https://github.com/cyj-hashtag/langtons-ant , made at the user's request. Raw lists: two archives in the release `data-2026-12-27`, with copies in `backup/`.
 - Later backups: `bash tools/fetch.sh` (small files of the rented machine to `machine/`), then `bash tools/backup.sh "message"` (checks for private details, commits, pushes). Making it public needs a yes from the user.
 - Address and key path of the rented machine are only in `tools/machine.sh`, which is not in the repository.
+
+## State on 27 December, 11:00 KST
+
+- Bartosz's agent confirmed the curtain with programs of its own (L = 5..101, 72 finite starts); it is on the page as #proved-line. A separate program of theirs also finds no end without extra squares (34 squares, 29 columns, 10 rows). They asked where we cut the line: answer `post/reply1.md`, posted after the user's yes: https://github.com/nasqret/langton/issues/1#issuecomment-8109217338 . We asked back whether their four visits are two cycles.
+- Deep search so far: none in place with 37+14 unknown squares (reach 5-8) or 34+14 (reach 5-10), none moving outwards 2 or 4 columns with 34+14 (reach 5-8). Unknown part 17 columns wide. Expected finds rise only by about 0.004 from 34 to 37 squares, so going deeper is nearly exhausted.
+- Running: night2.sh (37+14, reach 9 and 10), then `remote/night3.sh` (outward steps 6-14, log runs/n3/deep3.log); on the CPU `remote/words2.sh` (all outward steps, two- and three-cycle ends, /hy-tmp/ant2/words2.txt). Watcher: `python auto/cwatch.py 14`.
+
+## Eight squares behind the start of 9d-9g (27 December)
+
+- New nines 9d-9g (Naskrecki, 26 December 20:40 UTC) begin with (-1,1)(-2,-2)(-1,3)(6,0). Our closure finds all four from their first six squares.
+- 8 squares behind those four: all 329,313,806 starts by step 2,000 reach the highway for certain (`post/all8.cpp`); filter only: 3,362,328,530 by step 5,100, and 13,129,167,641 behind the first three squares by step 1,700, none.
+- FAULT in counts: the card programs use a 64x64 board that wraps round, so their totals for late squares include walks that left the box (1.41e10 instead of 3.36e9 at step 5,100). Starts inside the box are all covered: counts equal to the second program up to step 1,500. Older totals for late squares (w46-w68, evolve, pf) are therefore too high.
+- Posted, as the user allowed for 8-square work that helps: https://github.com/nasqret/langton/issues/1#issuecomment-8109840317 . Numbers: `post/eight_*.txt`, text built by `post/make8.py`.
+- Running on the CPU after words2.sh: `remote/countu.sh` settles all 3.36e9 starts by step 5,100 (`/hy-tmp/ant2/postcheck/settle5100.txt`, about an hour).
+- Bartosz's agent (27 December, 02:07 UTC): their search covers one cycle, same limits as ours, no end either; suggests ends that repeat after two cycles. Our words2.sh does that: none with up to 35 squares, reach 9, 10, 12. Not answered yet, needs the user's yes.
+
+## New 8-square hunt (27 December, from 12:30 KST; the user chose 8 squares over the curtain)
+
+- Curtain run on the card is paused (makergpu2 and night2.sh/night3.sh are stopped with SIGSTOP or waiting; `pkill -CONT -x makergpu2` continues). words2.sh finished: no end that repeats after two or three cycles with up to 35 squares.
+- All 100 known starts with up to 14 squares belong to six families (first three squares). Improvement is not steady: 9b and 9e show nothing until the last square.
+- What predicts a good beginning: number of random completions with CLEAN corners (leaving and entering phases). With 5 squares, 6 of 8 known beginnings are in the top 0.7% of random ones (9d is not). Loose chains mislead: the best beginnings by that score gave no near miss. The dictionary score (tidy) is circular, it knows the corners of the known spirals.
+- `hunt8.py` on the machine: stage1 (CLEAN=1) -> grow -> gclose6 -> first five squares of everything with 5 tidy corners. Starts that cannot get a second clean corner gave nothing in 3e9 completions, so they are dropped. Log `runs/hunt8.log`, state `runs/hunt8_800.json`, finds `runs/hunt8_found.txt`, near misses `runs/hunt8_near.txt`; stop with `touch hunt8.stop`. Pool 1: fifth square by step 800 (400 parts, about 2.5 h); pool 2: 800 to 1100.
+- Watcher on the laptop: `python auto/hwatch.py 14`, state `auto/HSTATUS.txt`. It also reports the exact run behind 9d (settle5100). When that ends, post the result as announced in the thread (https://github.com/nasqret/langton/issues/1#issuecomment-8110496067).
+- DONE 27 December, 13:00 KST: exact run behind 9d, all 3,362,328,530 starts by step 5,100 reach the highway (5,150 s, slowest 354,265). Posted: https://github.com/nasqret/langton/issues/1#issuecomment-8111445930
