@@ -18,6 +18,7 @@
 | `engine/`、`gpu/` | 搜索程序（CPU、显卡） |
 | `exotic/` | 幕帘和其他构造的程序 |
 | `auto/` | 自动搜索和监视脚本 |
+| `math/` | 纯数学研究：`BRIEF.md` 是任务说明，`NOTES.md` 是结果 |
 | `tools/` | 证明检查、连接租用机器、备份的脚本 |
 | `runs/` | 小的日志；大的原始列表在 Release 里 |
 | `machine/` | 租用机器上的脚本、日志和搜索状态（`machine/ant/runs/evolve.json`） |
@@ -25,7 +26,7 @@
 ## 恢复
 
 1. 克隆这个仓库。
-2. 原始数据（约 5 GB）压缩成两个文件，在 [Release data-2026-12-27](https://github.com/cyj-hashtag/langtons-ant/releases/tag/data-2026-12-27)。下载后用 Windows 自带的 `tar` 解压：
+2. 原始数据（约 5 GB）压缩成三个文件，在 [Release data-2026-12-27](https://github.com/cyj-hashtag/langtons-ant/releases/tag/data-2026-12-27)。下载后用 Windows 自带的 `tar` 解压：
 
    ```powershell
    tar -xf laptop-2026-12-27.tar.zst
@@ -34,6 +35,12 @@
    ```powershell
    tar -xf machine-2026-12-27.tar.xz
    ```
+
+   ```powershell
+   tar -xf machine-new-2026-12-27b.tar.xz
+   ```
+
+   第三个文件只有 12 月 27 日下午之前新增的内容，要最后解压。
 
 3. 要连租用机器，把 `tools/machine.example.sh` 复制成 `tools/machine.sh`，填上地址和钥匙文件。
 

@@ -124,3 +124,8 @@ State of 26 December 2026, 21:30 (KST). Record: 9 squares (three known starts). 
 - `hunt8.py` on the machine: stage1 (CLEAN=1) -> grow -> gclose6 -> first five squares of everything with 5 tidy corners. Starts that cannot get a second clean corner gave nothing in 3e9 completions, so they are dropped. Log `runs/hunt8.log`, state `runs/hunt8_800.json`, finds `runs/hunt8_found.txt`, near misses `runs/hunt8_near.txt`; stop with `touch hunt8.stop`. Pool 1: fifth square by step 800 (400 parts, about 2.5 h); pool 2: 800 to 1100.
 - Watcher on the laptop: `python auto/hwatch.py 14`, state `auto/HSTATUS.txt`. It also reports the exact run behind 9d (settle5100). When that ends, post the result as announced in the thread (https://github.com/nasqret/langton/issues/1#issuecomment-8110496067).
 - DONE 27 December, 13:00 KST: exact run behind 9d, all 3,362,328,530 starts by step 5,100 reach the highway (5,150 s, slowest 354,265). Posted: https://github.com/nasqret/langton/issues/1#issuecomment-8111445930
+
+## Mathematics session (27 December)
+
+- The user wants results by mathematics, without searches, from a separate session. Its folder is `math/` (`BRIEF.md`, `NOTES.md`, `ant.py`); this session does not edit there. Project rules for all sessions: `CLAUDE.md`.
+- Backup of 27 December, 13:30 KST: repository plus a third archive `machine-new-2026-12-27b.tar.xz` in the release.
