@@ -157,3 +157,19 @@ State of 26 December 2026, 21:30 (KST). Record: 9 squares (three known starts). 
 - Next for the triple spiral: a swap of laps 1 and 2 that a third lap can pass (parity class of every lap must be the same!), then `exotic/triple/tri/build.py`.
 - The mathematics session waits for the user's choice of its next topic.
 
+## 28 December, 14:20 KST
+
+- **Hunt, pool 3 finished** at 06:56 KST: 2,600 parts, 8.42e11 starts, no find, best 9 tidy corners. All three pools together: 1.57e12 starts, no find.
+- **Search for other crossings finished** (`queue16.log`): 68 cases, no find, but EVERY case ended at its time limit (5 or 10 minutes), so nothing is excluded.
+- The rented machine has been idle since about 07:00 KST. Its last results are on the laptop: `backup/machine-new-2026-12-28b.tar.xz` (checksum compared) and `machine/`. Now also in the release.
+- **The double spiral with 2,560 squares is confirmed** by Bartosz's agent with programs of its own (https://github.com/nasqret/langton/issues/1#issuecomment-8124845257 ); not reviewed by a person. Its two questions are answered in the final report.
+- `tools/certify.py` proves the posted start from the public files alone (blocks from step 23,972, 16,856 + 1,024k steps, 0.6 s).
+- To-marigi published a complete list of slanted walls up to 64 steps per period (30, 48, 56, 62); our steep wall is the one with 30, known as wall Q of SyntaxDavi. Our slanted piece with 98 turns is outside that list.
+
+## The project is paused (28 December 2026)
+
+- The user has ended the rental and the research for now. Nothing is running anywhere, no watcher is active.
+- Overview of all results: `README.md` (English) and `README.zh.md` (Chinese). What went well and wrong, and the open ends in order of promise: `REFLECTION.md`. Final report in the thread: `post/final.md`.
+- To go on: read `REFLECTION.md` first. For the searches a machine with a graphics card has to be rented again: fill in `tools/machine.sh` (see `tools/machine.example.sh`), copy the folders `machine/ant` and `machine/ant2` to `/hy-tmp`, and unpack the archives of the release for the large files. Programs have to be compiled again.
+- The mathematics session ended with three proposals (`math/NOTES.md`, section 17). None has been started.
+

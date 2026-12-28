@@ -51,7 +51,9 @@ M = colour of ground nobody has visited (white, or the diagonal trail of an oute
 - Straight through an undisturbed corner c4 or O: none in (5,6), complete (584 cases).
 - Two straight walls at a right angle, both free, (4, 5+7): 5 of 8 cases complete, none.
 
-**Running (from 23:10 machine time):** `queue16.sh`: every kind of approach (steep, slanted, straight) for a swap in the channel (5, 5+7).
+- `queue16.sh` (every kind of approach, steep, slanted, straight, for a swap; memory 4, and 5 for the slanted wall; 5+7 open readings): 68 cases, no find, but EVERY case ran into its time limit of 5 or 10 minutes.  Nothing is excluded.
+
+**Credits.** 404RubberDuck is Benjamin Gundersen; these notes sometimes write as if they were two people.  blueprint202609 published six more double spirals, one with 5,929 squares, and a joint search for three laps that found none (27 December, 11:01 UTC, `multi-spirals/` in `langton-ant-19`), before our 2,560 squares.
 
 ## Older plan (before the night)
 

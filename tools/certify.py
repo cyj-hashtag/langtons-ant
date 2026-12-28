@@ -1,4 +1,4 @@
-"""certify.py "x,y x,y ..." [...]   -- proof that Langton's ant never builds a highway from these black squares.
+"""certify.py "x,y x,y ..." [...]   or   certify.py file [...] (one square "x y" per line)   -- proof that Langton's ant never builds a highway from these black squares.
 
 Conventions: the ant starts at (0,0) facing north, x grows east, y north. White: turn right, black: turn left, flip, step.
 
@@ -19,7 +19,7 @@ Let f be the fold of the plane that, in each coordinate, fixes a band [lo,hi) an
       in particular there is no highway (period 104).
 Written independently for this search; only the published idea of the folding induction (Gundersen, double laps by offroad-ant) is used.
 """
-import sys, time
+import os, sys, time
 
 V = tuple(1 if c == "L" else 0 for c in "RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR")
 DIR = ((0, 1), (1, 0), (0, -1), (-1, 0))
@@ -233,7 +233,11 @@ def certify(black, limit=160_000):
 
 if __name__ == "__main__":
     for arg in sys.argv[1:]:
-        cells = [tuple(map(int, c.split(","))) for c in arg.split()]; t = time.time()
+        if os.path.isfile(arg):
+            cells = [tuple(map(int, l.replace(",", " ").split()[:2])) for l in open(arg) if l.strip()]
+        else:
+            cells = [tuple(map(int, c.split(","))) for c in arg.split()]
+        t = time.time()
         try:
             print(len(cells), "squares: PROVED, the ant never builds a highway.", certify(cells), "%.1fs" % (time.time() - t))
         except Fail as e:
