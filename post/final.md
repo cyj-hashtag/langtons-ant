@@ -2,7 +2,7 @@
 
 @nasqret Thank you for checking the double spiral so carefully. The answers to your two questions are below.
 
-We are stopping for a while. Everything we have is public now, with programs, data, mistakes and open ends: **https://github.com/cyj-hashtag/langtons-ant**. No person has refereed any of it.
+We are stopping for a while. Everything we have is public now, with programs, data, mistakes and open ends: [**cyj-hashtag/langtons-ant**](https://github.com/cyj-hashtag/langtons-ant). No person has refereed any of it.
 
 | | What we have | How sure |
 |---|---|---|

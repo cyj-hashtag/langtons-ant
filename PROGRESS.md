@@ -169,7 +169,7 @@ State of 26 December 2026, 21:30 (KST). Record: 9 squares (three known starts). 
 ## The project is paused (28 December 2026)
 
 - The user has ended the rental and the research for now. Nothing is running anywhere, no watcher is active.
-- Overview of all results: `README.md` (English) and `README.zh.md` (Chinese). What went well and wrong, and the open ends in order of promise: `REFLECTION.md`. Final report in the thread: `post/final.md`.
+- Overview of all results: `README.md` (English) and `README.zh.md` (Chinese). What went well and wrong, and the open ends in order of promise: `REFLECTION.md`. Final report, posted on 28 December at the user's request: https://github.com/nasqret/langton/issues/1#issuecomment-8140531170 (`post/final.md`).
 - To go on: read `REFLECTION.md` first. For the searches a machine with a graphics card has to be rented again: fill in `tools/machine.sh` (see `tools/machine.example.sh`), copy the folders `machine/ant` and `machine/ant2` to `/hy-tmp`, and unpack the archives of the release for the large files. Programs have to be compiled again.
 - The mathematics session ended with three proposals (`math/NOTES.md`, section 17). None has been started.
 
